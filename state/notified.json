@@ -488,6 +488,18 @@
       "https://www.amazon.jobs/en/jobs/10601956/software-development-engineer-amazon-dedicated-cloud-early-career-2027-amazon-dedicated-cloud-adc"
     ]
   },
+  "amazon::ai audible development engineer production software voice": {
+    "company": "Amazon",
+    "notified_at": "2026-11-28T19:49:12.692472+00:00",
+    "sources": [
+      "speedyapply/2027-SWE-College-Jobs"
+    ],
+    "title": "Software Development Engineer - Audible AI Voice Production",
+    "url": "https://www.amazon.jobs/jobs/10580035/apply",
+    "urls": [
+      "https://www.amazon.jobs/jobs/10580035/apply"
+    ]
+  },
   "amazon::amazon cloud dedicated development engineer software": {
     "company": "Amazon",
     "notified_at": "2026-11-11T00:15:13.115393+00:00",
@@ -1473,7 +1485,7 @@
   },
   "bask::engineer software": {
     "company": "Bask",
-    "notified_at": "2026-11-16T21:55:36.988433+00:00",
+    "notified_at": "2026-11-28T19:49:12.692472+00:00",
     "sources": [
       "speedyapply/2027-SWE-College-Jobs"
     ],
@@ -1968,16 +1980,14 @@
   },
   "boozallen::devops engineer": {
     "company": "Booz Allen",
-    "notified_at": "2026-11-24T22:15:16.299593+00:00",
+    "notified_at": "2026-11-28T19:49:12.692472+00:00",
     "sources": [
       "speedyapply/2027-SWE-College-Jobs"
     ],
     "title": "DevOps Engineer",
-    "url": "https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/McLean-VA/DevOps-Engineer_R0253777",
+    "url": "https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/McLean-VA/DevOps-Engineer_R0253779",
     "urls": [
-      "https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/Arlington-VA/DevOps-Engineer_R0253740",
-      "https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/McLean-VA/DevOps-Engineer_R0253777",
-      "https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/San-Antonio-TX/DevOps-Engineer_R0253780"
+      "https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/McLean-VA/DevOps-Engineer_R0253779"
     ]
   },
   "boozallenhamilton::analyst cybersecurity junior": {
@@ -2497,11 +2507,13 @@
     "company": "CHEP",
     "notified_at": "2026-11-28T02:35:13.402267+00:00",
     "sources": [
+      "speedyapply/2027-SWE-College-Jobs",
       "vanshb03/New-Grad-2027"
     ],
     "title": "Software Developer - Applications",
     "url": "https://go.vansh.nyc/1LZ?s=A",
     "urls": [
+      "https://brambles.wd5.myworkdayjobs.com/en-US/brambles_careers/job/Santa-Clara-California-USA/Software-Developer---Applications_JR25540",
       "https://go.vansh.nyc/1LZ?s=A"
     ]
   },
@@ -3714,6 +3726,18 @@
       "https://go.vansh.nyc/1iq?s=A"
     ]
   },
+  "fordmotor::advanced engineer ev firmware integration program thermal": {
+    "company": "Ford Motor Company",
+    "notified_at": "2026-11-28T19:49:12.692472+00:00",
+    "sources": [
+      "speedyapply/2027-SWE-College-Jobs"
+    ],
+    "title": "Thermal Firmware Integration Engineer - Early Career Program - Advanced EV",
+    "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/73527",
+    "urls": [
+      "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/73527"
+    ]
+  },
   "formlabs::embedded engineer software": {
     "company": "Formlabs",
     "notified_at": "2026-11-19T21:05:13.857640+00:00",
@@ -3909,14 +3933,14 @@
   },
   "gdit::automation developer process robotic uipath": {
     "company": "GDIT",
-    "notified_at": "2026-11-24T22:15:16.299593+00:00",
+    "notified_at": "2026-11-28T19:49:12.692472+00:00",
     "sources": [
       "speedyapply/2027-SWE-College-Jobs"
     ],
     "title": "UiPath Robotic Process Automation Developer",
-    "url": "https://gdit.wd5.myworkdayjobs.com/en-US/external_career_site/job/USA-LA-Home-Office-LAHOME/UiPath-Robotic-Process-Automation-Developer_RQ232614-2",
+    "url": "https://gdit.wd5.myworkdayjobs.com/en-US/gdit_empl_ref/job/USA-LA-Home-Office-LAHOME/UiPath-Robotic-Process-Automation-Developer_RQ232614-1",
     "urls": [
-      "https://gdit.wd5.myworkdayjobs.com/en-US/external_career_site/job/USA-LA-Home-Office-LAHOME/UiPath-Robotic-Process-Automation-Developer_RQ232614-2"
+      "https://gdit.wd5.myworkdayjobs.com/en-US/gdit_empl_ref/job/USA-LA-Home-Office-LAHOME/UiPath-Robotic-Process-Automation-Developer_RQ232614-1"
     ]
   },
   "geaerospace::design engineer fpga verification": {
@@ -4149,6 +4173,18 @@
       "https://go.vansh.nyc/13P?s=A"
     ]
   },
+  "goldmansachs::associate core corporate engineering software the treasury york": {
+    "company": "Goldman Sachs",
+    "notified_at": "2026-11-28T19:49:12.692472+00:00",
+    "sources": [
+      "speedyapply/2027-SWE-College-Jobs"
+    ],
+    "title": "The Core Engineering-Corporate Treasury - New York - Associate - Software Engineering",
+    "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3002/job/178036",
+    "urls": [
+      "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3002/job/178036"
+    ]
+  },
   "google::2 developer software": {
     "company": "\ud83d\udd25 Google",
     "notified_at": "2026-11-05T11:35:12.454045+00:00",
@@ -4332,6 +4368,18 @@
     "url": "https://jobs.workable.com/view/tYMFUP84Ychfr8o5RbAFJu/associate-software-engineer-(remote",
     "urls": [
       "https://jobs.workable.com/view/tYMFUP84Ychfr8o5RbAFJu/associate-software-engineer-(remote"
+    ]
+  },
+  "hirehawk::associate engineer software states united": {
+    "company": "HireHawk",
+    "notified_at": "2026-11-28T19:49:12.692472+00:00",
+    "sources": [
+      "speedyapply/2027-SWE-College-Jobs"
+    ],
+    "title": "Associate Software Engineer - Remote - United States",
+    "url": "https://apply.workable.com/hirehawk/j/E300AE4F78/",
+    "urls": [
+      "https://apply.workable.com/hirehawk/j/E300AE4F78/"
     ]
   },
   "hitachi::analyst data": {
@@ -5640,7 +5688,7 @@
   },
   "lutron::application boston engineer ma project software": {
     "company": "Lutron",
-    "notified_at": "2026-11-21T19:00:19.048513+00:00",
+    "notified_at": "2026-11-28T19:49:12.692472+00:00",
     "sources": [
       "speedyapply/2027-SWE-College-Jobs"
     ],
@@ -5822,11 +5870,13 @@
     "company": "Marvell",
     "notified_at": "2026-11-28T03:15:16.075934+00:00",
     "sources": [
-      "ApplyGuy/2027-New-Grad-Jobs"
+      "ApplyGuy/2027-New-Grad-Jobs",
+      "speedyapply/2027-SWE-College-Jobs"
     ],
     "title": "Software/Firmware Engineer - Early Career",
     "url": "https://marvell.wd1.myworkdayjobs.com/marvellcareers/job/Santa-Clara-CA/Software-Firmware-Engineer---Early-Career_2604933",
     "urls": [
+      "https://marvell.wd1.myworkdayjobs.com/en-US/marvellcareers/job/Santa-Clara-CA/Software-Firmware-Engineer---Early-Career_2604933",
       "https://marvell.wd1.myworkdayjobs.com/marvellcareers/job/Santa-Clara-CA/Software-Firmware-Engineer---Early-Career_2604933"
     ]
   },
@@ -6735,7 +6785,7 @@
   },
   "northropgrumman::engineer software": {
     "company": "Northrop Grumman",
-    "notified_at": "2026-11-08T17:50:13.370207+00:00",
+    "notified_at": "2026-11-28T19:49:12.692472+00:00",
     "sources": [
       "speedyapply/2027-SWE-College-Jobs"
     ],
@@ -7141,6 +7191,30 @@
     "url": "https://go.vansh.nyc/1EQ?s=A",
     "urls": [
       "https://go.vansh.nyc/1EQ?s=A"
+    ]
+  },
+  "oracle::2 engineer platform software": {
+    "company": "Oracle",
+    "notified_at": "2026-11-28T19:49:12.692472+00:00",
+    "sources": [
+      "speedyapply/2027-SWE-College-Jobs"
+    ],
+    "title": "Platform Software Engineer 2",
+    "url": "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/351580",
+    "urls": [
+      "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/351580"
+    ]
+  },
+  "oracle::civilian federal od representative sales software": {
+    "company": "Oracle",
+    "notified_at": "2026-11-28T19:49:12.692472+00:00",
+    "sources": [
+      "speedyapply/2027-SWE-College-Jobs"
+    ],
+    "title": "OD Software Sales Representative- Federal Civilian",
+    "url": "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/347942",
+    "urls": [
+      "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/347942"
     ]
   },
   "oracle::cloud engineer infrastructure oracle software": {
@@ -8062,6 +8136,18 @@
     "url": "https://workforcenow.adp.com/job?cid=025c6b1c-d982-48ca-a361-edd0625dd097&jobId=9204447887026_1",
     "urls": [
       "https://workforcenow.adp.com/job?cid=025c6b1c-d982-48ca-a361-edd0625dd097&jobId=9204447887026_1"
+    ]
+  },
+  "rivasolutions::devops engineer security": {
+    "company": "RIVA Solutions",
+    "notified_at": "2026-11-28T19:49:12.692472+00:00",
+    "sources": [
+      "speedyapply/2027-SWE-College-Jobs"
+    ],
+    "title": "DevOps Security Engineer",
+    "url": "https://job-boards.greenhouse.io/rivasolutionsinc/jobs/4525170009",
+    "urls": [
+      "https://job-boards.greenhouse.io/rivasolutionsinc/jobs/4525170009"
     ]
   },
   "rli::associate engineer software": {
@@ -9590,6 +9676,18 @@
       "https://go.vansh.nyc/1v7?s=A"
     ]
   },
+  "starbucks::192 68269 barista cloud murcott st store us": {
+    "company": "Starbucks",
+    "notified_at": "2026-11-28T19:49:12.692472+00:00",
+    "sources": [
+      "speedyapply/2027-SWE-College-Jobs"
+    ],
+    "title": "barista - Store# 68269 - US-192 & MURCOTT - ST. CLOUD",
+    "url": "https://apply.starbucks.com/careers/job/481081645455",
+    "urls": [
+      "https://apply.starbucks.com/careers/job/481081645455"
+    ]
+  },
   "starbucks::61393 barista cloud crossroads st store": {
     "company": "Starbucks",
     "notified_at": "2026-11-27T21:00:26.809369+00:00",
@@ -9814,6 +9912,18 @@
     "url": "https://tesco.avature.net/en_GB/careers/JobDetail/218753",
     "urls": [
       "https://tesco.avature.net/en_GB/careers/JobDetail/218753"
+    ]
+  },
+  "texasinstruments::applications engineer software": {
+    "company": "Texas Instruments",
+    "notified_at": "2026-11-28T19:49:12.692472+00:00",
+    "sources": [
+      "speedyapply/2027-SWE-College-Jobs"
+    ],
+    "title": "Software Applications Engineer",
+    "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016807",
+    "urls": [
+      "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016807"
     ]
   },
   "themisinsight::3 data engineer software": {
@@ -10236,14 +10346,14 @@
   },
   "valnet::android news police writer": {
     "company": "Valnet",
-    "notified_at": "2026-11-08T17:50:13.370207+00:00",
+    "notified_at": "2026-11-28T19:49:12.692472+00:00",
     "sources": [
       "speedyapply/2027-SWE-College-Jobs"
     ],
     "title": "Android Police - News Writer",
-    "url": "https://valnettech.applytojob.com/apply/EgkFwberb4/Android-Police-News-Writer",
+    "url": "https://valnettech.applytojob.com/apply/rbDKNQpYgl/Android-Police-News-Writer",
     "urls": [
-      "https://valnettech.applytojob.com/apply/EgkFwberb4/Android-Police-News-Writer"
+      "https://valnettech.applytojob.com/apply/rbDKNQpYgl/Android-Police-News-Writer"
     ]
   },
   "valontech::engineer ii software": {
