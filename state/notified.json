@@ -1989,6 +1989,18 @@
       "https://go.vansh.nyc/1kM?s=A"
     ]
   },
+  "boozallenhamilton::data scientist": {
+    "company": "Booz Allen Hamilton",
+    "notified_at": "2026-11-29T09:25:18.237450+00:00",
+    "sources": [
+      "vanshb03/New-Grad-2027"
+    ],
+    "title": "New Grad 2027: Data Scientist \ud83d\udec2",
+    "url": "https://go.vansh.nyc/1M7?s=A",
+    "urls": [
+      "https://go.vansh.nyc/1M7?s=A"
+    ]
+  },
   "boozallenhamilton::developer software": {
     "company": "Booz Allen Hamilton",
     "notified_at": "2026-11-05T18:55:14.665823+00:00",
@@ -1999,6 +2011,18 @@
     "url": "https://go.vansh.nyc/1iX?s=A",
     "urls": [
       "https://go.vansh.nyc/1iX?s=A"
+    ]
+  },
+  "boozallenhamilton::engineer ml": {
+    "company": "Booz Allen Hamilton",
+    "notified_at": "2026-11-29T09:25:18.237450+00:00",
+    "sources": [
+      "vanshb03/New-Grad-2027"
+    ],
+    "title": "New Grad 2027: ML Engineer \ud83d\udec2",
+    "url": "https://go.vansh.nyc/1M6?s=A",
+    "urls": [
+      "https://go.vansh.nyc/1M6?s=A"
     ]
   },
   "bostonscientific::engineer engineering software": {
