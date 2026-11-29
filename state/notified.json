@@ -1437,7 +1437,7 @@
   },
   "bask::backend engineer junior": {
     "company": "Bask",
-    "notified_at": "2026-11-25T21:30:18.296577+00:00",
+    "notified_at": "2026-11-29T20:15:16.137753+00:00",
     "sources": [
       "speedyapply/2027-SWE-College-Jobs"
     ],
@@ -1803,6 +1803,7 @@
     "title": "Software Systems Engineer - Associate or Experienced",
     "url": "https://boeing.wd1.myworkdayjobs.com/en-US/external_subsidiary/job/USA---Colorado-Springs-CO/Software-Systems-Engineer--Associate-or-Experienced-_JR2026520215",
     "urls": [
+      "https://boeing.wd1.myworkdayjobs.com/en-US/external_careers/job/USA---Colorado-Springs-CO/Software-Systems-Engineer--Associate-or-Experienced-_JR2026520215-1",
       "https://boeing.wd1.myworkdayjobs.com/en-US/external_subsidiary/job/USA---Colorado-Springs-CO/Software-Systems-Engineer--Associate-or-Experienced-_JR2026520215"
     ]
   },
@@ -1961,7 +1962,8 @@
     "title": "DevOps Engineer",
     "url": "https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/McLean-VA/DevOps-Engineer_R0253779",
     "urls": [
-      "https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/McLean-VA/DevOps-Engineer_R0253779"
+      "https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/McLean-VA/DevOps-Engineer_R0253779",
+      "https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/San-Antonio-TX/DevOps-Engineer_R0253780"
     ]
   },
   "boozallenhamilton::analyst cybersecurity junior": {
@@ -5650,7 +5652,7 @@
   },
   "lutron::austin embedded engineer firmware project tx": {
     "company": "Lutron",
-    "notified_at": "2026-11-12T19:45:14.422976+00:00",
+    "notified_at": "2026-11-29T20:15:16.137753+00:00",
     "sources": [
       "speedyapply/2027-SWE-College-Jobs"
     ],
@@ -6463,7 +6465,7 @@
   },
   "northropgrumman::all calling embedded engineers software": {
     "company": "Northrop Grumman",
-    "notified_at": "2026-11-08T17:50:13.370207+00:00",
+    "notified_at": "2026-11-29T20:15:16.137753+00:00",
     "sources": [
       "speedyapply/2027-SWE-College-Jobs"
     ],
@@ -9427,6 +9429,30 @@
     "url": "https://go.vansh.nyc/1v7?s=A",
     "urls": [
       "https://go.vansh.nyc/1v7?s=A"
+    ]
+  },
+  "starbucks::05961 alamitos barista cloud los st store": {
+    "company": "Starbucks",
+    "notified_at": "2026-11-29T20:15:16.137753+00:00",
+    "sources": [
+      "speedyapply/2027-SWE-College-Jobs"
+    ],
+    "title": "barista - Store# 05961 - LOS ALAMITOS & ST CLOUD",
+    "url": "https://apply.starbucks.com/careers/job/481080862786",
+    "urls": [
+      "https://apply.starbucks.com/careers/job/481080862786"
+    ]
+  },
+  "starbucks::192 27891 barista canoe cloud creek old st store us": {
+    "company": "Starbucks",
+    "notified_at": "2026-11-29T20:15:16.137753+00:00",
+    "sources": [
+      "speedyapply/2027-SWE-College-Jobs"
+    ],
+    "title": "barista - Store# 27891 - US 192 & OLD CANOE CREEK - ST. CLOUD",
+    "url": "https://apply.starbucks.com/careers/job/481080964830",
+    "urls": [
+      "https://apply.starbucks.com/careers/job/481080964830"
     ]
   },
   "starbucks::192 68269 barista cloud murcott st store us": {
