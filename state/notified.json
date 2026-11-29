@@ -366,6 +366,18 @@
       "https://job-boards.greenhouse.io/affirm/jobs/8196691003"
     ]
   },
+  "affirm::engineer fullstack search software": {
+    "company": "Affirm",
+    "notified_at": "2026-11-29T22:05:13.008893+00:00",
+    "sources": [
+      "ApplyGuy/2027-New-Grad-Jobs"
+    ],
+    "title": "Software Engineer I, Fullstack (Search)",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8017340003",
+    "urls": [
+      "https://job-boards.greenhouse.io/affirm/jobs/8017340003"
+    ]
+  },
   "agave::engineer software stack": {
     "company": "Agave",
     "notified_at": "2026-11-08T17:50:13.370207+00:00",
@@ -3901,6 +3913,54 @@
     "urls": [
       "https://careers.garmin.com/jobs/19953?icims=1&lang=en-us",
       "https://careers.garmin.com/jobs/21486?icims=1&lang=en-us"
+    ]
+  },
+  "gdais::bonus engineer on platform referral services sign software": {
+    "company": "Gd Ais",
+    "notified_at": "2026-11-29T22:05:13.008893+00:00",
+    "sources": [
+      "ApplyGuy/2027-New-Grad-Jobs"
+    ],
+    "title": "Platform Services Software Engineer \u2013 Entry Level sign-on & referral bonus",
+    "url": "https://careers-gdms.icims.com/jobs/80580/platform-services-software-engineer-%e2%80%93-entry-level-sign-on-%26-referral-bonus/job",
+    "urls": [
+      "https://careers-gdms.icims.com/jobs/80580/platform-services-software-engineer-%e2%80%93-entry-level-sign-on-%26-referral-bonus/job"
+    ]
+  },
+  "gdais::embedded engineer software": {
+    "company": "Gd Ais",
+    "notified_at": "2026-11-29T22:05:13.008893+00:00",
+    "sources": [
+      "ApplyGuy/2027-New-Grad-Jobs"
+    ],
+    "title": "Embedded Software Engineer \u2013 Entry Level",
+    "url": "https://careers-gdms.icims.com/jobs/75161/embedded-software-engineer-%e2%80%93-entry-level/job",
+    "urls": [
+      "https://careers-gdms.icims.com/jobs/75161/embedded-software-engineer-%e2%80%93-entry-level/job"
+    ]
+  },
+  "gdais::engineer software": {
+    "company": "Gd Ais",
+    "notified_at": "2026-11-29T22:05:13.008893+00:00",
+    "sources": [
+      "ApplyGuy/2027-New-Grad-Jobs"
+    ],
+    "title": "Software Engineer \u2013 Entry Level",
+    "url": "https://careers-gdms.icims.com/jobs/75277/software-engineer-%e2%80%93-entry-level/job",
+    "urls": [
+      "https://careers-gdms.icims.com/jobs/75277/software-engineer-%e2%80%93-entry-level/job"
+    ]
+  },
+  "gdais::engineer software spring": {
+    "company": "Gd Ais",
+    "notified_at": "2026-11-29T22:05:13.008893+00:00",
+    "sources": [
+      "ApplyGuy/2027-New-Grad-Jobs"
+    ],
+    "title": "Entry Level Software Engineer (Spring 2027)",
+    "url": "https://careers-gdms.icims.com/jobs/75608/entry-level-software-engineer-%28spring-2027%29/job",
+    "urls": [
+      "https://careers-gdms.icims.com/jobs/75608/entry-level-software-engineer-%28spring-2027%29/job"
     ]
   },
   "gdit::automation developer process robotic uipath": {
@@ -9795,6 +9855,18 @@
     "url": "https://tjx.wd1.myworkdayjobs.com/en-US/tjx_external/job/San-Marcos-TX-78666/Customer-Experience-Coordinator--FRONT-END_REQ172722",
     "urls": [
       "https://tjx.wd1.myworkdayjobs.com/en-US/tjx_external/job/San-Marcos-TX-78666/Customer-Experience-Coordinator--FRONT-END_REQ172722"
+    ]
+  },
+  "tplink::embedded engineer software": {
+    "company": "Tplink",
+    "notified_at": "2026-11-29T22:05:13.008893+00:00",
+    "sources": [
+      "ApplyGuy/2027-New-Grad-Jobs"
+    ],
+    "title": "2026 Early Career Embedded Software Engineer",
+    "url": "https://tplink.wd503.myworkdayjobs.com/External/job/US-10-Mauchly/XMLNAME-2026-Early-Career-Embedded-Software-Engineer_R26_0000000032",
+    "urls": [
+      "https://tplink.wd503.myworkdayjobs.com/External/job/US-10-Mauchly/XMLNAME-2026-Early-Career-Embedded-Software-Engineer_R26_0000000032"
     ]
   },
   "trane::associate engineer software trace": {
