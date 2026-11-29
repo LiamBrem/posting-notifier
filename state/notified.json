@@ -345,15 +345,14 @@
   },
   "affirm::backend engineer infra software streaming": {
     "company": "Affirm",
-    "notified_at": "2026-11-22T00:35:15.020886+00:00",
+    "notified_at": "2026-11-29T21:35:12.470456+00:00",
     "sources": [
-      "SimplifyJobs/New-Grad-Positions"
+      "ApplyGuy/2027-New-Grad-Jobs"
     ],
-    "title": "Software Engineer 1 - Backend - Streaming Infra",
-    "url": "https://job-boards.greenhouse.io/affirm/jobs/8201471003",
+    "title": "Software Engineer I, Backend (Streaming Infra)",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8201469003",
     "urls": [
-      "https://job-boards.greenhouse.io/affirm/jobs/8201469003",
-      "https://job-boards.greenhouse.io/affirm/jobs/8201471003"
+      "https://job-boards.greenhouse.io/affirm/jobs/8201469003"
     ]
   },
   "affirm::disputes engineer fullstack platform software": {
