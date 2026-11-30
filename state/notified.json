@@ -5208,6 +5208,7 @@
     "title": "Early Career Consult Program - Associate Data Engineer",
     "url": "https://kyndryl.wd5.myworkdayjobs.com/kyndrylprofessionalcareers/job/Dallas-USDALFRI-Frisco-AI-HUB/Data-Engineer_R-66870",
     "urls": [
+      "https://kyndryl.wd5.myworkdayjobs.com/kyndrylearlycareers/job/Dallas-USDALFRI-Frisco-AI-HUB/Data-Engineer_R-66870-1",
       "https://kyndryl.wd5.myworkdayjobs.com/kyndrylprofessionalcareers/job/Dallas-USDALFRI-Frisco-AI-HUB/Data-Engineer_R-66870"
     ]
   },
@@ -5430,6 +5431,18 @@
     "url": "https://leidos.wd5.myworkdayjobs.com/external/job/Huntsville-AL/Entry-Level-Software-Tester_R-00196288",
     "urls": [
       "https://leidos.wd5.myworkdayjobs.com/external/job/Huntsville-AL/Entry-Level-Software-Tester_R-00196288"
+    ]
+  },
+  "lemonedge::engineer junior software": {
+    "company": "Lemonedge",
+    "notified_at": "2026-11-30T02:05:13.493055+00:00",
+    "sources": [
+      "ApplyGuy/2027-New-Grad-Jobs"
+    ],
+    "title": "Junior Software Engineer",
+    "url": "https://lemonedge.bamboohr.com/careers/117",
+    "urls": [
+      "https://lemonedge.bamboohr.com/careers/117"
     ]
   },
   "lexisnexisrisksolutions::accelerate boca engineer june program raton software tech": {
@@ -7296,6 +7309,18 @@
       "https://recruiting2.ultipro.com/pho1004phox/JobBoard/acd90700-5979-43ba-b9f1-2d34847188e0/OpportunityDetail?opportunityId=887af972-6506-40d8-a121-db264168ce36"
     ]
   },
+  "pimacounty::engineer itsd software": {
+    "company": "Pimacounty",
+    "notified_at": "2026-11-30T02:05:13.493055+00:00",
+    "sources": [
+      "ApplyGuy/2027-New-Grad-Jobs"
+    ],
+    "title": "ITSD - Software Engineer I",
+    "url": "https://pimacounty.wd5.myworkdayjobs.com/pimacareers/job/SUPERIOR-COURT/ITSD---Software-Engineer-I_JR104876",
+    "urls": [
+      "https://pimacounty.wd5.myworkdayjobs.com/pimacareers/job/SUPERIOR-COURT/ITSD---Software-Engineer-I_JR104876"
+    ]
+  },
   "pinterest::data master s scientist": {
     "company": "Pinterest",
     "notified_at": "2026-11-11T06:00:17.034052+00:00",
@@ -8191,17 +8216,14 @@
   },
   "salesforce::amts engineering software": {
     "company": "Salesforce",
-    "notified_at": "2026-11-11T06:00:17.034052+00:00",
+    "notified_at": "2026-11-30T02:05:13.493055+00:00",
     "sources": [
-      "SimplifyJobs/New-Grad-Positions",
-      "vanshb03/New-Grad-2027"
+      "ApplyGuy/2027-New-Grad-Jobs"
     ],
-    "title": "Software Engineering AMTS - College Grad",
-    "url": "https://go.vansh.nyc/1uh?s=A",
+    "title": "Software Engineering AMTS (College Grad)",
+    "url": "https://salesforce.wd12.myworkdayjobs.com/futureforce_newgradroles/job/California---San-Francisco/Software-Engineering-AMTS--College-Grad-_JR368047",
     "urls": [
-      "https://go.vansh.nyc/1uI?s=A",
-      "https://go.vansh.nyc/1uh?s=A",
-      "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-AMTS--College-Grad-_JR368047-1"
+      "https://salesforce.wd12.myworkdayjobs.com/futureforce_newgradroles/job/California---San-Francisco/Software-Engineering-AMTS--College-Grad-_JR368047"
     ]
   },
   "salesforce::associate engineering systems": {
@@ -10124,6 +10146,18 @@
     "url": "https://vizient.wd1.myworkdayjobs.com/vizient_careers/job/Irving-TX-75062-Vizient-Corporate-HQ/Associate-Software-Engineer--Hybrid-_35388R",
     "urls": [
       "https://vizient.wd1.myworkdayjobs.com/vizient_careers/job/Irving-TX-75062-Vizient-Corporate-HQ/Associate-Software-Engineer--Hybrid-_35388R"
+    ]
+  },
+  "vsg::engineer software": {
+    "company": "Vsg",
+    "notified_at": "2026-11-30T02:05:13.493055+00:00",
+    "sources": [
+      "ApplyGuy/2027-New-Grad-Jobs"
+    ],
+    "title": "Software Engineer I",
+    "url": "https://vsg.wd1.myworkdayjobs.com/vsg/job/Tampa-Bay-Lightning/Software-Engineer-I_R1264",
+    "urls": [
+      "https://vsg.wd1.myworkdayjobs.com/vsg/job/Tampa-Bay-Lightning/Software-Engineer-I_R1264"
     ]
   },
   "wavestone1::ai engineer stack": {
