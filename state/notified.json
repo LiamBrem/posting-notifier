@@ -1363,7 +1363,7 @@
   },
   "bask::backend engineer": {
     "company": "Bask",
-    "notified_at": "2026-11-27T21:00:26.809369+00:00",
+    "notified_at": "2026-12-01T01:40:17.758944+00:00",
     "sources": [
       "speedyapply/2027-SWE-College-Jobs"
     ],
@@ -1407,6 +1407,18 @@
     "url": "https://go.vansh.nyc/1wf?s=A",
     "urls": [
       "https://go.vansh.nyc/1wf?s=A"
+    ]
+  },
+  "bask::engineer junior merchant stack tools": {
+    "company": "Bask",
+    "notified_at": "2026-12-01T01:40:17.758944+00:00",
+    "sources": [
+      "speedyapply/2027-SWE-College-Jobs"
+    ],
+    "title": "Junior Full Stack Engineer - Merchant Tools",
+    "url": "https://apply.workable.com/bask-health-1/j/A48E0F40EA/",
+    "urls": [
+      "https://apply.workable.com/bask-health-1/j/A48E0F40EA/"
     ]
   },
   "bask::engineer product": {
@@ -1710,14 +1722,14 @@
   },
   "boeing::associate engineer experienced or software": {
     "company": "Boeing",
-    "notified_at": "2026-11-02T21:40:23.393577+00:00",
+    "notified_at": "2026-12-01T01:40:17.758944+00:00",
     "sources": [
       "speedyapply/2027-SWE-College-Jobs"
     ],
     "title": "Software Engineer - Associate or Experienced",
-    "url": "https://boeing.wd1.myworkdayjobs.com/en-US/external_careers/job/USA---Seal-Beach-CA/Software-Engineer--Associate-or-Experienced-_JR2026520956-1",
+    "url": "https://boeing.wd1.myworkdayjobs.com/en-US/external_subsidiary/job/USA---Colorado-Springs-CO/Software-Engineer--Associate-or-Experienced-_JR2026530221-2",
     "urls": [
-      "https://boeing.wd1.myworkdayjobs.com/en-US/external_careers/job/USA---Seal-Beach-CA/Software-Engineer--Associate-or-Experienced-_JR2026520956-1"
+      "https://boeing.wd1.myworkdayjobs.com/en-US/external_subsidiary/job/USA---Colorado-Springs-CO/Software-Engineer--Associate-or-Experienced-_JR2026530221-2"
     ]
   },
   "boeing::associate engineer experienced or software systems": {
@@ -1884,6 +1896,8 @@
     "title": "DevOps Engineer",
     "url": "https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/McLean-VA/DevOps-Engineer_R0253779",
     "urls": [
+      "https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/McLean-VA/DevOps-Engineer_R0253745",
+      "https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/McLean-VA/DevOps-Engineer_R0253776",
       "https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/McLean-VA/DevOps-Engineer_R0253779",
       "https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/San-Antonio-TX/DevOps-Engineer_R0253780"
     ]
@@ -3794,7 +3808,8 @@
     "company": "Gd Ais",
     "notified_at": "2026-11-29T22:05:13.008893+00:00",
     "sources": [
-      "ApplyGuy/2027-New-Grad-Jobs"
+      "ApplyGuy/2027-New-Grad-Jobs",
+      "speedyapply/2027-SWE-College-Jobs"
     ],
     "title": "Embedded Software Engineer \u2013 Entry Level",
     "url": "https://careers-gdms.icims.com/jobs/75161/embedded-software-engineer-%e2%80%93-entry-level/job",
@@ -3836,6 +3851,18 @@
     "url": "https://gdit.wd5.myworkdayjobs.com/en-US/gdit_empl_ref/job/USA-LA-Home-Office-LAHOME/UiPath-Robotic-Process-Automation-Developer_RQ232614-1",
     "urls": [
       "https://gdit.wd5.myworkdayjobs.com/en-US/gdit_empl_ref/job/USA-LA-Home-Office-LAHOME/UiPath-Robotic-Process-Automation-Developer_RQ232614-1"
+    ]
+  },
+  "geaerospace::associate aviation bohemia embedded engineer ge ny systems": {
+    "company": "GE Aerospace",
+    "notified_at": "2026-12-01T01:40:17.758944+00:00",
+    "sources": [
+      "speedyapply/2027-SWE-College-Jobs"
+    ],
+    "title": "GE Aviation Associate Embedded Systems Engineer - Bohemia - NY",
+    "url": "https://geaerospace.wd5.myworkdayjobs.com/en-US/ge_externalsite/job/Bohemia/GE-Aviation-Associate-Embedded-Systems-Engineer--Bohemia--NY-_R5043781-1",
+    "urls": [
+      "https://geaerospace.wd5.myworkdayjobs.com/en-US/ge_externalsite/job/Bohemia/GE-Aviation-Associate-Embedded-Systems-Engineer--Bohemia--NY-_R5043781-1"
     ]
   },
   "geaerospace::design engineer fpga verification": {
@@ -4262,6 +4289,18 @@
     "url": "https://homedepot.wd5.myworkdayjobs.com/en-US/careerdepot/job/GEORGIA---VIRTUAL---GA01/Cybersecurity-Software-Engineer-II---ML---AI--Remote-_Req193044",
     "urls": [
       "https://homedepot.wd5.myworkdayjobs.com/en-US/careerdepot/job/GEORGIA---VIRTUAL---GA01/Cybersecurity-Software-Engineer-II---ML---AI--Remote-_Req193044"
+    ]
+  },
+  "homedepot::ai engineer ii ml software": {
+    "company": "Home Depot",
+    "notified_at": "2026-12-01T01:40:17.758944+00:00",
+    "sources": [
+      "speedyapply/2027-SWE-College-Jobs"
+    ],
+    "title": "Software Engineer II - ML & AI",
+    "url": "https://homedepot.wd5.myworkdayjobs.com/en-US/careerdepot/job/GEORGIA---VIRTUAL---GA01/Software-Engineer-II---ML---AI_Req199971",
+    "urls": [
+      "https://homedepot.wd5.myworkdayjobs.com/en-US/careerdepot/job/GEORGIA---VIRTUAL---GA01/Software-Engineer-II---ML---AI_Req199971"
     ]
   },
   "homedepot::chain core engineer ii software sourcing supply": {
@@ -6418,6 +6457,18 @@
       "https://go.vansh.nyc/1iB?s=A"
     ]
   },
+  "northropgrumman::associate embedded engineer roy software ut": {
+    "company": "Northrop Grumman",
+    "notified_at": "2026-12-01T01:40:17.758944+00:00",
+    "sources": [
+      "speedyapply/2027-SWE-College-Jobs"
+    ],
+    "title": "2027 Associate Embedded Software Engineer - Roy UT",
+    "url": "https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Utah-Roy/XMLNAME-2027-Associate-Embedded-Software-Engineer---Roy-UT_R10262293-1",
+    "urls": [
+      "https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Utah-Roy/XMLNAME-2027-Associate-Embedded-Software-Engineer---Roy-UT_R10262293-1"
+    ]
+  },
   "northropgrumman::associate embedded engineer software": {
     "company": "Northrop Grumman",
     "notified_at": "2026-11-30T23:45:15.234640+00:00",
@@ -6489,6 +6540,18 @@
     "url": "https://go.vansh.nyc/1hF?s=A",
     "urls": [
       "https://go.vansh.nyc/1hF?s=A"
+    ]
+  },
+  "northropgrumman::dulles engineer software va": {
+    "company": "Northrop Grumman",
+    "notified_at": "2026-12-01T01:40:17.758944+00:00",
+    "sources": [
+      "speedyapply/2027-SWE-College-Jobs"
+    ],
+    "title": "2027 Software Engineer Dulles VA",
+    "url": "https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Virginia-Dulles/XMLNAME-2027-Software-Engineer-Dulles-VA_R10256306",
+    "urls": [
+      "https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Virginia-Dulles/XMLNAME-2027-Software-Engineer-Dulles-VA_R10256306"
     ]
   },
   "northropgrumman::engineer software": {
@@ -7453,7 +7516,7 @@
   },
   "raytheon::control engineer flight software": {
     "company": "Raytheon",
-    "notified_at": "2026-11-01T17:50:12.348430+00:00",
+    "notified_at": "2026-12-01T01:40:17.758944+00:00",
     "sources": [
       "speedyapply/2027-SWE-College-Jobs"
     ],
@@ -7527,15 +7590,28 @@
   },
   "raytheon::engineer software": {
     "company": "Raytheon",
-    "notified_at": "2026-11-16T21:55:36.988433+00:00",
+    "notified_at": "2026-12-01T01:40:17.758944+00:00",
     "sources": [
       "speedyapply/2027-SWE-College-Jobs"
     ],
     "title": "Software Engineer I - Onsite",
-    "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-143--855-35Th-St-NE--BLDG-143/Software-Engineer-I--Onsite-_01888058",
+    "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-105--400-Collins-Rd-NE--BLDG-105/Software-Engineer-I--Onsite-_01879214",
     "urls": [
+      "https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-AZ-TUCSON-805--1151-E-Hermans-Rd--BLDG-805/Software-Engineer-I----Onsite-_01884645",
       "https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-105--400-Collins-Rd-NE--BLDG-105/Software-Engineer-I--Onsite-_01879214",
-      "https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-143--855-35Th-St-NE--BLDG-143/Software-Engineer-I--Onsite-_01888058"
+      "https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-124--400-Collins-Rd-NE--BLDG-124/Software-Engineer-I--Onsite-_01889952"
+    ]
+  },
+  "raytheon::engineer software stack": {
+    "company": "Raytheon",
+    "notified_at": "2026-12-01T01:40:17.758944+00:00",
+    "sources": [
+      "speedyapply/2027-SWE-College-Jobs"
+    ],
+    "title": "Full Stack Software Engineer I - Onsite",
+    "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-CA-SAN-DIEGO-SD1--8650-Balboa-Ave--SAN-ANTONIO-BLDG/Full-Stack-Software-Engineer-I--Onsite-_01881492",
+    "urls": [
+      "https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-CA-SAN-DIEGO-SD1--8650-Balboa-Ave--SAN-ANTONIO-BLDG/Full-Stack-Software-Engineer-I--Onsite-_01881492"
     ]
   },
   "realm::engineer software": {
@@ -7622,6 +7698,18 @@
     "url": "https://job-boards.greenhouse.io/rivasolutionsinc/jobs/4525170009",
     "urls": [
       "https://job-boards.greenhouse.io/rivasolutionsinc/jobs/4525170009"
+    ]
+  },
+  "riversideresearchinstitute::engineer jr software": {
+    "company": "Riverside Research Institute",
+    "notified_at": "2026-12-01T01:40:17.758944+00:00",
+    "sources": [
+      "speedyapply/2027-SWE-College-Jobs"
+    ],
+    "title": "Jr Software Engineer",
+    "url": "https://careers-riversideresearch.icims.com/jobs/4454/jr-software-engineer/job",
+    "urls": [
+      "https://careers-riversideresearch.icims.com/jobs/4454/jr-software-engineer/job"
     ]
   },
   "rli::associate engineer software": {
@@ -8936,6 +9024,18 @@
     "url": "https://go.vansh.nyc/1Hx?s=A",
     "urls": [
       "https://go.vansh.nyc/1Hx?s=A"
+    ]
+  },
+  "soundexchange::business engineer software tech": {
+    "company": "SoundExchange",
+    "notified_at": "2026-12-01T01:40:17.758944+00:00",
+    "sources": [
+      "speedyapply/2027-SWE-College-Jobs"
+    ],
+    "title": "Software Engineer - New Business/New Tech",
+    "url": "https://job-boards.greenhouse.io/soundexchangeinc/jobs/5289191007",
+    "urls": [
+      "https://job-boards.greenhouse.io/soundexchangeinc/jobs/5289191007"
     ]
   },
   "spacex::aerospace engineer software starfall": {
