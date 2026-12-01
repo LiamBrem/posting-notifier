@@ -9137,6 +9137,18 @@
       "https://starfish.wd501.myworkdayjobs.com/careers/job/Huntsville-AL/Entry-Level-Modeling---Simulation-Software-Engineer_R2206-1"
     ]
   },
+  "starfish::engineer software": {
+    "company": "Starfish",
+    "notified_at": "2026-12-01T00:30:18.143400+00:00",
+    "sources": [
+      "ApplyGuy/2027-New-Grad-Jobs"
+    ],
+    "title": "Entry Level Software Engineer",
+    "url": "https://starfish.wd501.myworkdayjobs.com/careers/job/Huntsville-AL/Entry-Level-Software-Engineer_R2232",
+    "urls": [
+      "https://starfish.wd501.myworkdayjobs.com/careers/job/Huntsville-AL/Entry-Level-Software-Engineer_R2232"
+    ]
+  },
   "strada::engineer software": {
     "company": "Strada",
     "notified_at": "2026-11-03T22:20:13.501986+00:00",
@@ -9359,6 +9371,18 @@
     "url": "https://themis-insight.breezy.hr/p/95e32cca797f-software-engineer-1-3-data",
     "urls": [
       "https://themis-insight.breezy.hr/p/95e32cca797f-software-engineer-1-3-data"
+    ]
+  },
+  "thinkbrg::engineer junior software": {
+    "company": "Thinkbrg",
+    "notified_at": "2026-12-01T00:30:18.143400+00:00",
+    "sources": [
+      "ApplyGuy/2027-New-Grad-Jobs"
+    ],
+    "title": "Junior Software Engineer",
+    "url": "https://thinkbrg.wd5.myworkdayjobs.com/brg_external_career_site/job/Chicago-IL/Junior-Software-Engineer_JR101279",
+    "urls": [
+      "https://thinkbrg.wd5.myworkdayjobs.com/brg_external_career_site/job/Chicago-IL/Junior-Software-Engineer_JR101279"
     ]
   },
   "thirdbridge::associate engineer junior software": {
