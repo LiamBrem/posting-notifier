@@ -1,16 +1,4 @@
 {
-  "650expo::engineer infrastructure": {
-    "company": "650 Industries, Inc. (\"Expo\")",
-    "notified_at": "2026-11-01T04:50:11.053511+00:00",
-    "sources": [
-      "ApplyGuy/2027-New-Grad-Jobs"
-    ],
-    "title": "Infrastructure Engineer (Early Career)",
-    "url": "https://ats.rippling.com/expo/jobs/127cee2c-03fc-496a-90fc-b71f61e46434",
-    "urls": [
-      "https://ats.rippling.com/expo/jobs/127cee2c-03fc-496a-90fc-b71f61e46434"
-    ]
-  },
   "9to9softwaresolutions::developer software": {
     "company": "9to9 Software Solutions",
     "notified_at": "2026-11-18T03:05:11.176190+00:00",
@@ -6664,6 +6652,7 @@
     "title": "Deep Learning Software Engineer, Inference and Model Optimization - New College Grad 2027",
     "url": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Deep-Learning-Software-Engineer--Inference-and-Model-Optimization---New-College-Grad-2027_JR2030928",
     "urls": [
+      "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Software-Engineer--Inference-and-Model-Optimization---New-College-Grad-2027_JR2030928",
       "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Deep-Learning-Software-Engineer--Inference-and-Model-Optimization---New-College-Grad-2027_JR2030928"
     ]
   },
