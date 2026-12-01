@@ -5839,7 +5839,8 @@
     "company": "Meyer Distributing",
     "notified_at": "2026-12-01T01:15:16.508763+00:00",
     "sources": [
-      "ApplyGuy/2027-New-Grad-Jobs"
+      "ApplyGuy/2027-New-Grad-Jobs",
+      "SimplifyJobs/New-Grad-Positions"
     ],
     "title": "Junior Full Stack Developer",
     "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4699129",
@@ -8982,14 +8983,14 @@
   },
   "snc::engineer software": {
     "company": "Snc",
-    "notified_at": "2026-11-24T14:20:17.969737+00:00",
+    "notified_at": "2026-12-01T03:05:15.242078+00:00",
     "sources": [
       "ApplyGuy/2027-New-Grad-Jobs"
     ],
     "title": "Software Engineer I",
-    "url": "https://snc.wd1.myworkdayjobs.com/snc_external_career_site/job/Lone-Tree-CO/Software-Engineer-I_R0031455",
+    "url": "https://snc.wd1.myworkdayjobs.com/snc_external_career_site/job/Lone-Tree-CO/Software-Engineer-I_R0031292",
     "urls": [
-      "https://snc.wd1.myworkdayjobs.com/snc_external_career_site/job/Lone-Tree-CO/Software-Engineer-I_R0031455"
+      "https://snc.wd1.myworkdayjobs.com/snc_external_career_site/job/Lone-Tree-CO/Software-Engineer-I_R0031292"
     ]
   },
   "solace::associate engineer software": {
