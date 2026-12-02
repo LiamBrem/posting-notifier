@@ -7424,34 +7424,6 @@
       "https://go.vansh.nyc/1OP?s=A"
     ]
   },
-  "qualtrics::data development engineer platform software": {
-    "company": "Qualtrics",
-    "notified_at": "2026-11-02T21:35:12.954181+00:00",
-    "sources": [
-      "ApplyGuy/2027-New-Grad-Jobs",
-      "SimplifyJobs/New-Grad-Positions",
-      "speedyapply/2027-SWE-College-Jobs"
-    ],
-    "title": "Software Development Engineer I - Data Platform",
-    "url": "https://www.qualtrics.com/careers/us/en/job/8334245?gh_jid=8334245",
-    "urls": [
-      "https://www.qualtrics.com/careers/us/en/job/8334245?gh_jid=8334245"
-    ]
-  },
-  "qualtrics::engineer software xmd": {
-    "company": "Qualtrics",
-    "notified_at": "2026-11-02T21:35:12.954181+00:00",
-    "sources": [
-      "ApplyGuy/2027-New-Grad-Jobs",
-      "SimplifyJobs/New-Grad-Positions",
-      "speedyapply/2027-SWE-College-Jobs"
-    ],
-    "title": "Software Engineer I - XMD",
-    "url": "https://www.qualtrics.com/careers/us/en/job/8325652?gh_jid=8325652",
-    "urls": [
-      "https://www.qualtrics.com/careers/us/en/job/8325652?gh_jid=8325652"
-    ]
-  },
   "quantiq::developer software": {
     "company": "Quantiq",
     "notified_at": "2026-11-23T16:25:14.320685+00:00",
@@ -9004,19 +8976,6 @@
     "url": "https://jobs.smartrecruiters.com/Skyward1/744000159208369-software-quality-specialist?oga=true",
     "urls": [
       "https://jobs.smartrecruiters.com/Skyward1/744000159208369-software-quality-specialist?oga=true"
-    ]
-  },
-  "smartsheet::eligible engineer software": {
-    "company": "Smartsheet",
-    "notified_at": "2026-11-02T21:35:12.954181+00:00",
-    "sources": [
-      "ApplyGuy/2027-New-Grad-Jobs",
-      "speedyapply/2027-SWE-College-Jobs"
-    ],
-    "title": "Software Engineer I (Remote Eligible)",
-    "url": "https://job-boards.greenhouse.io/smartsheet/jobs/8347710",
-    "urls": [
-      "https://job-boards.greenhouse.io/smartsheet/jobs/8347710"
     ]
   },
   "smx::5510 engineer junior software": {
