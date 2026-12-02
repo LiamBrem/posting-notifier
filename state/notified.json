@@ -7817,12 +7817,14 @@
     "company": "Rivet Industries",
     "notified_at": "2026-12-02T01:40:15.781422+00:00",
     "sources": [
-      "ApplyGuy/2027-New-Grad-Jobs"
+      "ApplyGuy/2027-New-Grad-Jobs",
+      "SimplifyJobs/New-Grad-Positions"
     ],
     "title": "Software Engineer, XR Team (New Grads)",
     "url": "https://jobs.ashbyhq.com/rivet/e596c753-ddba-473e-8109-3fd4f02750df",
     "urls": [
-      "https://jobs.ashbyhq.com/rivet/e596c753-ddba-473e-8109-3fd4f02750df"
+      "https://jobs.ashbyhq.com/rivet/e596c753-ddba-473e-8109-3fd4f02750df",
+      "https://jobs.ashbyhq.com/rivet/e596c753-ddba-473e-8109-3fd4f02750df/application?embed=true"
     ]
   },
   "rli::associate engineer software": {
