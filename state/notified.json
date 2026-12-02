@@ -682,18 +682,6 @@
       "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Junior-Software-Developer_R0175040"
     ]
   },
-  "amentum::developer simulink software": {
-    "company": "Amentum",
-    "notified_at": "2026-11-02T21:40:23.393577+00:00",
-    "sources": [
-      "speedyapply/2027-SWE-College-Jobs"
-    ],
-    "title": "Simulink Software Developer",
-    "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Simulink-Software-Developer_R0168128-1",
-    "urls": [
-      "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Simulink-Software-Developer_R0168128-1"
-    ]
-  },
   "amentum::engineer software": {
     "company": "Amentum",
     "notified_at": "2026-11-28T01:05:13.846745+00:00",
@@ -1961,18 +1949,6 @@
       "https://thinkbrg.wd5.myworkdayjobs.com/en-US/BRG_External_Career_Site/job/Chicago-IL/Junior-Software-Engineer_JR101279"
     ]
   },
-  "brownbrown::developer hubspot junior": {
-    "company": "Brown & Brown",
-    "notified_at": "2026-11-02T21:40:23.393577+00:00",
-    "sources": [
-      "speedyapply/2027-SWE-College-Jobs"
-    ],
-    "title": "Junior HubSpot Developer",
-    "url": "https://bbinsurance.wd1.myworkdayjobs.com/en-US/careers/job/Plano-TX-USA/Junior-HubSpot-Developer_R26_0000003694",
-    "urls": [
-      "https://bbinsurance.wd1.myworkdayjobs.com/en-US/careers/job/Plano-TX-USA/Junior-HubSpot-Developer_R26_0000003694"
-    ]
-  },
   "brunoindependentlivingaids::ai developer focus junior software": {
     "company": "Bruno Independent Living Aids",
     "notified_at": "2026-11-05T08:35:12.393879+00:00",
@@ -2729,18 +2705,6 @@
     "url": "https://americas-cookmedical.icims.com/jobs/20446/software-engineer-1%2c-full-stack/job",
     "urls": [
       "https://americas-cookmedical.icims.com/jobs/20446/software-engineer-1%2c-full-stack/job"
-    ]
-  },
-  "cooperuniversityhealthcare::analytics and developer reporting": {
-    "company": "Cooper University Health Care",
-    "notified_at": "2026-11-02T21:40:23.393577+00:00",
-    "sources": [
-      "speedyapply/2027-SWE-College-Jobs"
-    ],
-    "title": "Reporting and Analytics Developer",
-    "url": "https://careers-cooperhealth.icims.com/jobs/86865/reporting-and-analytics-developer/job",
-    "urls": [
-      "https://careers-cooperhealth.icims.com/jobs/86865/reporting-and-analytics-developer/job"
     ]
   },
   "coreintels::analyst data": {
@@ -6648,6 +6612,18 @@
     "urls": [
       "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Software-Engineer--Inference-and-Model-Optimization---New-College-Grad-2027_JR2030928",
       "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Deep-Learning-Software-Engineer--Inference-and-Model-Optimization---New-College-Grad-2027_JR2030928"
+    ]
+  },
+  "nvidia::backend compiler engineer": {
+    "company": "NVIDIA",
+    "notified_at": "2026-12-02T21:45:18.045540+00:00",
+    "sources": [
+      "vanshb03/New-Grad-2027"
+    ],
+    "title": "Backend Compiler Engineer",
+    "url": "https://go.vansh.nyc/1Ps?s=A",
+    "urls": [
+      "https://go.vansh.nyc/1Ps?s=A"
     ]
   },
   "nvidia::communications deep engineer framework learning": {
