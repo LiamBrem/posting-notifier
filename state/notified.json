@@ -1700,17 +1700,14 @@
   },
   "boeing::associate engineer software": {
     "company": "Boeing",
-    "notified_at": "2026-11-24T14:20:17.969737+00:00",
+    "notified_at": "2026-12-02T21:10:30.357557+00:00",
     "sources": [
       "ApplyGuy/2027-New-Grad-Jobs"
     ],
     "title": "Associate Software Engineer",
-    "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Maryland-Heights-MO/Associate-Software-Engineer_JR2026526419",
+    "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Daytona-Beach-FL/Associate-Software-Engineer_JR2026528753-1",
     "urls": [
-      "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Albuquerque-NM/Associate-Software-Engineer_JR2026528420-1",
-      "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Maryland-Heights-MO/Associate-Software-Engineer_JR2026526419",
-      "https://boeing.wd1.myworkdayjobs.com/external_careers/job/USA---Albuquerque-NM/Associate-Software-Engineer_JR2026528420-1",
-      "https://boeing.wd1.myworkdayjobs.com/external_careers/job/USA---Maryland-Heights-MO/Associate-Software-Engineer_JR2026526419"
+      "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Daytona-Beach-FL/Associate-Software-Engineer_JR2026528753-1"
     ]
   },
   "boeing::developer engineer software": {
@@ -1763,6 +1760,18 @@
     "url": "https://go.vansh.nyc/1y8?s=A",
     "urls": [
       "https://go.vansh.nyc/1y8?s=A"
+    ]
+  },
+  "boeing::engineer software test": {
+    "company": "Boeing",
+    "notified_at": "2026-12-02T21:10:30.357557+00:00",
+    "sources": [
+      "ApplyGuy/2027-New-Grad-Jobs"
+    ],
+    "title": "Entry-Level Software Test Engineer",
+    "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Maryland-Heights-MO/Entry-Level-Software-Test-Engineer_JR2026526326-1",
+    "urls": [
+      "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Maryland-Heights-MO/Entry-Level-Software-Test-Engineer_JR2026526326-1"
     ]
   },
   "boeing::engineer software test verification": {
