@@ -3879,16 +3879,14 @@
   },
   "generaldynamicsmission::engineer software": {
     "company": "General Dynamics Mission Systems",
-    "notified_at": "2026-11-05T08:35:12.393879+00:00",
+    "notified_at": "2026-12-02T16:05:15.588796+00:00",
     "sources": [
       "SimplifyJobs/New-Grad-Positions"
     ],
-    "title": "Software Engineer - Entry Level",
-    "url": "https://careers-gdms.icims.com/jobs/74471/job?mobile=true&needsRedirect=false",
+    "title": "Software Engineer Entry Level",
+    "url": "https://careers-gdms.icims.com/jobs/84313/job?mobile=true&needsRedirect=false",
     "urls": [
-      "https://careers-gdms.icims.com/jobs/74471/job?mobile=true&needsRedirect=false",
-      "https://careers-gdms.icims.com/jobs/75608/job?mobile=true&needsRedirect=false",
-      "https://careers-gdms.icims.com/jobs/75792/job?mobile=true&needsRedirect=false"
+      "https://careers-gdms.icims.com/jobs/84313/job?mobile=true&needsRedirect=false"
     ]
   },
   "generalmatter::automation controls engineer": {
@@ -6699,18 +6697,6 @@
     "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineer--DL-Kernel-Libraries---New-College-Grad-2027_JR2027337",
     "urls": [
       "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineer--DL-Kernel-Libraries---New-College-Grad-2027_JR2027337"
-    ]
-  },
-  "ocado::engineer software": {
-    "company": "Ocado Group",
-    "notified_at": "2026-11-02T16:05:13.431619+00:00",
-    "sources": [
-      "SimplifyJobs/New-Grad-Positions"
-    ],
-    "title": "Software Engineer New Grad",
-    "url": "https://careers.ocadogroup.com/jobs/details?gh_jid=5018802101&gh_jid=5018802101",
-    "urls": [
-      "https://careers.ocadogroup.com/jobs/details?gh_jid=5018802101&gh_jid=5018802101"
     ]
   },
   "oldmissioncapital::engineer production trading": {
