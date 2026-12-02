@@ -2156,6 +2156,18 @@
       "https://careers.capgemini.com/job/Telford-Graduate-Software-Engineering-Programme-2027-1/1443172033/?ats=successfactors"
     ]
   },
+  "capitalone::card engineer expansion software": {
+    "company": "Capital One",
+    "notified_at": "2026-12-02T23:35:13.589892+00:00",
+    "sources": [
+      "SimplifyJobs/New-Grad-Positions"
+    ],
+    "title": "Software Engineer New Grad - Card Expansion",
+    "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Associate--Software-Engineer--New-Grad-Card-Expansion_R1006041",
+    "urls": [
+      "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Associate--Software-Engineer--New-Grad-Card-Expansion_R1006041"
+    ]
+  },
   "captivationsoftware::aws confluence engineer java jira mapreduce maven software": {
     "company": "Captivation Software",
     "notified_at": "2026-11-04T19:00:19.320073+00:00",
@@ -2956,18 +2968,6 @@
       "https://go.vansh.nyc/1mS?s=A"
     ]
   },
-  "databricks::engineer software": {
-    "company": "\ud83d\udd25 Databricks",
-    "notified_at": "2026-11-02T23:35:12.394276+00:00",
-    "sources": [
-      "SimplifyJobs/New-Grad-Positions"
-    ],
-    "title": "Software Engineer New Grad",
-    "url": "https://boards.greenhouse.io/embed/job_app?token=8847747002",
-    "urls": [
-      "https://boards.greenhouse.io/embed/job_app?token=8847747002"
-    ]
-  },
   "datalabusa::developer production programmer sql": {
     "company": "DataLab USA",
     "notified_at": "2026-11-24T22:15:16.299593+00:00",
@@ -3695,15 +3695,14 @@
   },
   "garmin::engineer software": {
     "company": "Garmin",
-    "notified_at": "2026-11-22T00:35:15.020886+00:00",
+    "notified_at": "2026-12-02T23:35:13.589892+00:00",
     "sources": [
       "SimplifyJobs/New-Grad-Positions"
     ],
     "title": "Software Engineer 1",
-    "url": "https://careers.garmin.com/jobs/21486?icims=1&lang=en-us",
+    "url": "https://careers.garmin.com/jobs/23237?icims=1&lang=en-us",
     "urls": [
-      "https://careers.garmin.com/jobs/19953?icims=1&lang=en-us",
-      "https://careers.garmin.com/jobs/21486?icims=1&lang=en-us"
+      "https://careers.garmin.com/jobs/23237?icims=1&lang=en-us"
     ]
   },
   "gdais::bonus engineer on platform referral services sign software": {
@@ -6654,12 +6653,14 @@
     "company": "NVIDIA",
     "notified_at": "2026-12-02T21:45:18.045540+00:00",
     "sources": [
+      "SimplifyJobs/New-Grad-Positions",
       "vanshb03/New-Grad-2027"
     ],
     "title": "Backend Compiler Engineer",
     "url": "https://go.vansh.nyc/1Ps?s=A",
     "urls": [
-      "https://go.vansh.nyc/1Ps?s=A"
+      "https://go.vansh.nyc/1Ps?s=A",
+      "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Backend-Compiler-Engineer---New-College-Grad-2026_JR2021242"
     ]
   },
   "nvidia::communications deep engineer framework learning": {
@@ -8043,13 +8044,15 @@
     "company": "RTX",
     "notified_at": "2026-12-01T02:15:17.567784+00:00",
     "sources": [
-      "ApplyGuy/2027-New-Grad-Jobs"
+      "ApplyGuy/2027-New-Grad-Jobs",
+      "SimplifyJobs/New-Grad-Positions"
     ],
     "title": "Software Engineer I (Onsite)",
     "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-130--5350-C-Ave-NE--BLDG-130/Software-Engineer-I--Onsite-_01891149",
     "urls": [
       "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-130--5350-C-Ave-NE--BLDG-130/Software-Engineer-I--Onsite-_01891149",
-      "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-UT-WEST-VALLEY-CITY-338--1127--1128-w-2400-S--BLDG-338/Software-Engineer-I--Onsite-_01875568"
+      "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-UT-WEST-VALLEY-CITY-338--1127--1128-w-2400-S--BLDG-338/Software-Engineer-I--Onsite-_01875568",
+      "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-VA-STERLING-291--22640-Davis-Dr--DAVIS/Software-Engineer-I--Onsite-_01892376"
     ]
   },
   "rtx::engineer software stack": {
