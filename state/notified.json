@@ -4713,7 +4713,8 @@
     "company": "Intuitive Research and Technology Corporation (INTUITIVE\u00ae)",
     "notified_at": "2026-12-01T21:30:20.350319+00:00",
     "sources": [
-      "ApplyGuy/2027-New-Grad-Jobs"
+      "ApplyGuy/2027-New-Grad-Jobs",
+      "SimplifyJobs/New-Grad-Positions"
     ],
     "title": "Entry Level Software Engineer",
     "url": "https://intuitive.wd1.myworkdayjobs.com/irtc_careers/job/Huntsville-AL/Entry-Level-Software-Engineer_2627-168",
@@ -8316,12 +8317,16 @@
     "company": "Scout AI",
     "notified_at": "2026-12-02T00:00:28.407664+00:00",
     "sources": [
+      "ApplyGuy/2027-New-Grad-Jobs",
+      "SimplifyJobs/New-Grad-Positions",
       "vanshb03/New-Grad-2027"
     ],
     "title": "New Grad 2027: Software Engineer, Agent Harnessing",
     "url": "https://go.vansh.nyc/1Op?s=A",
     "urls": [
-      "https://go.vansh.nyc/1Op?s=A"
+      "https://go.vansh.nyc/1Op?s=A",
+      "https://jobs.ashbyhq.com/scout-ai/1646dcb9-ed6d-468f-a2a6-c088fe92e48e",
+      "https://jobs.ashbyhq.com/scout-ai/1646dcb9-ed6d-468f-a2a6-c088fe92e48e/application?embed=true"
     ]
   },
   "scoutai::core engineer software systems": {
