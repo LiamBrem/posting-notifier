@@ -5239,16 +5239,14 @@
   },
   "l3harris::associate engineer software": {
     "company": "L3Harris Technologies",
-    "notified_at": "2026-11-04T15:50:17.501281+00:00",
+    "notified_at": "2026-12-02T04:15:16.150931+00:00",
     "sources": [
       "vanshb03/New-Grad-2027"
     ],
     "title": "Associate, Software Engineer",
-    "url": "https://go.vansh.nyc/1gD?s=A",
+    "url": "https://go.vansh.nyc/1OO?s=A",
     "urls": [
-      "https://go.vansh.nyc/1gD?s=A",
-      "https://go.vansh.nyc/1gE?s=A",
-      "https://go.vansh.nyc/1kJ?s=A"
+      "https://go.vansh.nyc/1OO?s=A"
     ]
   },
   "l3harris::associate engineering software": {
@@ -7477,6 +7475,18 @@
     "url": "https://careers.qualcomm.com/careers/job/446721803210",
     "urls": [
       "https://careers.qualcomm.com/careers/job/446721803210"
+    ]
+  },
+  "qualcomm::engineer software": {
+    "company": "Qualcomm",
+    "notified_at": "2026-12-02T04:15:16.150931+00:00",
+    "sources": [
+      "vanshb03/New-Grad-2027"
+    ],
+    "title": "Software Engineer",
+    "url": "https://go.vansh.nyc/1OP?s=A",
+    "urls": [
+      "https://go.vansh.nyc/1OP?s=A"
     ]
   },
   "qualtrics::data development engineer platform software": {
