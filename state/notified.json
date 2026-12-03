@@ -1562,6 +1562,18 @@
       "https://jobs.workable.com/view/aAqxSxgnFjA3Lc1h8Cv1dB/remote-software-engineer%2C-early-career-in-united-states-at-bask-health"
     ]
   },
+  "bcbst::associate data engineer": {
+    "company": "Bcbst",
+    "notified_at": "2026-12-03T19:20:15.205453+00:00",
+    "sources": [
+      "ApplyGuy/2027-New-Grad-Jobs"
+    ],
+    "title": "Associate Data Engineer I",
+    "url": "https://bcbst.wd1.myworkdayjobs.com/external/job/USA-TN-Chattanooga-Remote/Associate-Data-Engineer-I_R-52187",
+    "urls": [
+      "https://bcbst.wd1.myworkdayjobs.com/external/job/USA-TN-Chattanooga-Remote/Associate-Data-Engineer-I_R-52187"
+    ]
+  },
   "bcore::developer junior software": {
     "company": "Bcore",
     "notified_at": "2026-11-05T08:35:12.393879+00:00",
@@ -10599,7 +10611,7 @@
   },
   "visa::associate data engineer": {
     "company": "Visa",
-    "notified_at": "2026-11-14T15:35:10.617702+00:00",
+    "notified_at": "2026-12-03T19:20:15.205453+00:00",
     "sources": [
       "ApplyGuy/2027-New-Grad-Jobs"
     ],
