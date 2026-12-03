@@ -5203,18 +5203,6 @@
       "https://kla.wd1.myworkdayjobs.com/en-US/search/job/Ann-Arbor-MI/Software-Engineer---Embedded-Software-Firmware-Development---Embedded-Image-Processing--_2636711-1"
     ]
   },
-  "kla::engineer master s software": {
-    "company": "KLA",
-    "notified_at": "2026-11-03T18:50:22.893487+00:00",
-    "sources": [
-      "vanshb03/New-Grad-2027"
-    ],
-    "title": "Software Engineer (Master's)",
-    "url": "https://go.vansh.nyc/1dU?s=A",
-    "urls": [
-      "https://go.vansh.nyc/1dU?s=A"
-    ]
-  },
   "kla::engineer software": {
     "company": "KLA",
     "notified_at": "2026-11-03T19:25:20.816623+00:00",
@@ -9348,20 +9336,6 @@
     "url": "https://go.vansh.nyc/1gU?s=A",
     "urls": [
       "https://go.vansh.nyc/1gU?s=A"
-    ]
-  },
-  "spacex::engineer enterprise software starlink": {
-    "company": "SpaceX",
-    "notified_at": "2026-11-03T18:50:22.893487+00:00",
-    "sources": [
-      "speedyapply/2027-SWE-College-Jobs",
-      "vanshb03/New-Grad-2027"
-    ],
-    "title": "Software Engineer, Starlink Enterprise",
-    "url": "https://go.vansh.nyc/1dT?s=A",
-    "urls": [
-      "https://boards.greenhouse.io/spacex/jobs/8927257002?gh_jid=8927257002",
-      "https://go.vansh.nyc/1dT?s=A"
     ]
   },
   "spacex::engineer ground network software starlink": {
