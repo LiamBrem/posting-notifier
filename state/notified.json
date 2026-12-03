@@ -6415,6 +6415,18 @@
       "https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Colorado-Boulder/XMLNAME-2027-Associate-Software-Engineer---Pathways---Boulder-CO_R10260171"
     ]
   },
+  "northropgrumman::associate ca diego engineer san software": {
+    "company": "Northrop Grumman",
+    "notified_at": "2026-12-03T01:40:17.152824+00:00",
+    "sources": [
+      "ApplyGuy/2027-New-Grad-Jobs"
+    ],
+    "title": "2027 Associate Software Engineer - San Diego CA",
+    "url": "https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-California-San-Diego/XMLNAME-2027-Associate-Software-Engineer---San-Diego-CA_R10262862",
+    "urls": [
+      "https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-California-San-Diego/XMLNAME-2027-Associate-Software-Engineer---San-Diego-CA_R10262862"
+    ]
+  },
   "northropgrumman::associate ca engineer mcclellan software": {
     "company": "Northrop Grumman",
     "notified_at": "2026-11-14T18:20:12.127919+00:00",
@@ -6535,6 +6547,8 @@
     "title": "Associate Software Engineer",
     "url": "https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-Maryland-Hollywood/Associate-Software-Engineer_R10262654",
     "urls": [
+      "https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-California-Palmdale/XMLNAME-2027-Associate-Software-Engineer_R10262843",
+      "https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-Florida-Melbourne/XMLNAME-2027-Associate-Software-Engineer-Software-Engineer_R10245233",
       "https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-Maryland-Hollywood/Associate-Software-Engineer_R10262654"
     ]
   },
