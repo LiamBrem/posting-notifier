@@ -2237,18 +2237,6 @@
       "https://job-boards.greenhouse.io/captivation/jobs/5473267008"
     ]
   },
-  "captivationsoftware::aws engineer java mongodb scala software": {
-    "company": "Captivation Software",
-    "notified_at": "2026-11-03T22:05:12.721324+00:00",
-    "sources": [
-      "ApplyGuy/2027-New-Grad-Jobs"
-    ],
-    "title": "Software Engineer 1 - MongoDB/Scala/Java/AWS",
-    "url": "https://job-boards.greenhouse.io/captivation/jobs/5471546008",
-    "urls": [
-      "https://job-boards.greenhouse.io/captivation/jobs/5471546008"
-    ]
-  },
   "captivationsoftware::aws engineer pyspark python software": {
     "company": "Captivation Software",
     "notified_at": "2026-11-04T19:00:19.320073+00:00",
@@ -5255,6 +5243,18 @@
     "url": "https://leidos.wd5.myworkdayjobs.com/external/job/Eagan-MN/Jr-Software-Developer_R-00195855",
     "urls": [
       "https://leidos.wd5.myworkdayjobs.com/external/job/Eagan-MN/Jr-Software-Developer_R-00195855"
+    ]
+  },
+  "leidos::developer junior software": {
+    "company": "Leidos",
+    "notified_at": "2026-12-03T22:05:14.779500+00:00",
+    "sources": [
+      "ApplyGuy/2027-New-Grad-Jobs"
+    ],
+    "title": "Junior Software Developer",
+    "url": "https://leidos.wd5.myworkdayjobs.com/external/job/St-Louis-MO/Junior-Software-Developer_R-00198349",
+    "urls": [
+      "https://leidos.wd5.myworkdayjobs.com/external/job/St-Louis-MO/Junior-Software-Developer_R-00198349"
     ]
   },
   "leidos::devops engineer junior": {
