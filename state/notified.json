@@ -136,6 +136,18 @@
       "https://boards.greenhouse.io/accenturefederalservices/jobs/4711147006?gh_jid=4711147006"
     ]
   },
+  "accenturefederalservices::cloud specialist support": {
+    "company": "Accenture Federal Services",
+    "notified_at": "2026-12-04T20:40:14.698915+00:00",
+    "sources": [
+      "speedyapply/2027-SWE-College-Jobs"
+    ],
+    "title": "Cloud Support Specialist",
+    "url": "https://boards.greenhouse.io/accenturefederalservices/jobs/4733358006?gh_jid=4733358006",
+    "urls": [
+      "https://boards.greenhouse.io/accenturefederalservices/jobs/4733358006?gh_jid=4733358006"
+    ]
+  },
   "acuityinsurance::engineer software": {
     "company": "Acuity Insurance",
     "notified_at": "2026-11-22T00:35:15.020886+00:00",
@@ -292,6 +304,18 @@
     "url": "https://avav.wd1.myworkdayjobs.com/avav/job/420-National-Business-Parkway-Jessup-MD/Junior-Software-Engineer_8322",
     "urls": [
       "https://avav.wd1.myworkdayjobs.com/avav/job/420-National-Business-Parkway-Jessup-MD/Junior-Software-Engineer_8322"
+    ]
+  },
+  "aerovironment::engineer junior quality software": {
+    "company": "AeroVironment",
+    "notified_at": "2026-12-04T20:40:14.698915+00:00",
+    "sources": [
+      "speedyapply/2027-SWE-College-Jobs"
+    ],
+    "title": "Junior Software Quality Engineer",
+    "url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/San-Diego-CA/Junior-Software-Quality-Engineer_9522",
+    "urls": [
+      "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/San-Diego-CA/Junior-Software-Quality-Engineer_9522"
     ]
   },
   "affirm::backend continuous delivery engineer software": {
@@ -1227,6 +1251,18 @@
       "https://go.vansh.nyc/1BW?s=A"
     ]
   },
+  "aurorainnovation::customer engineer experience software": {
+    "company": "Aurora Innovation",
+    "notified_at": "2026-12-04T20:40:14.698915+00:00",
+    "sources": [
+      "speedyapply/2027-SWE-College-Jobs"
+    ],
+    "title": "Software Engineer - Customer Experience",
+    "url": "https://jobs.ashbyhq.com/aurora-operations-inc/dff3de6a-d620-46ce-88b6-347f433f370e",
+    "urls": [
+      "https://jobs.ashbyhq.com/aurora-operations-inc/dff3de6a-d620-46ce-88b6-347f433f370e"
+    ]
+  },
   "autodesk::ai engineer engineering fusion software": {
     "company": "Autodesk",
     "notified_at": "2026-11-10T23:50:14.859525+00:00",
@@ -1327,7 +1363,7 @@
   },
   "bask::backend engineer": {
     "company": "Bask",
-    "notified_at": "2026-12-01T01:40:17.758944+00:00",
+    "notified_at": "2026-12-04T20:40:14.698915+00:00",
     "sources": [
       "speedyapply/2027-SWE-College-Jobs"
     ],
@@ -1711,14 +1747,14 @@
   },
   "boeing::associate engineer experienced or software": {
     "company": "Boeing",
-    "notified_at": "2026-12-01T01:40:17.758944+00:00",
+    "notified_at": "2026-12-04T20:40:14.698915+00:00",
     "sources": [
       "speedyapply/2027-SWE-College-Jobs"
     ],
     "title": "Software Engineer - Associate or Experienced",
-    "url": "https://boeing.wd1.myworkdayjobs.com/en-US/external_subsidiary/job/USA---Colorado-Springs-CO/Software-Engineer--Associate-or-Experienced-_JR2026530221-2",
+    "url": "https://boeing.wd1.myworkdayjobs.com/en-US/external_careers/job/USA---Chantilly-VA/Software-Engineer--Associate-or-Experienced-_JR2026525287-1",
     "urls": [
-      "https://boeing.wd1.myworkdayjobs.com/en-US/external_subsidiary/job/USA---Colorado-Springs-CO/Software-Engineer--Associate-or-Experienced-_JR2026530221-2"
+      "https://boeing.wd1.myworkdayjobs.com/en-US/external_careers/job/USA---Chantilly-VA/Software-Engineer--Associate-or-Experienced-_JR2026525287-1"
     ]
   },
   "boeing::associate engineer experienced or software systems": {
@@ -1883,7 +1919,8 @@
     "title": "DevOps Engineer",
     "url": "https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/McLean-VA/DevOps-Engineer_R0253776",
     "urls": [
-      "https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/McLean-VA/DevOps-Engineer_R0253776"
+      "https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/McLean-VA/DevOps-Engineer_R0253776",
+      "https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/McLean-VA/DevOps-Engineer_R0253779"
     ]
   },
   "boozallen::engineer software": {
@@ -2606,6 +2643,18 @@
       "https://jobs.ashbyhq.com/coderabbit/50e51501-4421-496f-95ea-c793aed3bd51/application?embed=true"
     ]
   },
+  "coinbase::engineer software": {
+    "company": "Coinbase",
+    "notified_at": "2026-12-04T20:40:14.698915+00:00",
+    "sources": [
+      "speedyapply/2027-SWE-College-Jobs"
+    ],
+    "title": "Software Engineer",
+    "url": "https://www.coinbase.com/careers/positions/8431792?gh_jid=8431792",
+    "urls": [
+      "https://www.coinbase.com/careers/positions/8431792?gh_jid=8431792"
+    ]
+  },
   "coinflow::engineer software": {
     "company": "Coinflow",
     "notified_at": "2026-11-08T17:50:13.370207+00:00",
@@ -2824,6 +2873,18 @@
     "url": "https://jobs.workable.com/view/kFgHbYSvPSPPF6S8YP2oJZ/hybrid-cloud-platform-engineer--entry-level-in-mclean-at-credence",
     "urls": [
       "https://jobs.workable.com/view/kFgHbYSvPSPPF6S8YP2oJZ/hybrid-cloud-platform-engineer--entry-level-in-mclean-at-credence"
+    ]
+  },
+  "crosscountryconsulting::deployed engineer forward jr software va": {
+    "company": "CrossCountry Consulting",
+    "notified_at": "2026-12-04T20:40:14.698915+00:00",
+    "sources": [
+      "speedyapply/2027-SWE-College-Jobs"
+    ],
+    "title": "Jr. Forward Deployed Software Engineer - VA",
+    "url": "https://jobs.lever.co/crosscountry-consulting/80bd96d8-b824-40ef-9cfe-01860583c4fe",
+    "urls": [
+      "https://jobs.lever.co/crosscountry-consulting/80bd96d8-b824-40ef-9cfe-01860583c4fe"
     ]
   },
   "crosscountryconsulting::deployed engineer forward junior software": {
@@ -3057,6 +3118,18 @@
       "https://go.vansh.nyc/1HG?s=A"
     ]
   },
+  "dxc::analyst engineering software": {
+    "company": "DXC Technology",
+    "notified_at": "2026-12-04T20:40:14.698915+00:00",
+    "sources": [
+      "speedyapply/2027-SWE-College-Jobs"
+    ],
+    "title": "Analyst I Software Engineering",
+    "url": "https://dxctechnology.wd1.myworkdayjobs.com/en-US/dxcjobs/job/USA---CT---ANY-CITY/Analyst-I-Software-Engineering_51586934",
+    "urls": [
+      "https://dxctechnology.wd1.myworkdayjobs.com/en-US/dxcjobs/job/USA---CT---ANY-CITY/Analyst-I-Software-Engineering_51586934"
+    ]
+  },
   "eaglewireless::developer integration junior netsuite": {
     "company": "Eagle Wireless",
     "notified_at": "2026-11-10T09:15:13.290911+00:00",
@@ -3083,14 +3156,14 @@
   },
   "eastersealssoutherncalifornia::days developer disability employment f job m meaningful services specialist vocational": {
     "company": "Easterseals Southern California",
-    "notified_at": "2026-11-09T22:10:14.575953+00:00",
+    "notified_at": "2026-12-04T20:40:14.698915+00:00",
     "sources": [
       "speedyapply/2027-SWE-College-Jobs"
     ],
     "title": "Vocational Specialist - M-F Days - Job Developer - Meaningful Employment - Disability Services",
-    "url": "https://essc.wd501.myworkdayjobs.com/en-US/essc_careers/job/US-CA-Culver-City/Vocational-Specialist---M-F-Days---Job-Developer----Meaningful-Employment----Disability-Services_R-1000002832-1",
+    "url": "https://essc.wd501.myworkdayjobs.com/en-US/essc_careers/job/US-CA-Menifee/Vocational-Specialist---M-F-Days---Job-Developer----Meaningful-Employment----Disability-Services_R-1000003009",
     "urls": [
-      "https://essc.wd501.myworkdayjobs.com/en-US/essc_careers/job/US-CA-Culver-City/Vocational-Specialist---M-F-Days---Job-Developer----Meaningful-Employment----Disability-Services_R-1000002832-1"
+      "https://essc.wd501.myworkdayjobs.com/en-US/essc_careers/job/US-CA-Menifee/Vocational-Specialist---M-F-Days---Job-Developer----Meaningful-Employment----Disability-Services_R-1000003009"
     ]
   },
   "ebsco::developer engineer software": {
@@ -3506,6 +3579,18 @@
       "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24960"
     ]
   },
+  "foxconnindustrialinternetfii::engineer reliability site": {
+    "company": "Foxconn Industrial Internet - FII",
+    "notified_at": "2026-12-04T20:40:14.698915+00:00",
+    "sources": [
+      "speedyapply/2027-SWE-College-Jobs"
+    ],
+    "title": "Site Reliability Engineer",
+    "url": "https://foxconnassemblyllc.applytojob.com/apply/R2s19hSWdZ/Site-Reliability-Engineer",
+    "urls": [
+      "https://foxconnassemblyllc.applytojob.com/apply/R2s19hSWdZ/Site-Reliability-Engineer"
+    ]
+  },
   "freedomsolutions::817 engineer junior software": {
     "company": "Freedom Technology Solutions Group",
     "notified_at": "2026-11-24T21:05:13.710731+00:00",
@@ -3528,6 +3613,18 @@
     "url": "https://job-boards.greenhouse.io/freedomconsulting/jobs/5199607007",
     "urls": [
       "https://job-boards.greenhouse.io/freedomconsulting/jobs/5199607007"
+    ]
+  },
+  "frostbank::devops engineer": {
+    "company": "Frost Bank",
+    "notified_at": "2026-12-04T20:40:14.698915+00:00",
+    "sources": [
+      "speedyapply/2027-SWE-College-Jobs"
+    ],
+    "title": "Engineer I - DevOps",
+    "url": "https://frostbank.wd5.myworkdayjobs.com/en-US/external/job/San-Antonio-TX---One-Frost/Engineer-I---DevOps_R262343",
+    "urls": [
+      "https://frostbank.wd5.myworkdayjobs.com/en-US/external/job/San-Antonio-TX---One-Frost/Engineer-I---DevOps_R262343"
     ]
   },
   "fuku::engineer member of software staff technical": {
@@ -4041,7 +4138,8 @@
     "title": "Software Engineer 2 - Wireless Access Point Development",
     "url": "https://hpe.wd5.myworkdayjobs.com/en-US/acjobsite/job/Cupertino-California-United-States-of-America/Software-Engineer-2---Wireless-Access-Point-Development_1217743",
     "urls": [
-      "https://hpe.wd5.myworkdayjobs.com/en-US/acjobsite/job/Cupertino-California-United-States-of-America/Software-Engineer-2---Wireless-Access-Point-Development_1217743"
+      "https://hpe.wd5.myworkdayjobs.com/en-US/acjobsite/job/Cupertino-California-United-States-of-America/Software-Engineer-2---Wireless-Access-Point-Development_1217743",
+      "https://hpe.wd5.myworkdayjobs.com/en-US/wfmathpe/job/Cupertino-California-United-States-of-America/Software-Engineer-2---Wireless-Access-Point-Development_1217742"
     ]
   },
   "hewlettpackardenterprise::engineer software storage systems": {
@@ -4128,6 +4226,18 @@
     "url": "https://homedepot.wd5.myworkdayjobs.com/en-US/careerdepot/job/GEORGIA---VIRTUAL---GA01/Software-Engineer-II--Supply-Chain-Sourcing-Core--Remote-_Req197159",
     "urls": [
       "https://homedepot.wd5.myworkdayjobs.com/en-US/careerdepot/job/GEORGIA---VIRTUAL---GA01/Software-Engineer-II--Supply-Chain-Sourcing-Core--Remote-_Req197159"
+    ]
+  },
+  "homedepot::engineer engineering homes ii platform software tiny": {
+    "company": "Home Depot",
+    "notified_at": "2026-12-04T20:40:14.698915+00:00",
+    "sources": [
+      "speedyapply/2027-SWE-College-Jobs"
+    ],
+    "title": "Software Engineer II - Tiny Homes Platform Engineering - Remote",
+    "url": "https://homedepot.wd5.myworkdayjobs.com/en-US/careerdepot/job/GEORGIA---VIRTUAL---GA01/Software-Engineer-II---Tiny-Homes-Platform-Engineering--Remote-_Req200274",
+    "urls": [
+      "https://homedepot.wd5.myworkdayjobs.com/en-US/careerdepot/job/GEORGIA---VIRTUAL---GA01/Software-Engineer-II---Tiny-Homes-Platform-Engineering--Remote-_Req200274"
     ]
   },
   "honeywellaerospace::cyber data engineer information science systems": {
@@ -4427,6 +4537,18 @@
       "https://go.vansh.nyc/1q8?s=A"
     ]
   },
+  "intel::eda engineer software tools": {
+    "company": "Intel",
+    "notified_at": "2026-12-04T20:40:14.698915+00:00",
+    "sources": [
+      "speedyapply/2027-SWE-College-Jobs"
+    ],
+    "title": "EDA Tools Software Engineer",
+    "url": "https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-Oregon-Hillsboro/EDA-Tools-Software-Engineer_JR0289632",
+    "urls": [
+      "https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-Oregon-Hillsboro/EDA-Tools-Software-Engineer_JR0289632"
+    ]
+  },
   "intel::engineer master performance s software": {
     "company": "Intel",
     "notified_at": "2026-11-07T00:15:12.290009+00:00",
@@ -4510,6 +4632,18 @@
     "url": "https://go.vansh.nyc/1pB?s=A",
     "urls": [
       "https://go.vansh.nyc/1pB?s=A"
+    ]
+  },
+  "invenergy::applications business developer platform": {
+    "company": "Invenergy",
+    "notified_at": "2026-12-04T20:40:14.698915+00:00",
+    "sources": [
+      "speedyapply/2027-SWE-College-Jobs"
+    ],
+    "title": "Platform Developer I - Business Applications",
+    "url": "https://invenergyllc.wd1.myworkdayjobs.com/en-US/invenergycareers/job/Chicago-IL/Platform-Developer-I--Business-Applications_R11317-1",
+    "urls": [
+      "https://invenergyllc.wd1.myworkdayjobs.com/en-US/invenergycareers/job/Chicago-IL/Platform-Developer-I--Business-Applications_R11317-1"
     ]
   },
   "iridiumcommunications::engineer software test": {
@@ -4779,6 +4913,18 @@
     "url": "https://job-boards.greenhouse.io/keyfactorinc/jobs/6242660004",
     "urls": [
       "https://job-boards.greenhouse.io/keyfactorinc/jobs/6242660004"
+    ]
+  },
+  "keysight::d engineer r software": {
+    "company": "Keysight Technologies",
+    "notified_at": "2026-12-04T20:40:14.698915+00:00",
+    "sources": [
+      "speedyapply/2027-SWE-College-Jobs"
+    ],
+    "title": "R&D Software Engineer",
+    "url": "https://careers-keysight.icims.com/jobs/60963/job",
+    "urls": [
+      "https://careers-keysight.icims.com/jobs/60963/job"
     ]
   },
   "keysight::engineer learning machine master optimization rl s": {
@@ -5298,6 +5444,18 @@
     "url": "https://go.vansh.nyc/1tU?s=A",
     "urls": [
       "https://go.vansh.nyc/1tU?s=A"
+    ]
+  },
+  "lucidmotors::engineer software support": {
+    "company": "Lucid Motors",
+    "notified_at": "2026-12-04T20:40:14.698915+00:00",
+    "sources": [
+      "speedyapply/2027-SWE-College-Jobs"
+    ],
+    "title": "Software Support Engineer",
+    "url": "https://lucidmotors.com/careers/search/5311682007?gh_jid=5311682007",
+    "urls": [
+      "https://lucidmotors.com/careers/search/5311682007?gh_jid=5311682007"
     ]
   },
   "lutron::application boston engineer ma project software": {
@@ -5897,6 +6055,18 @@
       "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Ontario-Remote-Work/Jr-Software-Engineer--AI-Agent-Platform_R66300"
     ]
   },
+  "motorolasolutions::android engineer software": {
+    "company": "Motorola Solutions",
+    "notified_at": "2026-12-04T20:40:14.698915+00:00",
+    "sources": [
+      "speedyapply/2027-SWE-College-Jobs"
+    ],
+    "title": "Android Software Engineer",
+    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Plantation-FL/Android-Software-Engineer_R62561",
+    "urls": [
+      "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Plantation-FL/Android-Software-Engineer_R62561"
+    ]
+  },
   "mtbank::access cybersecurity development identity management program technology workforce": {
     "company": "M&T Bank",
     "notified_at": "2026-11-05T19:45:14.805593+00:00",
@@ -6107,11 +6277,13 @@
     "notified_at": "2026-12-03T04:40:17.363473+00:00",
     "sources": [
       "ApplyGuy/2027-New-Grad-Jobs",
-      "SimplifyJobs/New-Grad-Positions"
+      "SimplifyJobs/New-Grad-Positions",
+      "speedyapply/2027-SWE-College-Jobs"
     ],
     "title": "Software Engineer I",
     "url": "https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-I_R-97300",
     "urls": [
+      "https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Beaverton-Oregon/Software-Engineer-I_R-97300",
       "https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-I_R-97300"
     ]
   },
@@ -6155,11 +6327,13 @@
     "company": "Northrop Grumman",
     "notified_at": "2026-12-03T01:40:17.152824+00:00",
     "sources": [
-      "ApplyGuy/2027-New-Grad-Jobs"
+      "ApplyGuy/2027-New-Grad-Jobs",
+      "speedyapply/2027-SWE-College-Jobs"
     ],
     "title": "2027 Associate Software Engineer - San Diego CA",
     "url": "https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-California-San-Diego/XMLNAME-2027-Associate-Software-Engineer---San-Diego-CA_R10262862",
     "urls": [
+      "https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-California-San-Diego/XMLNAME-2027-Associate-Software-Engineer---San-Diego-CA_R10262862",
       "https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-California-San-Diego/XMLNAME-2027-Associate-Software-Engineer---San-Diego-CA_R10262862"
     ]
   },
@@ -6266,11 +6440,13 @@
     "company": "Northrop Grumman",
     "notified_at": "2026-12-02T01:20:28.522470+00:00",
     "sources": [
-      "ApplyGuy/2027-New-Grad-Jobs"
+      "ApplyGuy/2027-New-Grad-Jobs",
+      "speedyapply/2027-SWE-College-Jobs"
     ],
     "title": "Associate Software Engineer",
     "url": "https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-Maryland-Hollywood/Associate-Software-Engineer_R10262654",
     "urls": [
+      "https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-California-Palmdale/XMLNAME-2027-Associate-Software-Engineer_R10262843",
       "https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-California-Palmdale/XMLNAME-2027-Associate-Software-Engineer_R10262843",
       "https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-Florida-Melbourne/XMLNAME-2027-Associate-Software-Engineer-Software-Engineer_R10245233",
       "https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-Maryland-Hollywood/Associate-Software-Engineer_R10262654"
@@ -6428,13 +6604,15 @@
     "notified_at": "2026-12-02T21:45:18.045540+00:00",
     "sources": [
       "SimplifyJobs/New-Grad-Positions",
+      "speedyapply/2027-SWE-College-Jobs",
       "vanshb03/New-Grad-2027"
     ],
     "title": "Backend Compiler Engineer",
     "url": "https://go.vansh.nyc/1Ps?s=A",
     "urls": [
       "https://go.vansh.nyc/1Ps?s=A",
-      "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Backend-Compiler-Engineer---New-College-Grad-2026_JR2021242"
+      "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Backend-Compiler-Engineer---New-College-Grad-2026_JR2021242",
+      "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Backend-Compiler-Engineer---New-College-Grad-2026_JR2021242"
     ]
   },
   "nvidia::c chip design engineer software tools": {
@@ -6511,6 +6689,18 @@
     "url": "https://oldrepublic.wd1.myworkdayjobs.com/en-US/oldrepublictitle/job/CA-Roseville-524-Gibson-Dr/Title-Insurance-Software-Application-Support_R-4406",
     "urls": [
       "https://oldrepublic.wd1.myworkdayjobs.com/en-US/oldrepublictitle/job/CA-Roseville-524-Gibson-Dr/Title-Insurance-Software-Application-Support_R-4406"
+    ]
+  },
+  "omegahires::and automation engineer it operations reliability site": {
+    "company": "OmegaHires",
+    "notified_at": "2026-12-04T20:40:14.698915+00:00",
+    "sources": [
+      "speedyapply/2027-SWE-College-Jobs"
+    ],
+    "title": "IT Site Reliability Engineer - Operations and Automation",
+    "url": "https://omegahires.applytojob.com/apply/RZb3ZgtKYq/IT-Site-Reliability-Engineer-Operations-And-Automation",
+    "urls": [
+      "https://omegahires.applytojob.com/apply/RZb3ZgtKYq/IT-Site-Reliability-Engineer-Operations-And-Automation"
     ]
   },
   "omegahires::architect azure cloud": {
@@ -7433,6 +7623,7 @@
     "sources": [
       "ApplyGuy/2027-New-Grad-Jobs",
       "SimplifyJobs/New-Grad-Positions",
+      "speedyapply/2027-SWE-College-Jobs",
       "vanshb03/New-Grad-2027"
     ],
     "title": "Software Engineer I",
@@ -7453,6 +7644,18 @@
     "url": "https://relx.wd3.myworkdayjobs.com/risksolutions/job/Alpharetta-GA/Tech-Accelerate-Graduate-Program_R120836",
     "urls": [
       "https://relx.wd3.myworkdayjobs.com/risksolutions/job/Alpharetta-GA/Tech-Accelerate-Graduate-Program_R120836"
+    ]
+  },
+  "reyesbeverage::developer ibm iseries rpg": {
+    "company": "Reyes Beverage Group",
+    "notified_at": "2026-12-04T20:40:14.698915+00:00",
+    "sources": [
+      "speedyapply/2027-SWE-College-Jobs"
+    ],
+    "title": "Developer - IBM iSeries - RPG",
+    "url": "https://careers-reyesbeveragegroup.icims.com/jobs/42741/job",
+    "urls": [
+      "https://careers-reyesbeveragegroup.icims.com/jobs/42741/job"
     ]
   },
   "riseinternet::engineer software": {
@@ -8087,6 +8290,18 @@
       "https://go.vansh.nyc/1CK?s=A"
     ]
   },
+  "sel::associate emphasis engineer software test": {
+    "company": "SEL",
+    "notified_at": "2026-12-04T20:40:14.698915+00:00",
+    "sources": [
+      "speedyapply/2027-SWE-College-Jobs"
+    ],
+    "title": "Associate/ Software Engineer - Test Emphasis",
+    "url": "https://selinc.wd1.myworkdayjobs.com/en-US/sel/job/Washington---Pullman/Test-Engineer_2026-21952",
+    "urls": [
+      "https://selinc.wd1.myworkdayjobs.com/en-US/sel/job/Washington---Pullman/Test-Engineer_2026-21952"
+    ]
+  },
   "selffinancial::associate engineer software": {
     "company": "Self Financial",
     "notified_at": "2026-11-11T23:20:16.201706+00:00",
@@ -8494,6 +8709,18 @@
       "https://go.vansh.nyc/1yz?s=A",
       "https://jobs.ashbyhq.com/f7d8749a-72d6-407c-bf98-292ea630c73a/7e0ae8a3-4872-431c-a04a-2f2b8988b527/application?embed=true",
       "https://jobs.ashbyhq.com/shield/7e0ae8a3-4872-431c-a04a-2f2b8988b527/application?embed=true"
+    ]
+  },
+  "sibylline::center embedded operations operator security": {
+    "company": "Sibylline",
+    "notified_at": "2026-12-04T20:40:14.698915+00:00",
+    "sources": [
+      "speedyapply/2027-SWE-College-Jobs"
+    ],
+    "title": "Embedded Security Operations Center Operator",
+    "url": "https://jobs.smartrecruiters.com/SibyllineLtd/744000164903381-embedded-security-operations-center-operator?oga=true",
+    "urls": [
+      "https://jobs.smartrecruiters.com/SibyllineLtd/744000164903381-embedded-security-operations-center-operator?oga=true"
     ]
   },
   "sierra::agent engineer software": {
@@ -9485,6 +9712,18 @@
       "https://tplink.wd503.myworkdayjobs.com/External/job/US-10-Mauchly/XMLNAME-2026-Early-Career-Embedded-Software-Engineer_R26_0000000032"
     ]
   },
+  "trace3::cloud engineer": {
+    "company": "Trace3",
+    "notified_at": "2026-12-04T20:40:14.698915+00:00",
+    "sources": [
+      "speedyapply/2027-SWE-College-Jobs"
+    ],
+    "title": "Cloud Engineer I",
+    "url": "https://job-boards.greenhouse.io/trace3/jobs/8444460?gh_jid=8444460",
+    "urls": [
+      "https://job-boards.greenhouse.io/trace3/jobs/8444460?gh_jid=8444460"
+    ]
+  },
   "trane::associate engineer software trace": {
     "company": "Trane Technologies",
     "notified_at": "2026-11-24T22:00:21.912453+00:00",
@@ -9594,6 +9833,18 @@
     "urls": [
       "https://tsc.wd12.myworkdayjobs.com/TSC-Careers/job/Plymouth-MA/Software-Engineer-I_JR2890",
       "https://tsc.wd12.myworkdayjobs.com/TSC-Careers/job/Plymouth-MA/Software-Engineer-I_JR2915"
+    ]
+  },
+  "twilio::access engineer l2 platform software": {
+    "company": "Twilio",
+    "notified_at": "2026-12-04T20:40:14.698915+00:00",
+    "sources": [
+      "speedyapply/2027-SWE-College-Jobs"
+    ],
+    "title": "Software Engineer - Platform Access - L2",
+    "url": "https://job-boards.greenhouse.io/twilio/jobs/8026211",
+    "urls": [
+      "https://job-boards.greenhouse.io/twilio/jobs/8026211"
     ]
   },
   "twitch::ads engineer software": {
@@ -9706,6 +9957,18 @@
     "urls": [
       "https://go.vansh.nyc/1DB?s=A",
       "https://jobs.ulalaunch.com/job/Centennial-Ground-Software-(GSW)-Avionics-&-Infrastructure-Engineer-1-CO-80112/1452361700/?ats=successfactors"
+    ]
+  },
+  "upwind::backend engineer": {
+    "company": "Upwind",
+    "notified_at": "2026-12-04T20:40:14.698915+00:00",
+    "sources": [
+      "speedyapply/2027-SWE-College-Jobs"
+    ],
+    "title": "Backend Engineer",
+    "url": "https://www.upwind.io/careers/co/us-remote/11.677/backend-engineer/all",
+    "urls": [
+      "https://www.upwind.io/careers/co/us-remote/11.677/backend-engineer/all"
     ]
   },
   "usaa::engineer software": {
@@ -10024,6 +10287,18 @@
       "https://vsg.wd1.myworkdayjobs.com/vsg/job/Tampa-Bay-Lightning/Software-Engineer-I_R1264"
     ]
   },
+  "vtg::developer end front": {
+    "company": "VTG",
+    "notified_at": "2026-12-04T20:40:14.698915+00:00",
+    "sources": [
+      "speedyapply/2027-SWE-College-Jobs"
+    ],
+    "title": "Front End Developer",
+    "url": "https://careers-vtgdefense.icims.com/jobs/9554/job",
+    "urls": [
+      "https://careers-vtgdefense.icims.com/jobs/9554/job"
+    ]
+  },
   "wavestone1::ai engineer stack": {
     "company": "Wavestone1",
     "notified_at": "2026-11-07T17:20:11.135152+00:00",
@@ -10157,6 +10432,19 @@
     "url": "https://wgu.wd5.myworkdayjobs.com/external/job/Salt-Lake-City-UT/Associate-Software-Engineer_JR-026778",
     "urls": [
       "https://wgu.wd5.myworkdayjobs.com/external/job/Salt-Lake-City-UT/Associate-Software-Engineer_JR-026778"
+    ]
+  },
+  "wguwesterngovernorsuniversity::associate engineer software": {
+    "company": "WGU - Western Governors University",
+    "notified_at": "2026-12-04T20:40:14.698915+00:00",
+    "sources": [
+      "speedyapply/2027-SWE-College-Jobs"
+    ],
+    "title": "Associate Software Engineer",
+    "url": "https://wgu.wd5.myworkdayjobs.com/en-US/external/job/Salt-Lake-City-UT/Associate-Software-Engineer_JR-026780",
+    "urls": [
+      "https://wgu.wd5.myworkdayjobs.com/en-US/external/job/Salt-Lake-City-UT/Associate-Software-Engineer_JR-026778",
+      "https://wgu.wd5.myworkdayjobs.com/en-US/external/job/Salt-Lake-City-UT/Associate-Software-Engineer_JR-026780"
     ]
   },
   "whoop::backend engineer growth software": {
