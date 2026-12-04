@@ -318,6 +318,18 @@
       "https://job-boards.greenhouse.io/affirm/jobs/8201469003"
     ]
   },
+  "affirm::backend engineer software": {
+    "company": "Affirm",
+    "notified_at": "2026-12-04T19:50:30.041790+00:00",
+    "sources": [
+      "ApplyGuy/2027-New-Grad-Jobs"
+    ],
+    "title": "Software Engineer I, Backend",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8222697003",
+    "urls": [
+      "https://job-boards.greenhouse.io/affirm/jobs/8222697003"
+    ]
+  },
   "affirm::disputes engineer fullstack platform software": {
     "company": "Affirm",
     "notified_at": "2026-12-02T02:35:13.568432+00:00",
@@ -9838,18 +9850,6 @@
     "url": "https://vanguard.wd5.myworkdayjobs.com/en-US/vanguard_external/job/Malvern-PA/Automation-Developer--Specialist_183641-1",
     "urls": [
       "https://vanguard.wd5.myworkdayjobs.com/en-US/vanguard_external/job/Malvern-PA/Automation-Developer--Specialist_183641-1"
-    ]
-  },
-  "vantive::embedded engineer software": {
-    "company": "Vantive",
-    "notified_at": "2026-11-04T19:50:12.307983+00:00",
-    "sources": [
-      "vanshb03/New-Grad-2027"
-    ],
-    "title": "Embedded Software Engineer",
-    "url": "https://go.vansh.nyc/1h0?s=A",
-    "urls": [
-      "https://go.vansh.nyc/1h0?s=A"
     ]
   },
   "varsitybrands::engineer software": {
