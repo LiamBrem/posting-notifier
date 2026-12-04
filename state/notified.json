@@ -4153,6 +4153,18 @@
       "https://jobs.ashbyhq.com/harvey/b0996df6-6b6e-42be-a4f9-0084536068f5/application?embed=true"
     ]
   },
+  "heb::engineer software": {
+    "company": "H-E-B",
+    "notified_at": "2026-12-04T23:35:11.777515+00:00",
+    "sources": [
+      "SimplifyJobs/New-Grad-Positions"
+    ],
+    "title": "Software Engineer 1",
+    "url": "https://recruiting-gateway-heb.icims.com/jobs/238089/job?mobile=true&needsRedirect=false",
+    "urls": [
+      "https://recruiting-gateway-heb.icims.com/jobs/238089/job?mobile=true&needsRedirect=false"
+    ]
+  },
   "hewlettpackardenterprise::2 access development engineer point software wireless": {
     "company": "Hewlett Packard Enterprise",
     "notified_at": "2026-12-03T14:55:16.469174+00:00",
