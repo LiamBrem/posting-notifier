@@ -707,18 +707,6 @@
       "https://www.amazon.jobs/jobs/10611635/apply"
     ]
   },
-  "amazon::developer engineer platform security software": {
-    "company": "\ud83d\udd25 Amazon",
-    "notified_at": "2026-11-05T02:35:11.897461+00:00",
-    "sources": [
-      "SimplifyJobs/New-Grad-Positions"
-    ],
-    "title": "Software Developer Engineer 1 - Security Platform",
-    "url": "https://amazon.jobs/en/jobs/10597112/software-dev-engineer-i-security-platform",
-    "urls": [
-      "https://amazon.jobs/en/jobs/10597112/software-dev-engineer-i-security-platform"
-    ]
-  },
   "amazon::development engineer ios software": {
     "company": "Amazon",
     "notified_at": "2026-12-03T14:55:16.469174+00:00",
@@ -6937,18 +6925,6 @@
       "https://go.vansh.nyc/1vH?s=A"
     ]
   },
-  "pacificnorthwestnationallaboratory::engineer software": {
-    "company": "Pacific Northwest National Laboratory",
-    "notified_at": "2026-11-05T02:35:11.897461+00:00",
-    "sources": [
-      "SimplifyJobs/New-Grad-Positions"
-    ],
-    "title": "Early Career Software Engineer",
-    "url": "https://careers.pnnl.gov/jobs/12900?icims=1",
-    "urls": [
-      "https://careers.pnnl.gov/jobs/12900?icims=1"
-    ]
-  },
   "pae::data engineer jr": {
     "company": "Pae",
     "notified_at": "2026-11-11T06:20:13.019707+00:00",
@@ -10020,20 +9996,6 @@
     "url": "https://job-boards.greenhouse.io/twitch/jobs/8879673002",
     "urls": [
       "https://job-boards.greenhouse.io/twitch/jobs/8879673002"
-    ]
-  },
-  "twitch::development engineer platform security software": {
-    "company": "Twitch",
-    "notified_at": "2026-11-05T02:35:11.897461+00:00",
-    "sources": [
-      "SimplifyJobs/New-Grad-Positions"
-    ],
-    "title": "Software Development Engineer 1 - Security Platform",
-    "url": "https://job-boards.greenhouse.io/twitch/jobs/8931345002",
-    "urls": [
-      "https://job-boards.greenhouse.io/twitch/jobs/8929545002",
-      "https://job-boards.greenhouse.io/twitch/jobs/8931343002",
-      "https://job-boards.greenhouse.io/twitch/jobs/8931345002"
     ]
   },
   "twitch::engineer payments software": {
