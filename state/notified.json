@@ -3631,18 +3631,6 @@
       "https://job-boards.greenhouse.io/furtherearlycareer/jobs/8932674002"
     ]
   },
-  "garmin::c engineer maptech mec software": {
-    "company": "Garmin",
-    "notified_at": "2026-11-05T09:05:11.074600+00:00",
-    "sources": [
-      "SimplifyJobs/New-Grad-Positions"
-    ],
-    "title": "Software Engineer 1 - C++ MEC Maptech",
-    "url": "https://careers.garmin.com/jobs/20439?icims=1",
-    "urls": [
-      "https://careers.garmin.com/jobs/20439?icims=1"
-    ]
-  },
   "garmin::engineer software": {
     "company": "Garmin",
     "notified_at": "2026-12-02T23:35:13.589892+00:00",
@@ -6876,18 +6864,6 @@
     "url": "https://jobs.lever.co/palantir/18d901fc-93bb-4d18-9f04-c72031e20d79/apply",
     "urls": [
       "https://jobs.lever.co/palantir/18d901fc-93bb-4d18-9f04-c72031e20d79/apply"
-    ]
-  },
-  "panasonic::engineer software": {
-    "company": "Panasonic Holdings",
-    "notified_at": "2026-11-05T09:05:11.074600+00:00",
-    "sources": [
-      "SimplifyJobs/New-Grad-Positions"
-    ],
-    "title": "Software Engineer 1",
-    "url": "https://careers.na.panasonic.com/jobs/51755?icims=1&lang=en-us",
-    "urls": [
-      "https://careers.na.panasonic.com/jobs/51755?icims=1&lang=en-us"
     ]
   },
   "parallelweb::developer engineer experience software": {
@@ -10469,18 +10445,6 @@
     "url": "https://wonder.wd1.myworkdayjobs.com/WG/job/Spyce/Associate-Software-Engineer--Robotics_JR101475",
     "urls": [
       "https://wonder.wd1.myworkdayjobs.com/WG/job/Spyce/Associate-Software-Engineer--Robotics_JR101475"
-    ]
-  },
-  "wonderbrands::developer fullstack software": {
-    "company": "Wonderbrands",
-    "notified_at": "2026-11-05T09:05:11.074600+00:00",
-    "sources": [
-      "SimplifyJobs/New-Grad-Positions"
-    ],
-    "title": "Fullstack Software Developer New Grad",
-    "url": "https://careersen-wonderbrands.icims.com/jobs/27702/job?mobile=true&needsRedirect=false",
-    "urls": [
-      "https://careersen-wonderbrands.icims.com/jobs/27702/job?mobile=true&needsRedirect=false"
     ]
   },
   "wsrb::engineer software": {
