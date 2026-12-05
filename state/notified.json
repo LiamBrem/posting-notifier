@@ -346,12 +346,14 @@
     "company": "Affirm",
     "notified_at": "2026-12-04T19:50:30.041790+00:00",
     "sources": [
-      "ApplyGuy/2027-New-Grad-Jobs"
+      "ApplyGuy/2027-New-Grad-Jobs",
+      "SimplifyJobs/New-Grad-Positions"
     ],
     "title": "Software Engineer I, Backend",
     "url": "https://job-boards.greenhouse.io/affirm/jobs/8222697003",
     "urls": [
-      "https://job-boards.greenhouse.io/affirm/jobs/8222697003"
+      "https://job-boards.greenhouse.io/affirm/jobs/8222697003",
+      "https://job-boards.greenhouse.io/affirm/jobs/8222698003"
     ]
   },
   "affirm::disputes engineer fullstack platform software": {
@@ -1063,6 +1065,18 @@
     "url": "https://amat.wd1.myworkdayjobs.com/en-US/external/job/Santa-ClaraCA/Software-Engineer--Bachelors-Degree--New-College-Grad--Santa-Clara-_R2630683",
     "urls": [
       "https://amat.wd1.myworkdayjobs.com/en-US/external/job/Santa-ClaraCA/Software-Engineer--Bachelors-Degree--New-College-Grad--Santa-Clara-_R2630683"
+    ]
+  },
+  "appliedmaterials::bs degree engineer ms software": {
+    "company": "Applied Materials",
+    "notified_at": "2026-12-05T00:04:28.263487+00:00",
+    "sources": [
+      "SimplifyJobs/New-Grad-Positions"
+    ],
+    "title": "Software Engineer New Grad - BS/MS Degree",
+    "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Software-Engineer-New-College-Grad---BS-MS-Degree--Santa-Clara--CA-_R2635328-1",
+    "urls": [
+      "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Software-Engineer-New-College-Grad---BS-MS-Degree--Santa-Clara--CA-_R2635328-1"
     ]
   },
   "appliedmaterials::engineer global software support": {
@@ -3066,6 +3080,7 @@
     "title": "Software Development Engineer 1",
     "url": "https://dexcom.wd1.myworkdayjobs.com/Dexcom/job/Remote-Oregon/SW-Development-Engineer-1_JR121399",
     "urls": [
+      "https://dexcom.wd1.myworkdayjobs.com/Dexcom/job/Remote-California/SW-Development-Engineer-1_JR122210",
       "https://dexcom.wd1.myworkdayjobs.com/Dexcom/job/Remote-Oregon/SW-Development-Engineer-1_JR121399"
     ]
   },
@@ -3913,11 +3928,13 @@
     "company": "Generalmotors",
     "notified_at": "2026-12-04T21:20:16.759922+00:00",
     "sources": [
-      "ApplyGuy/2027-New-Grad-Jobs"
+      "ApplyGuy/2027-New-Grad-Jobs",
+      "SimplifyJobs/New-Grad-Positions"
     ],
     "title": "Software Engineer AV HIL Platform and Services (Early Career)",
     "url": "https://generalmotors.wd5.myworkdayjobs.com/careers_gm/job/Sunnyvale-California-United-States-of-America/Software-Engineer-AV-HIL-Platform-and-Services--Early-Career-_JR-202625139",
     "urls": [
+      "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/Software-Engineer-AV-HIL-Platform-and-Services--Early-Career-_JR-202625139",
       "https://generalmotors.wd5.myworkdayjobs.com/careers_gm/job/Sunnyvale-California-United-States-of-America/Software-Engineer-AV-HIL-Platform-and-Services--Early-Career-_JR-202625139"
     ]
   },
@@ -7976,6 +7993,18 @@
       "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CA-GOLETA-H01--6380-Hollister-Ave--BLDG-H01/Embedded-Software-Engineer-I--Onsite-_01888147"
     ]
   },
+  "rtx::engineer hardware in loop software the": {
+    "company": "RTX",
+    "notified_at": "2026-12-05T00:04:28.263487+00:00",
+    "sources": [
+      "SimplifyJobs/New-Grad-Positions"
+    ],
+    "title": "Hardware In the Loop Software Engineer 1",
+    "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-AZ-TUCSON-805--1151-E-Hermans-Rd--BLDG-805/HWIL-Software-Engineer-I_01874565",
+    "urls": [
+      "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-AZ-TUCSON-805--1151-E-Hermans-Rd--BLDG-805/HWIL-Software-Engineer-I_01874565"
+    ]
+  },
   "rtx::engineer infrastructure": {
     "company": "RTX",
     "notified_at": "2026-11-05T01:15:13.206775+00:00",
@@ -9474,15 +9503,27 @@
     ]
   },
   "tiktok::ads core demonstration engineer mobile software": {
-    "company": "TikTok",
-    "notified_at": "2026-12-02T00:00:28.407664+00:00",
+    "company": "\ud83d\udd25 TikTok",
+    "notified_at": "2026-12-05T00:04:28.263487+00:00",
     "sources": [
-      "vanshb03/New-Grad-2027"
+      "SimplifyJobs/New-Grad-Positions"
     ],
-    "title": "New Grad 2027: Software Engineer/Mobile Engineer (Ads Core Demonstration)",
-    "url": "https://go.vansh.nyc/15Y?s=A",
+    "title": "Software Engineer/Mobile Engineer New Grad - Ads Core Demonstration",
+    "url": "https://lifeattiktok.com/search/7668701834807101749",
     "urls": [
-      "https://go.vansh.nyc/15Y?s=A"
+      "https://lifeattiktok.com/search/7668701834807101749"
+    ]
+  },
+  "tiktok::ads engineer frontend interface software": {
+    "company": "\ud83d\udd25 TikTok",
+    "notified_at": "2026-12-05T00:04:28.263487+00:00",
+    "sources": [
+      "SimplifyJobs/New-Grad-Positions"
+    ],
+    "title": "Frontend Software Engineer New Grad - Ads Interface",
+    "url": "https://lifeattiktok.com/search/7668569995571726597",
+    "urls": [
+      "https://lifeattiktok.com/search/7668569995571726597"
     ]
   },
   "tiktok::ads engineer infra ml": {
@@ -9498,15 +9539,15 @@
     ]
   },
   "tiktok::ads engineer infrastructure software": {
-    "company": "TikTok",
-    "notified_at": "2026-12-02T00:00:28.407664+00:00",
+    "company": "\ud83d\udd25 TikTok",
+    "notified_at": "2026-12-05T00:04:28.263487+00:00",
     "sources": [
-      "vanshb03/New-Grad-2027"
+      "SimplifyJobs/New-Grad-Positions"
     ],
-    "title": "New Grad 2027: Software Engineer, Ads Infrastructure",
-    "url": "https://go.vansh.nyc/15S?s=A",
+    "title": "Software Engineer New Grad - Ads Infrastructure",
+    "url": "https://lifeattiktok.com/search/7668879883938203957",
     "urls": [
-      "https://go.vansh.nyc/15S?s=A"
+      "https://lifeattiktok.com/search/7668879883938203957"
     ]
   },
   "tiktok::ads engineer learning machine measurement signal": {
@@ -9522,15 +9563,27 @@
     ]
   },
   "tiktok::ads engineer measurement signal software": {
-    "company": "TikTok",
-    "notified_at": "2026-12-02T00:00:28.407664+00:00",
+    "company": "\ud83d\udd25 TikTok",
+    "notified_at": "2026-12-05T00:04:28.263487+00:00",
     "sources": [
-      "vanshb03/New-Grad-2027"
+      "SimplifyJobs/New-Grad-Positions"
     ],
-    "title": "New Grad 2027: Software Engineer (Ads Signal & Measurement)",
-    "url": "https://go.vansh.nyc/16K?s=A",
+    "title": "Software Engineer New Grad - Ads Signal & Measurement",
+    "url": "https://lifeattiktok.com/search/7668724383120804149",
     "urls": [
-      "https://go.vansh.nyc/16K?s=A"
+      "https://lifeattiktok.com/search/7668724383120804149"
+    ]
+  },
+  "tiktok::ads engineer measurement signal software technology": {
+    "company": "\ud83d\udd25 TikTok",
+    "notified_at": "2026-12-05T00:04:28.263487+00:00",
+    "sources": [
+      "SimplifyJobs/New-Grad-Positions"
+    ],
+    "title": "Software Engineer New Grad - Ads Measurement Signal Technology",
+    "url": "https://lifeattiktok.com/search/7668717356843977013",
+    "urls": [
+      "https://lifeattiktok.com/search/7668717356843977013"
     ]
   },
   "tiktok::agent ai engineer global platform revenue software": {
@@ -9569,6 +9622,18 @@
       "https://go.vansh.nyc/16H?s=A"
     ]
   },
+  "tiktok::ai backend emerging engineer products safety software": {
+    "company": "\ud83d\udd25 TikTok",
+    "notified_at": "2026-12-05T00:04:28.263487+00:00",
+    "sources": [
+      "SimplifyJobs/New-Grad-Positions"
+    ],
+    "title": "Backend Software Engineer New Grad - Emerging Products & AI Safety",
+    "url": "https://lifeattiktok.com/search/7663036952090347829",
+    "urls": [
+      "https://lifeattiktok.com/search/7663036952090347829"
+    ]
+  },
   "tiktok::and engineer relation social testing user": {
     "company": "TikTok",
     "notified_at": "2026-12-02T00:00:28.407664+00:00",
@@ -9579,6 +9644,30 @@
     "url": "https://go.vansh.nyc/173?s=A",
     "urls": [
       "https://go.vansh.nyc/173?s=A"
+    ]
+  },
+  "tiktok::backend creator engineer software strategy": {
+    "company": "\ud83d\udd25 TikTok",
+    "notified_at": "2026-12-05T00:04:28.263487+00:00",
+    "sources": [
+      "SimplifyJobs/New-Grad-Positions"
+    ],
+    "title": "Backend Software Engineer New Grad - Creator Strategy",
+    "url": "https://lifeattiktok.com/search/7672976491146004741",
+    "urls": [
+      "https://lifeattiktok.com/search/7672976491146004741"
+    ]
+  },
+  "tiktok::backend engineer feed safety software": {
+    "company": "\ud83d\udd25 TikTok",
+    "notified_at": "2026-12-05T00:04:28.263487+00:00",
+    "sources": [
+      "SimplifyJobs/New-Grad-Positions"
+    ],
+    "title": "Backend Software Engineer New Grad - Feed Safety",
+    "url": "https://lifeattiktok.com/search/7663028952600807733",
+    "urls": [
+      "https://lifeattiktok.com/search/7663028952600807733"
     ]
   },
   "tiktok::backend engineer machine moderation platform software": {
@@ -9606,15 +9695,16 @@
     ]
   },
   "tiktok::backend engineer safety software trust": {
-    "company": "TikTok",
-    "notified_at": "2026-12-02T00:00:28.407664+00:00",
+    "company": "\ud83d\udd25 TikTok",
+    "notified_at": "2026-12-05T00:04:28.263487+00:00",
     "sources": [
-      "vanshb03/New-Grad-2027"
+      "SimplifyJobs/New-Grad-Positions"
     ],
-    "title": "New Grad 2027: Backend Software Engineer (Trust & Safety)",
-    "url": "https://go.vansh.nyc/167?s=A",
+    "title": "Backend Software Engineer New Grad - Trust & Safety",
+    "url": "https://lifeattiktok.com/search/7665994926887291189",
     "urls": [
-      "https://go.vansh.nyc/167?s=A"
+      "https://lifeattiktok.com/search/7664533229944178949",
+      "https://lifeattiktok.com/search/7665994926887291189"
     ]
   },
   "tiktok::business engineer integrity master monetization research s technology": {
@@ -9627,6 +9717,18 @@
     "url": "https://go.vansh.nyc/16X?s=A",
     "urls": [
       "https://go.vansh.nyc/16X?s=A"
+    ]
+  },
+  "tiktok::business engineer integrity software": {
+    "company": "\ud83d\udd25 TikTok",
+    "notified_at": "2026-12-05T00:04:28.263487+00:00",
+    "sources": [
+      "SimplifyJobs/New-Grad-Positions"
+    ],
+    "title": "Software Engineer New Grad - Business Integrity",
+    "url": "https://lifeattiktok.com/search/7668592494649690421",
+    "urls": [
+      "https://lifeattiktok.com/search/7668592494649690421"
     ]
   },
   "tiktok::commerce e engineer learning live machine recommendation": {
