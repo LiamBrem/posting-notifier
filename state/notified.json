@@ -2287,18 +2287,6 @@
       "https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/Richardson-Texas-US/Software-QA-Engineer-II--Full-Time----United-States_2030251"
     ]
   },
-  "cisco::engineer qa software states united": {
-    "company": "Cisco",
-    "notified_at": "2026-11-07T17:40:12.556755+00:00",
-    "sources": [
-      "speedyapply/2027-SWE-College-Jobs"
-    ],
-    "title": "Software QA Engineer I - Full Time - United States",
-    "url": "https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/Richardson-Texas-US/Software-QA-Engineer-I--Full-Time----United-States_2030253",
-    "urls": [
-      "https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/Richardson-Texas-US/Software-QA-Engineer-I--Full-Time----United-States_2030253"
-    ]
-  },
   "cisco::management master product s specialist technical": {
     "company": "Cisco",
     "notified_at": "2026-11-18T04:25:12.499831+00:00",
@@ -5096,18 +5084,6 @@
       "https://studentopportunities-lutron.icims.com/jobs/5472/project-application-software-engineer-2027---cincinnati%2c-oh/job"
     ]
   },
-  "lutron::application engineer lehigh pa project software valley": {
-    "company": "Lutron",
-    "notified_at": "2026-11-07T17:40:12.556755+00:00",
-    "sources": [
-      "speedyapply/2027-SWE-College-Jobs"
-    ],
-    "title": "Project Application Software Engineer 2027 - Lehigh Valley - PA",
-    "url": "https://studentopportunities-lutron.icims.com/jobs/5453/project-application-software-engineer-2027---lehigh-valley%2c-pa/job",
-    "urls": [
-      "https://studentopportunities-lutron.icims.com/jobs/5453/project-application-software-engineer-2027---lehigh-valley%2c-pa/job"
-    ]
-  },
   "lutron::application engineer pa philadelphia project software": {
     "company": "Lutron",
     "notified_at": "2026-11-15T18:45:14.950159+00:00",
@@ -5142,18 +5118,6 @@
     "url": "https://studentopportunities-lutron.icims.com/jobs/5479/project-embedded-software-engineer-2027---austin%2c-tx/job",
     "urls": [
       "https://studentopportunities-lutron.icims.com/jobs/5479/project-embedded-software-engineer-2027---austin%2c-tx/job"
-    ]
-  },
-  "lutron::beach boynton embedded engineer firmware fl project": {
-    "company": "Lutron",
-    "notified_at": "2026-11-07T17:40:12.556755+00:00",
-    "sources": [
-      "speedyapply/2027-SWE-College-Jobs"
-    ],
-    "title": "Project Embedded Firmware Engineer 2027 - Boynton Beach - FL",
-    "url": "https://studentopportunities-lutron.icims.com/jobs/5477/project-embedded-firmware-engineer-2027---boynton-beach%2c-fl/job",
-    "urls": [
-      "https://studentopportunities-lutron.icims.com/jobs/5477/project-embedded-firmware-engineer-2027---boynton-beach%2c-fl/job"
     ]
   },
   "lutron::boston embedded engineer ma project software": {
