@@ -2117,6 +2117,18 @@
       "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4662681"
     ]
   },
+  "cct::consultant systems": {
+    "company": "CCT",
+    "notified_at": "2026-12-07T21:50:14.357145+00:00",
+    "sources": [
+      "vanshb03/New-Grad-2027"
+    ],
+    "title": "Systems Consultant",
+    "url": "https://go.vansh.nyc/1Uc?s=A",
+    "urls": [
+      "https://go.vansh.nyc/1Uc?s=A"
+    ]
+  },
   "cdk::associate engineer software": {
     "company": "Cdk",
     "notified_at": "2026-11-11T23:50:14.796861+00:00",
@@ -5692,6 +5704,18 @@
     "urls": [
       "https://go.vansh.nyc/1rp?s=A",
       "https://go.vansh.nyc/1rq?s=A"
+    ]
+  },
+  "nebo::engineering stack": {
+    "company": "Nebo",
+    "notified_at": "2026-12-07T21:50:14.357145+00:00",
+    "sources": [
+      "vanshb03/New-Grad-2027"
+    ],
+    "title": "Full Stack Engineering",
+    "url": "https://go.vansh.nyc/1Ud?s=A",
+    "urls": [
+      "https://go.vansh.nyc/1Ud?s=A"
     ]
   },
   "netapp::cloud engineer software": {
