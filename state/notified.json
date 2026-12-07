@@ -8090,6 +8090,18 @@
       "https://jobs.ashbyhq.com/shield/f4f24ca8-3345-4078-bdfb-f4da4dbd30cc/application?embed=true"
     ]
   },
+  "shieldai::engineer integration software": {
+    "company": "Shield AI",
+    "notified_at": "2026-12-07T06:15:14.541985+00:00",
+    "sources": [
+      "vanshb03/New-Grad-2027"
+    ],
+    "title": "New Grad 2027: Engineer I, Software Integration",
+    "url": "https://go.vansh.nyc/1TQ?s=A",
+    "urls": [
+      "https://go.vansh.nyc/1TQ?s=A"
+    ]
+  },
   "shieldai::engineer internal software tools": {
     "company": "Shield AI",
     "notified_at": "2026-11-11T02:35:11.638523+00:00",
@@ -9520,11 +9532,13 @@
     "company": "Vals AI",
     "notified_at": "2026-12-07T06:10:16.380341+00:00",
     "sources": [
-      "ApplyGuy/2027-New-Grad-Jobs"
+      "ApplyGuy/2027-New-Grad-Jobs",
+      "vanshb03/New-Grad-2027"
     ],
     "title": "Platform Engineer (Early Career)",
     "url": "https://jobs.ashbyhq.com/vals-ai/9cccd88a-e87d-46cc-ad09-cd5d039ff742",
     "urls": [
+      "https://go.vansh.nyc/1TR?s=A",
       "https://jobs.ashbyhq.com/vals-ai/9cccd88a-e87d-46cc-ad09-cd5d039ff742"
     ]
   },
