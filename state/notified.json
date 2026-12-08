@@ -405,6 +405,18 @@
       "https://go.vansh.nyc/1GJ?s=A"
     ]
   },
+  "allybank::engineering software talent technology": {
+    "company": "Ally Bank",
+    "notified_at": "2026-12-08T01:45:16.377679+00:00",
+    "sources": [
+      "speedyapply/2027-SWE-College-Jobs"
+    ],
+    "title": "2027 Early Talent - Technology - Software Engineering",
+    "url": "https://ally.wd1.myworkdayjobs.com/en-US/ally/job/Charlotte-NC/XMLNAME-2027-Early-Talent---Technology---Software-Engineering_R2600048",
+    "urls": [
+      "https://ally.wd1.myworkdayjobs.com/en-US/ally/job/Charlotte-NC/XMLNAME-2027-Early-Talent---Technology---Software-Engineering_R2600048"
+    ]
+  },
   "alphaonerobotics::engineer junior robotics software": {
     "company": "AlphaOne Robotics",
     "notified_at": "2026-11-16T21:20:14.892614+00:00",
@@ -1714,11 +1726,14 @@
     "company": "Boeing",
     "notified_at": "2026-12-07T15:30:21.578636+00:00",
     "sources": [
-      "ApplyGuy/2027-New-Grad-Jobs"
+      "ApplyGuy/2027-New-Grad-Jobs",
+      "speedyapply/2027-SWE-College-Jobs"
     ],
     "title": "Entry-Level Software Engineer\u2013Developer",
     "url": "https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Richardson-TX/Entry-Level-Software-Engineer-Developer_JR2026523382",
     "urls": [
+      "https://boeing.wd1.myworkdayjobs.com/en-US/external_careers/job/USA---Richardson-TX/Entry-Level-Software-Engineer-Developer_JR2026523382-1",
+      "https://boeing.wd1.myworkdayjobs.com/en-US/external_subsidiary/job/USA---Richardson-TX/Entry-Level-Software-Engineer-Developer_JR2026523382",
       "https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Richardson-TX/Entry-Level-Software-Engineer-Developer_JR2026523382"
     ]
   },
@@ -1812,6 +1827,18 @@
     "url": "https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/Rome-NY/Cloud-Cybersecurity-Engineer_R0253733",
     "urls": [
       "https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/Rome-NY/Cloud-Cybersecurity-Engineer_R0253733"
+    ]
+  },
+  "boozallen::cloud engineer network": {
+    "company": "Booz Allen",
+    "notified_at": "2026-12-08T01:45:16.377679+00:00",
+    "sources": [
+      "speedyapply/2027-SWE-College-Jobs"
+    ],
+    "title": "Cloud Network Engineer",
+    "url": "https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/MacDill-AFB-FL/Cloud-Network-Engineer_R0254627",
+    "urls": [
+      "https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/MacDill-AFB-FL/Cloud-Network-Engineer_R0254627"
     ]
   },
   "boozallen::developer software": {
@@ -1994,6 +2021,18 @@
     "url": "https://caci.wd1.myworkdayjobs.com/en-US/external/job/Virginia-Beach-VA-US/Junior-C--Software-Engineer_334764",
     "urls": [
       "https://caci.wd1.myworkdayjobs.com/en-US/external/job/Virginia-Beach-VA-US/Junior-C--Software-Engineer_334764"
+    ]
+  },
+  "caci::data developer nasa services software spacecraft web": {
+    "company": "CACI",
+    "notified_at": "2026-12-08T01:45:16.377679+00:00",
+    "sources": [
+      "speedyapply/2027-SWE-College-Jobs"
+    ],
+    "title": "Early Career NASA Spacecraft Data Services Web Software Developer",
+    "url": "https://caci.wd1.myworkdayjobs.com/en-US/external/job/Houston-TX-US/Early-Career-NASA-Spacecraft-Data-Services-Web-Software-Developer_335816",
+    "urls": [
+      "https://caci.wd1.myworkdayjobs.com/en-US/external/job/Houston-TX-US/Early-Career-NASA-Spacecraft-Data-Services-Web-Software-Developer_335816"
     ]
   },
   "caci::data developer services software spacecraft web": {
@@ -3890,6 +3929,20 @@
       "https://hpe.wd5.myworkdayjobs.com/en-US/acjobsite/job/Cupertino-California-United-States-of-America/Software-Engineer-2---Wireless-Access-Point-Development_1217742-3"
     ]
   },
+  "hewlettpackardenterprise::cloud developer software": {
+    "company": "Hewlett Packard Enterprise",
+    "notified_at": "2026-12-08T01:45:16.377679+00:00",
+    "sources": [
+      "speedyapply/2027-SWE-College-Jobs"
+    ],
+    "title": "Cloud Software Developer",
+    "url": "https://hpe.wd5.myworkdayjobs.com/en-US/wfmathpe/job/Sunnyvale-California-United-States-of-America/Cloud-Software-Developer_1216528-1",
+    "urls": [
+      "https://hpe.wd5.myworkdayjobs.com/en-US/acjobsite/job/Sunnyvale-California-United-States-of-America/Cloud-Software-Developer_1216528",
+      "https://hpe.wd5.myworkdayjobs.com/en-US/jobsathpe/job/Sunnyvale-California-United-States-of-America/Cloud-Software-Developer_1216528-2",
+      "https://hpe.wd5.myworkdayjobs.com/en-US/wfmathpe/job/Sunnyvale-California-United-States-of-America/Cloud-Software-Developer_1216528-1"
+    ]
+  },
   "hewlettpackardenterprise::engineer software storage systems": {
     "company": "Hewlett Packard Enterprise",
     "notified_at": "2026-11-09T22:10:14.575953+00:00",
@@ -4307,6 +4360,18 @@
     "url": "https://intelliforceitsolutionsgroup.applytojob.com/apply/kocWKm5EhT/Junior-Software-Engineer-Prime",
     "urls": [
       "https://intelliforceitsolutionsgroup.applytojob.com/apply/kocWKm5EhT/Junior-Software-Engineer-Prime"
+    ]
+  },
+  "interco::developer junior software": {
+    "company": "Interco",
+    "notified_at": "2026-12-08T01:45:16.377679+00:00",
+    "sources": [
+      "speedyapply/2027-SWE-College-Jobs"
+    ],
+    "title": "Junior Software Developer",
+    "url": "https://jobs.smartrecruiters.com/Interco/744000165755740-junior-software-developer?oga=true",
+    "urls": [
+      "https://jobs.smartrecruiters.com/Interco/744000165755740-junior-software-developer?oga=true"
     ]
   },
   "intuit::developer engineer ios mobile native software": {
@@ -5315,6 +5380,18 @@
       "https://markonsolutions.jibeapply.com/jobs/8403?icims=1&lang=en-us"
     ]
   },
+  "marshallwace::associate developer programme quant": {
+    "company": "Marshall Wace",
+    "notified_at": "2026-12-08T01:45:16.377679+00:00",
+    "sources": [
+      "speedyapply/2027-SWE-College-Jobs"
+    ],
+    "title": "Quant Developer - Quant Associate Programme - 2027",
+    "url": "https://job-boards.greenhouse.io/mw-tech-grad/jobs/8646947002",
+    "urls": [
+      "https://job-boards.greenhouse.io/mw-tech-grad/jobs/8646947002"
+    ]
+  },
   "marvell::dec engineer firmware jan software start": {
     "company": "Marvell",
     "notified_at": "2026-12-01T04:25:14.654800+00:00",
@@ -5528,11 +5605,13 @@
     "company": "Microsoft",
     "notified_at": "2026-12-07T11:15:16.754087+00:00",
     "sources": [
+      "speedyapply/2027-SWE-College-Jobs",
       "vanshb03/New-Grad-2027"
     ],
     "title": "New Grad 2027: Software Engineering, CoreAI",
     "url": "https://go.vansh.nyc/1TU?s=A",
     "urls": [
+      "https://apply.careers.microsoft.com/careers/job/1970393557114914",
       "https://go.vansh.nyc/1TU?s=A"
     ]
   },
@@ -5928,6 +6007,18 @@
       "https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Arizona-Chandler/Calling-all-Embedded-Software-Engineers-_R10253219"
     ]
   },
+  "northropgrumman::and associate displays embedded engineer mission software": {
+    "company": "Northrop Grumman",
+    "notified_at": "2026-12-08T01:45:16.377679+00:00",
+    "sources": [
+      "speedyapply/2027-SWE-College-Jobs"
+    ],
+    "title": "Associate Embedded / Embedded Software Engineer - Mission and Displays",
+    "url": "https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Florida-Melbourne/Associate-Embedded---Embedded-Software-Engineer---Mission-and-Displays_R10243614-1",
+    "urls": [
+      "https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Florida-Melbourne/Associate-Embedded---Embedded-Software-Engineer---Mission-and-Displays_R10243614-1"
+    ]
+  },
   "northropgrumman::associate boulder co engineer pathways software": {
     "company": "Northrop Grumman",
     "notified_at": "2026-11-24T22:15:16.299593+00:00",
@@ -6067,15 +6158,13 @@
   },
   "northropgrumman::engineer software": {
     "company": "Northrop Grumman",
-    "notified_at": "2026-11-28T19:49:12.692472+00:00",
+    "notified_at": "2026-12-08T01:45:16.377679+00:00",
     "sources": [
-      "speedyapply/2027-SWE-College-Jobs",
-      "vanshb03/New-Grad-2027"
+      "speedyapply/2027-SWE-College-Jobs"
     ],
     "title": "Software Engineer",
     "url": "https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Maryland-Hollywood/Software-Engineer---Principal-Software-Engineer_R10254398",
     "urls": [
-      "https://go.vansh.nyc/1Ng?s=A",
       "https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Maryland-Hollywood/Software-Engineer---Principal-Software-Engineer_R10254398"
     ]
   },
@@ -6374,6 +6463,18 @@
     "url": "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/347942",
     "urls": [
       "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/347942"
+    ]
+  },
+  "oracle::cloud engineer infrastructure nashville oci oracle software spring start tn undergrad": {
+    "company": "Oracle",
+    "notified_at": "2026-12-08T01:45:16.377679+00:00",
+    "sources": [
+      "speedyapply/2027-SWE-College-Jobs"
+    ],
+    "title": "Spring 2027 Start - Undergrad Software Engineer - Oracle Cloud Infrastructure - OCI - Nashville - TN",
+    "url": "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/350824",
+    "urls": [
+      "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/350824"
     ]
   },
   "oracle::cloud engineer infrastructure oracle software": {
@@ -6811,7 +6912,8 @@
     "title": "Associate Software Engineer",
     "url": "https://careers-powerschool.icims.com/jobs/53182/associate-software-engineer---ic1-%28sofeng---software-engineering%29/job",
     "urls": [
-      "https://careers-powerschool.icims.com/jobs/53182/associate-software-engineer---ic1-%28sofeng---software-engineering%29/job"
+      "https://careers-powerschool.icims.com/jobs/53182/associate-software-engineer---ic1-%28sofeng---software-engineering%29/job",
+      "https://careers-powerschool.icims.com/jobs/53182/associate-software-engineer/job"
     ]
   },
   "purestorage::and ci engineer hyperscale software support testfleet": {
@@ -7040,6 +7142,7 @@
     "title": "Flight Control Software Engineer I - Onsite",
     "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-193--1120-Collins-Rd-NE--BLDG193/Flight-Control-Software-Engineer-I--Onsite-_01871083",
     "urls": [
+      "https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-193--1120-Collins-Rd-NE--BLDG193/Flight-Control-Software-Engineer-I--Onsite-_01871038",
       "https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-193--1120-Collins-Rd-NE--BLDG193/Flight-Control-Software-Engineer-I--Onsite-_01871083"
     ]
   },
@@ -8740,14 +8843,14 @@
   },
   "stryker::developer in software test": {
     "company": "Stryker",
-    "notified_at": "2026-11-20T13:30:19.503869+00:00",
+    "notified_at": "2026-12-08T01:45:16.377679+00:00",
     "sources": [
-      "vanshb03/New-Grad-2027"
+      "speedyapply/2027-SWE-College-Jobs"
     ],
     "title": "Software Developer in Test",
-    "url": "https://go.vansh.nyc/1Er?s=A",
+    "url": "https://stryker.wd1.myworkdayjobs.com/en-US/strykercareers/job/Portage-Michigan/Software-Developer-in-Test_R576081",
     "urls": [
-      "https://go.vansh.nyc/1Er?s=A"
+      "https://stryker.wd1.myworkdayjobs.com/en-US/strykercareers/job/Portage-Michigan/Software-Developer-in-Test_R576081"
     ]
   },
   "surlatable::engineer junior software": {
@@ -9892,6 +9995,19 @@
     "url": "https://go.vansh.nyc/1rG?s=A",
     "urls": [
       "https://go.vansh.nyc/1rG?s=A"
+    ]
+  },
+  "wellsfargo::banker cloud mn personal st": {
+    "company": "Wells Fargo",
+    "notified_at": "2026-12-08T01:45:16.377679+00:00",
+    "sources": [
+      "speedyapply/2027-SWE-College-Jobs"
+    ],
+    "title": "Personal Banker St Cloud MN",
+    "url": "https://wf.wd1.myworkdayjobs.com/en-US/wellsfargojobs/job/SAINT-CLOUD-MN/Personal-Banker-St-Cloud-MN_R-590361",
+    "urls": [
+      "https://wf.wd1.myworkdayjobs.com/en-US/wellsfargojobs/job/SAINT-CLOUD-MN/Personal-Banker-St-Cloud-MN_R-590361",
+      "https://wf.wd1.myworkdayjobs.com/en-US/wellsfargojobs/job/SAINT-CLOUD-MN/Personal-Banker-St-Cloud-MN_R-590362-1"
     ]
   },
   "wellstar::developer junior software": {
