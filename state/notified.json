@@ -5554,6 +5554,18 @@
       "https://apply.careers.microsoft.com/careers/job/1970393557073410"
     ]
   },
+  "microsoft::engineer red software team": {
+    "company": "Microsoft",
+    "notified_at": "2026-12-08T23:50:14.175097+00:00",
+    "sources": [
+      "ApplyGuy/2027-New-Grad-Jobs"
+    ],
+    "title": "Software Engineer - Red Team",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557045558",
+    "urls": [
+      "https://apply.careers.microsoft.com/careers/job/1970393557045558"
+    ]
+  },
   "microsoft::engineer software": {
     "company": "Microsoft",
     "notified_at": "2026-12-08T11:00:25.031806+00:00",
@@ -6643,6 +6655,18 @@
     "url": "https://ats.rippling.com/pdwcareers/jobs/28b02dab-230c-4aee-a89e-5dfebb83c8a5",
     "urls": [
       "https://ats.rippling.com/pdwcareers/jobs/28b02dab-230c-4aee-a89e-5dfebb83c8a5"
+    ]
+  },
+  "peraton::associate engineer software": {
+    "company": "Peraton",
+    "notified_at": "2026-12-08T23:50:14.175097+00:00",
+    "sources": [
+      "vanshb03/New-Grad-2027"
+    ],
+    "title": "New Grad 2027: Software Engineer Associate",
+    "url": "https://go.vansh.nyc/1Vo?s=A",
+    "urls": [
+      "https://go.vansh.nyc/1Vo?s=A"
     ]
   },
   "peraton::aws cloud engineer junior services software": {
