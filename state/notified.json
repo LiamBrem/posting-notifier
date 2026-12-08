@@ -306,6 +306,18 @@
       "https://job-boards.greenhouse.io/affirm/jobs/8181183003"
     ]
   },
+  "affirm::backend edge engineer software traffic": {
+    "company": "Affirm",
+    "notified_at": "2026-12-08T00:05:14.650301+00:00",
+    "sources": [
+      "SimplifyJobs/New-Grad-Positions"
+    ],
+    "title": "Software Engineer 1 - Backend - Edge Traffic",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8208526003",
+    "urls": [
+      "https://job-boards.greenhouse.io/affirm/jobs/8208526003"
+    ]
+  },
   "affirm::backend engineer infra software streaming": {
     "company": "Affirm",
     "notified_at": "2026-11-29T21:35:12.470456+00:00",
@@ -1903,7 +1915,8 @@
     "company": "Built Technologies",
     "notified_at": "2026-12-07T22:05:14.265660+00:00",
     "sources": [
-      "ApplyGuy/2027-New-Grad-Jobs"
+      "ApplyGuy/2027-New-Grad-Jobs",
+      "SimplifyJobs/New-Grad-Positions"
     ],
     "title": "Software Engineer I - Internal Tooling",
     "url": "https://job-boards.greenhouse.io/getbuilt/jobs/4761399005",
@@ -5216,6 +5229,20 @@
       "https://m1technology.com/careers?gh_jid=4510473009"
     ]
   },
+  "machinacognita::engineer junior software": {
+    "company": "Machina Cognita Technologies",
+    "notified_at": "2026-12-08T00:05:14.650301+00:00",
+    "sources": [
+      "SimplifyJobs/New-Grad-Positions"
+    ],
+    "title": "Junior Software Engineer",
+    "url": "https://jobs.ashbyhq.com/machinacognita/f34f48b7-9890-4426-878f-5ee92e8dc119/application?embed=true",
+    "urls": [
+      "https://jobs.ashbyhq.com/machinacognita/b4cce243-31a6-425e-9bda-abe650630e24/application?embed=true",
+      "https://jobs.ashbyhq.com/machinacognita/cc6c1d20-11a1-4142-b8c2-1b513b7119e6/application?embed=true",
+      "https://jobs.ashbyhq.com/machinacognita/f34f48b7-9890-4426-878f-5ee92e8dc119/application?embed=true"
+    ]
+  },
   "manhattanassociates::consultant technology": {
     "company": "Manhattan Associates",
     "notified_at": "2026-11-11T14:20:12.908579+00:00",
@@ -5863,6 +5890,18 @@
     "url": "https://go.vansh.nyc/1J7?s=A",
     "urls": [
       "https://go.vansh.nyc/1J7?s=A"
+    ]
+  },
+  "northmarq::engineer junior stack": {
+    "company": "Northmarq",
+    "notified_at": "2026-12-08T00:05:14.650301+00:00",
+    "sources": [
+      "SimplifyJobs/New-Grad-Positions"
+    ],
+    "title": "Junior Full Stack Engineer",
+    "url": "https://job-boards.greenhouse.io/northmarq/jobs/5504138008",
+    "urls": [
+      "https://job-boards.greenhouse.io/northmarq/jobs/5504138008"
     ]
   },
   "northropgrumman::all calling embedded engineers software": {
@@ -7421,7 +7460,8 @@
     "company": "RTX",
     "notified_at": "2026-12-07T21:10:19.558252+00:00",
     "sources": [
-      "ApplyGuy/2027-New-Grad-Jobs"
+      "ApplyGuy/2027-New-Grad-Jobs",
+      "SimplifyJobs/New-Grad-Positions"
     ],
     "title": "Software Engineer I (Onsite)",
     "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-VA-STERLING-291--22640-Davis-Dr--DAVIS/Software-Engineer-I--Onsite-_01892376",
