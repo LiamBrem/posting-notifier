@@ -465,6 +465,18 @@
       "https://www.amazon.jobs/jobs/10529546/apply"
     ]
   },
+  "amazon::ads engineer software": {
+    "company": "Amazon",
+    "notified_at": "2026-12-09T17:50:14.603307+00:00",
+    "sources": [
+      "ApplyGuy/2027-New-Grad-Jobs"
+    ],
+    "title": "Software Engineer I, Ads",
+    "url": "https://www.amazon.jobs/en/jobs/10621279/software-engineer-i-ads",
+    "urls": [
+      "https://www.amazon.jobs/en/jobs/10621279/software-engineer-i-ads"
+    ]
+  },
   "amazon::ai audible development engineer production software voice": {
     "company": "Amazon",
     "notified_at": "2026-11-28T19:49:12.692472+00:00",
