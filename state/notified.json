@@ -670,6 +670,18 @@
       "https://www.amazon.jobs/jobs/10611635/apply"
     ]
   },
+  "amazon::deployed engineer forward software": {
+    "company": "\ud83d\udd25 Amazon",
+    "notified_at": "2026-12-09T23:35:12.816389+00:00",
+    "sources": [
+      "SimplifyJobs/New-Grad-Positions"
+    ],
+    "title": "Forward Deployed Engineer \u2013 Software Engineer Early Career",
+    "url": "https://amazon.jobs/en/jobs/10624864/forward-deployed-engineer-aws-sde-early-career-us-gov-cleared-2027",
+    "urls": [
+      "https://amazon.jobs/en/jobs/10624864/forward-deployed-engineer-aws-sde-early-career-us-gov-cleared-2027"
+    ]
+  },
   "amazon::development engineer ios software": {
     "company": "Amazon",
     "notified_at": "2026-12-03T14:55:16.469174+00:00",
@@ -5366,18 +5378,6 @@
       "https://meijer.wd5.myworkdayjobs.com/en-US/Meijer/job/Grand-Rapids-MI/Software-Engineer_R000692154"
     ]
   },
-  "mercuryinsurance::engineer software": {
-    "company": "Mercury Insurance",
-    "notified_at": "2026-11-09T23:35:11.192453+00:00",
-    "sources": [
-      "SimplifyJobs/New-Grad-Positions"
-    ],
-    "title": "Software Engineer 1",
-    "url": "https://careers-mercuryinsurance.icims.com/jobs/6943/job?mobile=true&needsRedirect=false",
-    "urls": [
-      "https://careers-mercuryinsurance.icims.com/jobs/6943/job?mobile=true&needsRedirect=false"
-    ]
-  },
   "meta::engineer software systems": {
     "company": "Meta",
     "notified_at": "2026-12-03T14:55:16.469174+00:00",
@@ -6569,6 +6569,18 @@
       "https://go.vansh.nyc/1JH?s=A",
       "https://jobs.ashbyhq.com/parallel/8b4ff118-444c-425a-b33b-f38d8338d87c",
       "https://jobs.ashbyhq.com/parallel/8b4ff118-444c-425a-b33b-f38d8338d87c/application?embed=true"
+    ]
+  },
+  "parasail::deploy engineer forward software": {
+    "company": "Parasail",
+    "notified_at": "2026-12-09T23:35:12.816389+00:00",
+    "sources": [
+      "SimplifyJobs/New-Grad-Positions"
+    ],
+    "title": "Software Engineer New Grad - Forward Deploy",
+    "url": "https://jobs.ashbyhq.com/parasail/da595923-4e35-4ba1-875d-383276069cf7/application?embed=true",
+    "urls": [
+      "https://jobs.ashbyhq.com/parasail/da595923-4e35-4ba1-875d-383276069cf7/application?embed=true"
     ]
   },
   "parsons::associate engineer software": {
@@ -8726,18 +8738,6 @@
     "url": "https://stryker.wd1.myworkdayjobs.com/en-US/strykercareers/job/Portage-Michigan/Software-Developer-in-Test_R576081",
     "urls": [
       "https://stryker.wd1.myworkdayjobs.com/en-US/strykercareers/job/Portage-Michigan/Software-Developer-in-Test_R576081"
-    ]
-  },
-  "surlatable::engineer junior software": {
-    "company": "Sur La Table",
-    "notified_at": "2026-11-09T23:35:11.192453+00:00",
-    "sources": [
-      "SimplifyJobs/New-Grad-Positions"
-    ],
-    "title": "Junior Software Engineer",
-    "url": "https://jobs.lever.co/cscgeneration-2/61ba3ce6-b92b-45b4-932d-0c66e5e19185/apply",
-    "urls": [
-      "https://jobs.lever.co/cscgeneration-2/61ba3ce6-b92b-45b4-932d-0c66e5e19185/apply"
     ]
   },
   "symbotic::engineer robotics software": {
