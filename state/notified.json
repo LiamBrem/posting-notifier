@@ -2699,6 +2699,18 @@
       "https://csiweb.wd1.myworkdayjobs.com/csi_careers/job/Paducah-KY-Corporate/Software-Engineer-I---C--NET---Hybrid---Paducah--KY_R-100739"
     ]
   },
+  "ctg::developer junior software": {
+    "company": "CTG",
+    "notified_at": "2026-12-09T00:05:30.506017+00:00",
+    "sources": [
+      "SimplifyJobs/New-Grad-Positions"
+    ],
+    "title": "Junior Software Developer",
+    "url": "https://careers.ctg.com/jobs/20643?icims=1&lang=en-us",
+    "urls": [
+      "https://careers.ctg.com/jobs/20643?icims=1&lang=en-us"
+    ]
+  },
   "cummins::electronic engineer software systems": {
     "company": "Cummins",
     "notified_at": "2026-11-18T16:25:13.196638+00:00",
@@ -3772,7 +3784,8 @@
     "company": "Gruve",
     "notified_at": "2026-12-08T22:50:16.855459+00:00",
     "sources": [
-      "ApplyGuy/2027-New-Grad-Jobs"
+      "ApplyGuy/2027-New-Grad-Jobs",
+      "SimplifyJobs/New-Grad-Positions"
     ],
     "title": "Junior Full Stack Developer",
     "url": "https://gruve.ai/careers/?gh_jid=5496553008",
@@ -3784,7 +3797,8 @@
     "company": "GRVTY",
     "notified_at": "2026-12-08T22:20:18.748841+00:00",
     "sources": [
-      "ApplyGuy/2027-New-Grad-Jobs"
+      "ApplyGuy/2027-New-Grad-Jobs",
+      "SimplifyJobs/New-Grad-Positions"
     ],
     "title": "Junior Software Engineer",
     "url": "https://job-boards.greenhouse.io/grvty/jobs/4540874009",
@@ -4574,7 +4588,7 @@
   },
   "jpmorganchase::engineer multiple software teams": {
     "company": "JP Morgan Chase",
-    "notified_at": "2026-11-24T16:05:23.755796+00:00",
+    "notified_at": "2026-12-09T00:05:30.506017+00:00",
     "sources": [
       "SimplifyJobs/New-Grad-Positions"
     ],
@@ -6613,12 +6627,14 @@
     "company": "Pathward",
     "notified_at": "2026-12-08T19:45:15.221321+00:00",
     "sources": [
+      "SimplifyJobs/New-Grad-Positions",
       "vanshb03/New-Grad-2027"
     ],
     "title": "Software Engineer I",
     "url": "https://go.vansh.nyc/1V6?s=A",
     "urls": [
-      "https://go.vansh.nyc/1V6?s=A"
+      "https://go.vansh.nyc/1V6?s=A",
+      "https://job-boards.greenhouse.io/pathward/jobs/6275418004"
     ]
   },
   "paypal::engineer learning machine": {
