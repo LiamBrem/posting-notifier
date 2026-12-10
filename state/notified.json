@@ -744,14 +744,15 @@
   },
   "amentum::engineer software": {
     "company": "Amentum",
-    "notified_at": "2026-11-28T01:05:13.846745+00:00",
+    "notified_at": "2026-12-10T00:05:15.563377+00:00",
     "sources": [
       "SimplifyJobs/New-Grad-Positions"
     ],
-    "title": "Software Engineer 1",
-    "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-MD-Hanover/Software-Engineer-1_R0176222",
+    "title": "Entry Level Software Engineer",
+    "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0177513",
     "urls": [
-      "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-MD-Hanover/Software-Engineer-1_R0176222"
+      "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0148259",
+      "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0177513"
     ]
   },
   "ameren::analyst analytics business data": {
@@ -3794,19 +3795,6 @@
       "https://thehartford.wd5.myworkdayjobs.com/careers_restricted/job/Hartford-CT/Associate-Software-Engineer_R2627800"
     ]
   },
-  "harvey::engineer software": {
-    "company": "Harvey",
-    "notified_at": "2026-11-10T00:05:12.710169+00:00",
-    "sources": [
-      "SimplifyJobs/New-Grad-Positions"
-    ],
-    "title": "Software Engineer New Grad",
-    "url": "https://jobs.ashbyhq.com/harvey/b0996df6-6b6e-42be-a4f9-0084536068f5/application?embed=true",
-    "urls": [
-      "https://jobs.ashbyhq.com/harvey/4d8dc9ba-eb86-4d88-af7d-65d2fdaf3fdc/application?embed=true",
-      "https://jobs.ashbyhq.com/harvey/b0996df6-6b6e-42be-a4f9-0084536068f5/application?embed=true"
-    ]
-  },
   "heb::engineer software": {
     "company": "H-E-B",
     "notified_at": "2026-12-04T23:35:11.777515+00:00",
@@ -6825,20 +6813,6 @@
       "https://go.vansh.nyc/1I7?s=A"
     ]
   },
-  "planview::engineer software": {
-    "company": "Planview",
-    "notified_at": "2026-11-10T00:05:12.710169+00:00",
-    "sources": [
-      "SimplifyJobs/New-Grad-Positions",
-      "vanshb03/New-Grad-2027"
-    ],
-    "title": "Software Engineer 1",
-    "url": "https://careers.planview.com/jobs/5149?icims=1&lang=en-us",
-    "urls": [
-      "https://careers.planview.com/jobs/5149?icims=1&lang=en-us",
-      "https://go.vansh.nyc/1u4?s=A"
-    ]
-  },
   "powerschool::associate engineer software": {
     "company": "PowerSchool",
     "notified_at": "2026-12-06T20:15:16.038681+00:00",
@@ -7747,18 +7721,6 @@
     "url": "https://go.vansh.nyc/1qp?s=A",
     "urls": [
       "https://go.vansh.nyc/1qp?s=A"
-    ]
-  },
-  "scelectric::engineer software": {
-    "company": "S&C Electric Company",
-    "notified_at": "2026-11-10T00:05:12.710169+00:00",
-    "sources": [
-      "SimplifyJobs/New-Grad-Positions"
-    ],
-    "title": "Software Engineer 1",
-    "url": "https://ejia.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/107444",
-    "urls": [
-      "https://ejia.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/107444"
     ]
   },
   "scoutai::agent ai and engineer harnessing ml": {
