@@ -2513,18 +2513,6 @@
       "https://go.vansh.nyc/1IB?s=A"
     ]
   },
-  "coreintels::analyst data": {
-    "company": "Coreintels",
-    "notified_at": "2026-11-10T16:50:15.370035+00:00",
-    "sources": [
-      "vanshb03/New-Grad-2027"
-    ],
-    "title": "New Grad: Data Analyst",
-    "url": "https://go.vansh.nyc/1rr?s=A",
-    "urls": [
-      "https://go.vansh.nyc/1rr?s=A"
-    ]
-  },
   "coreintels::engineer software": {
     "company": "Coreintels",
     "notified_at": "2026-12-01T19:25:14.779934+00:00",
@@ -5672,19 +5660,6 @@
     "url": "https://go.vansh.nyc/1rO?s=A",
     "urls": [
       "https://go.vansh.nyc/1rO?s=A"
-    ]
-  },
-  "natoma::engineer software": {
-    "company": "Natoma",
-    "notified_at": "2026-11-10T16:50:15.370035+00:00",
-    "sources": [
-      "vanshb03/New-Grad-2027"
-    ],
-    "title": "New Grad: Software Engineer",
-    "url": "https://go.vansh.nyc/1rp?s=A",
-    "urls": [
-      "https://go.vansh.nyc/1rp?s=A",
-      "https://go.vansh.nyc/1rq?s=A"
     ]
   },
   "ncino::associate aws engineer platform software": {
