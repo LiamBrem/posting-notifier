@@ -343,6 +343,19 @@
       "https://job-boards.greenhouse.io/affirm/jobs/8017340003"
     ]
   },
+  "affirm::engineer software": {
+    "company": "Affirm",
+    "notified_at": "2026-12-10T03:05:15.526767+00:00",
+    "sources": [
+      "SimplifyJobs/New-Grad-Positions"
+    ],
+    "title": "Software Engineer 1 New Grad",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8008649003",
+    "urls": [
+      "https://job-boards.greenhouse.io/affirm/jobs/8008649003",
+      "https://job-boards.greenhouse.io/affirm/jobs/8010617003"
+    ]
+  },
   "alloptions::quantitative researcher": {
     "company": "All Options",
     "notified_at": "2026-11-17T08:30:15.688330+00:00",
