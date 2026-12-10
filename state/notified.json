@@ -2721,18 +2721,6 @@
       "https://go.vansh.nyc/1zp?s=A"
     ]
   },
-  "cursor::engineer software": {
-    "company": "Cursor",
-    "notified_at": "2026-11-10T08:15:15.339135+00:00",
-    "sources": [
-      "vanshb03/New-Grad-2027"
-    ],
-    "title": "New Grad 2027: Software Engineer",
-    "url": "https://go.vansh.nyc/1qa?s=A",
-    "urls": [
-      "https://go.vansh.nyc/1qa?s=A"
-    ]
-  },
   "cwill::agent ai d engineer r stack trainee": {
     "company": "CWILL",
     "notified_at": "2026-11-19T00:25:15.366924+00:00",
@@ -4190,30 +4178,6 @@
     "url": "https://go.vansh.nyc/1sO?s=A",
     "urls": [
       "https://go.vansh.nyc/1sO?s=A"
-    ]
-  },
-  "intel::design engineer logic soc": {
-    "company": "Intel",
-    "notified_at": "2026-11-10T08:15:15.339135+00:00",
-    "sources": [
-      "vanshb03/New-Grad-2027"
-    ],
-    "title": "SoC Logic Design Engineer",
-    "url": "https://go.vansh.nyc/1q9?s=A",
-    "urls": [
-      "https://go.vansh.nyc/1q9?s=A"
-    ]
-  },
-  "intel::design engineer soc verification": {
-    "company": "Intel",
-    "notified_at": "2026-11-10T08:15:15.339135+00:00",
-    "sources": [
-      "vanshb03/New-Grad-2027"
-    ],
-    "title": "SoC Design Verification Engineer",
-    "url": "https://go.vansh.nyc/1q8?s=A",
-    "urls": [
-      "https://go.vansh.nyc/1q8?s=A"
     ]
   },
   "intel::design engineer verification": {
