@@ -330,6 +330,18 @@
       "https://jobs.ashbyhq.com/agentdynamics/b96f5d3b-7c7d-4715-b2c5-bddc32e9f346/application?embed=true"
     ]
   },
+  "allianz::associate techstart": {
+    "company": "Allianz",
+    "notified_at": "2026-12-11T11:20:17.617456+00:00",
+    "sources": [
+      "vanshb03/New-Grad-2027"
+    ],
+    "title": "New Grad 2027: TechSTART Associate",
+    "url": "https://go.vansh.nyc/1Y1?s=A",
+    "urls": [
+      "https://go.vansh.nyc/1Y1?s=A"
+    ]
+  },
   "alloptions::quantitative researcher": {
     "company": "All Options",
     "notified_at": "2026-11-17T08:30:15.688330+00:00",
@@ -5238,7 +5250,7 @@
   },
   "microsoft::engineer software": {
     "company": "Microsoft",
-    "notified_at": "2026-12-08T11:00:25.031806+00:00",
+    "notified_at": "2026-12-11T11:20:17.617456+00:00",
     "sources": [
       "ApplyGuy/2027-New-Grad-Jobs"
     ],
