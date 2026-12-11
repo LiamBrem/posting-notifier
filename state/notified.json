@@ -2669,6 +2669,102 @@
       "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5397642008"
     ]
   },
+  "dmcengineeringcampusrecruiting::cincinnati engineer of software spring": {
+    "company": "DMC Engineering - Campus Recruiting",
+    "notified_at": "2026-12-11T20:55:14.680628+00:00",
+    "sources": [
+      "ApplyGuy/2027-New-Grad-Jobs"
+    ],
+    "title": "Entry Level Software Engineer (University of Cincinnati Spring 2027)",
+    "url": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509055008",
+    "urls": [
+      "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509055008"
+    ]
+  },
+  "dmcengineeringcampusrecruiting::dayton engineer of software spring": {
+    "company": "DMC Engineering - Campus Recruiting",
+    "notified_at": "2026-12-11T20:55:14.680628+00:00",
+    "sources": [
+      "ApplyGuy/2027-New-Grad-Jobs"
+    ],
+    "title": "Entry Level Software Engineer (University of Dayton Spring 2027)",
+    "url": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509058008",
+    "urls": [
+      "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509058008"
+    ]
+  },
+  "dmcengineeringcampusrecruiting::engineer mines software spring": {
+    "company": "DMC Engineering - Campus Recruiting",
+    "notified_at": "2026-12-11T20:55:14.680628+00:00",
+    "sources": [
+      "ApplyGuy/2027-New-Grad-Jobs"
+    ],
+    "title": "Entry Level Software Engineer (Mines Spring 2027)",
+    "url": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5508984008",
+    "urls": [
+      "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5508984008"
+    ]
+  },
+  "dmcengineeringcampusrecruiting::engineer missouri s software spring t": {
+    "company": "DMC Engineering - Campus Recruiting",
+    "notified_at": "2026-12-11T20:55:14.680628+00:00",
+    "sources": [
+      "ApplyGuy/2027-New-Grad-Jobs"
+    ],
+    "title": "Entry Level Software Engineer (Missouri S&T Spring 2027)",
+    "url": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509041008",
+    "urls": [
+      "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509041008"
+    ]
+  },
+  "dmcengineeringcampusrecruiting::engineer mizzou software spring": {
+    "company": "DMC Engineering - Campus Recruiting",
+    "notified_at": "2026-12-11T20:55:14.680628+00:00",
+    "sources": [
+      "ApplyGuy/2027-New-Grad-Jobs"
+    ],
+    "title": "Entry Level Software Engineer (Mizzou Spring 2027)",
+    "url": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509047008",
+    "urls": [
+      "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509047008"
+    ]
+  },
+  "dmcengineeringcampusrecruiting::engineer nc software spring state": {
+    "company": "DMC Engineering - Campus Recruiting",
+    "notified_at": "2026-12-11T20:55:14.680628+00:00",
+    "sources": [
+      "ApplyGuy/2027-New-Grad-Jobs"
+    ],
+    "title": "Entry Level Software Engineer (NC State Spring 2027)",
+    "url": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509001008",
+    "urls": [
+      "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509001008"
+    ]
+  },
+  "dmcengineeringcampusrecruiting::engineer software spring uiuc": {
+    "company": "DMC Engineering - Campus Recruiting",
+    "notified_at": "2026-12-11T20:55:14.680628+00:00",
+    "sources": [
+      "ApplyGuy/2027-New-Grad-Jobs"
+    ],
+    "title": "Entry Level Software Engineer (UIUC Spring 2027)",
+    "url": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509035008",
+    "urls": [
+      "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509035008"
+    ]
+  },
+  "dmcengineeringcampusrecruiting::engineer software spring washu": {
+    "company": "DMC Engineering - Campus Recruiting",
+    "notified_at": "2026-12-11T20:55:14.680628+00:00",
+    "sources": [
+      "ApplyGuy/2027-New-Grad-Jobs"
+    ],
+    "title": "Entry Level Software Engineer (WashU Spring 2027)",
+    "url": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509038008",
+    "urls": [
+      "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509038008"
+    ]
+  },
   "dover::associate data engineer": {
     "company": "Dover",
     "notified_at": "2026-12-04T23:30:25.358879+00:00",
