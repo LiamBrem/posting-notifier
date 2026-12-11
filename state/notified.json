@@ -2463,18 +2463,6 @@
       "https://cox.wd1.myworkdayjobs.com/en-US/cox_external_career_site_1/job/Atlanta-GA/Software-Engineer-I----13851_R202684592-1"
     ]
   },
-  "cox::19025 engineer software": {
-    "company": "Cox",
-    "notified_at": "2026-11-11T03:20:13.878032+00:00",
-    "sources": [
-      "ApplyGuy/2027-New-Grad-Jobs"
-    ],
-    "title": "Software Engineer I - 19025",
-    "url": "https://cox.wd1.myworkdayjobs.com/cox_external_career_site_1/job/Atlanta-GA/Software-Engineer-I---19025_R202684623",
-    "urls": [
-      "https://cox.wd1.myworkdayjobs.com/cox_external_career_site_1/job/Atlanta-GA/Software-Engineer-I---19025_R202684623"
-    ]
-  },
   "cox::atlanta engineer ga software": {
     "company": "Cox",
     "notified_at": "2026-11-24T13:20:16.796331+00:00",
@@ -2595,15 +2583,29 @@
       "https://go.vansh.nyc/1CD?s=A"
     ]
   },
+  "cyberneticlabs::deployed engineer forward": {
+    "company": "Cybernetic Labs",
+    "notified_at": "2026-12-11T03:20:13.995861+00:00",
+    "sources": [
+      "vanshb03/New-Grad-2027"
+    ],
+    "title": "New Grad 2027: Forward Deployed Engineer",
+    "url": "https://go.vansh.nyc/1XF?s=A",
+    "urls": [
+      "https://go.vansh.nyc/1XF?s=A"
+    ]
+  },
   "cyberneticlabs::engineer product software": {
     "company": "Cybernetic Labs",
     "notified_at": "2026-12-11T03:05:15.613519+00:00",
     "sources": [
-      "SimplifyJobs/New-Grad-Positions"
+      "SimplifyJobs/New-Grad-Positions",
+      "vanshb03/New-Grad-2027"
     ],
     "title": "Software Engineer New Grad - Product",
     "url": "https://jobs.ashbyhq.com/netic/6186933a-249f-4700-a690-ebc621a24baf/application?embed=true",
     "urls": [
+      "https://go.vansh.nyc/1XG?s=A",
       "https://jobs.ashbyhq.com/netic/6186933a-249f-4700-a690-ebc621a24baf/application?embed=true"
     ]
   },
