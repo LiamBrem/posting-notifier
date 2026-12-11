@@ -5213,16 +5213,14 @@
   },
   "microsoft::coreai engineering software": {
     "company": "Microsoft",
-    "notified_at": "2026-12-07T11:15:16.754087+00:00",
+    "notified_at": "2026-12-11T21:10:15.393472+00:00",
     "sources": [
-      "speedyapply/2027-SWE-College-Jobs",
-      "vanshb03/New-Grad-2027"
+      "ApplyGuy/2027-New-Grad-Jobs"
     ],
-    "title": "New Grad 2027: Software Engineering, CoreAI",
-    "url": "https://go.vansh.nyc/1TU?s=A",
+    "title": "Software Engineering, CoreAI",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557114914",
     "urls": [
-      "https://apply.careers.microsoft.com/careers/job/1970393557114914",
-      "https://go.vansh.nyc/1TU?s=A"
+      "https://apply.careers.microsoft.com/careers/job/1970393557114914"
     ]
   },
   "microsoft::ctj engineer poly software": {
@@ -5235,6 +5233,18 @@
     "url": "https://apply.careers.microsoft.com/careers/job/1970393557113844",
     "urls": [
       "https://apply.careers.microsoft.com/careers/job/1970393557113844"
+    ]
+  },
+  "microsoft::ctj engineer sci software ts": {
+    "company": "Microsoft",
+    "notified_at": "2026-12-11T21:10:15.393472+00:00",
+    "sources": [
+      "ApplyGuy/2027-New-Grad-Jobs"
+    ],
+    "title": "Software Engineer - CTJ - TS/SCI",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557098591",
+    "urls": [
+      "https://apply.careers.microsoft.com/careers/job/1970393557098591"
     ]
   },
   "microsoft::engineer idna software": {
