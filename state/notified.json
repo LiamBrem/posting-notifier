@@ -1309,20 +1309,6 @@
       "https://go.vansh.nyc/1vF?s=A"
     ]
   },
-  "baskhealth::builder product": {
-    "company": "Bask Health",
-    "notified_at": "2026-11-11T02:35:11.638523+00:00",
-    "sources": [
-      "SimplifyJobs/New-Grad-Positions",
-      "vanshb03/New-Grad-2027"
-    ],
-    "title": "Product Builder, Early Career",
-    "url": "https://apply.workable.com/bask-health-1/j/854A2D27D1/apply",
-    "urls": [
-      "https://apply.workable.com/bask-health-1/j/854A2D27D1/apply",
-      "https://go.vansh.nyc/1sQ?s=A"
-    ]
-  },
   "baskhealth::design engineer junior": {
     "company": "Bask Health",
     "notified_at": "2026-11-12T08:20:17.049598+00:00",
@@ -7833,18 +7819,6 @@
       "https://go.vansh.nyc/1HX?s=A"
     ]
   },
-  "shieldai::engineer factory software team": {
-    "company": "Shield AI",
-    "notified_at": "2026-11-11T02:35:11.638523+00:00",
-    "sources": [
-      "SimplifyJobs/New-Grad-Positions"
-    ],
-    "title": "Software Engineer 1 New Grad - Software - Factory Team",
-    "url": "https://jobs.ashbyhq.com/shield/6b5da15b-b34e-4771-bc6c-a05892ae87e9/application?embed=true",
-    "urls": [
-      "https://jobs.ashbyhq.com/shield/6b5da15b-b34e-4771-bc6c-a05892ae87e9/application?embed=true"
-    ]
-  },
   "shieldai::engineer hardware software test": {
     "company": "Shield AI",
     "notified_at": "2026-11-24T00:05:14.343894+00:00",
@@ -7867,18 +7841,6 @@
     "url": "https://go.vansh.nyc/1TQ?s=A",
     "urls": [
       "https://go.vansh.nyc/1TQ?s=A"
-    ]
-  },
-  "shieldai::engineer internal software tools": {
-    "company": "Shield AI",
-    "notified_at": "2026-11-11T02:35:11.638523+00:00",
-    "sources": [
-      "SimplifyJobs/New-Grad-Positions"
-    ],
-    "title": "Software Engineer 1 New Grad - Internal Tools",
-    "url": "https://jobs.ashbyhq.com/shield/986a26e9-0597-4402-85ee-0f05a6012902/application?embed=true",
-    "urls": [
-      "https://jobs.ashbyhq.com/shield/986a26e9-0597-4402-85ee-0f05a6012902/application?embed=true"
     ]
   },
   "shieldai::engineer software": {
