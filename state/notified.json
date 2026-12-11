@@ -1222,20 +1222,6 @@
       "https://apply.workable.com/bask-health-1/j/3AC4353728/"
     ]
   },
-  "baskhealth::backend engineer": {
-    "company": "Bask Health",
-    "notified_at": "2026-11-11T23:35:10.846435+00:00",
-    "sources": [
-      "SimplifyJobs/New-Grad-Positions",
-      "vanshb03/New-Grad-2027"
-    ],
-    "title": "Backend Engineer New Grad",
-    "url": "https://apply.workable.com/bask-health-1/j/472CF47F60/apply",
-    "urls": [
-      "https://apply.workable.com/bask-health-1/j/472CF47F60/apply",
-      "https://go.vansh.nyc/1vF?s=A"
-    ]
-  },
   "baskhealth::design engineer junior": {
     "company": "Bask Health",
     "notified_at": "2026-11-12T08:20:17.049598+00:00",
@@ -1246,18 +1232,6 @@
     "url": "https://go.vansh.nyc/1we?s=A",
     "urls": [
       "https://go.vansh.nyc/1we?s=A"
-    ]
-  },
-  "baskhealth::engineer experiences interactive junior product": {
-    "company": "Bask Health",
-    "notified_at": "2026-11-11T23:35:10.846435+00:00",
-    "sources": [
-      "SimplifyJobs/New-Grad-Positions"
-    ],
-    "title": "Junior Product Engineer - Interactive Experiences",
-    "url": "https://apply.workable.com/bask-health-1/j/7B69E15EFA/apply",
-    "urls": [
-      "https://apply.workable.com/bask-health-1/j/7B69E15EFA/apply"
     ]
   },
   "baskhealth::engineer frontend": {
@@ -1272,32 +1246,6 @@
     "urls": [
       "https://apply.workable.com/bask-health-1/j/95FB1074E4/apply",
       "https://go.vansh.nyc/1wd?s=A"
-    ]
-  },
-  "baskhealth::engineer junior stack": {
-    "company": "Bask Health",
-    "notified_at": "2026-11-11T23:35:10.846435+00:00",
-    "sources": [
-      "SimplifyJobs/New-Grad-Positions"
-    ],
-    "title": "Junior Full Stack Engineer",
-    "url": "https://apply.workable.com/bask-health-1/j/DFC51193B4/apply",
-    "urls": [
-      "https://apply.workable.com/bask-health-1/j/DFC51193B4/apply"
-    ]
-  },
-  "baskhealth::engineer product": {
-    "company": "Bask Health",
-    "notified_at": "2026-11-11T23:35:10.846435+00:00",
-    "sources": [
-      "SimplifyJobs/New-Grad-Positions",
-      "vanshb03/New-Grad-2027"
-    ],
-    "title": "Product Engineer New Grad",
-    "url": "https://apply.workable.com/bask-health-1/j/E7E44CA0FC/apply",
-    "urls": [
-      "https://apply.workable.com/bask-health-1/j/E7E44CA0FC/apply",
-      "https://go.vansh.nyc/1vG?s=A"
     ]
   },
   "baskhealth::engineer software": {
@@ -5073,18 +5021,6 @@
     "url": "https://medtronic.wd1.myworkdayjobs.com/redeploymentmedtroniccareers/job/Minneapolis-Minnesota-United-States-of-America/Software-Engineer-I---CRM_R82448-2",
     "urls": [
       "https://medtronic.wd1.myworkdayjobs.com/redeploymentmedtroniccareers/job/Minneapolis-Minnesota-United-States-of-America/Software-Engineer-I---CRM_R82448-2"
-    ]
-  },
-  "meijer::ai engineer software": {
-    "company": "Meijer",
-    "notified_at": "2026-11-11T23:35:10.846435+00:00",
-    "sources": [
-      "SimplifyJobs/New-Grad-Positions"
-    ],
-    "title": "Software Engineer 1, AI",
-    "url": "https://meijer.wd5.myworkdayjobs.com/en-US/Meijer/job/Grand-Rapids-MI/Software-Engineer_R000692154",
-    "urls": [
-      "https://meijer.wd5.myworkdayjobs.com/en-US/Meijer/job/Grand-Rapids-MI/Software-Engineer_R000692154"
     ]
   },
   "meta::engineer software systems": {
