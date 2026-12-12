@@ -59,6 +59,18 @@
       "https://abnormal.ai/careers/jobs/8196352003?gh_jid=8196352003"
     ]
   },
+  "accenture::6616263 application developer java springboot": {
+    "company": "Accenture",
+    "notified_at": "2026-12-12T05:40:16.852058+00:00",
+    "sources": [
+      "speedyapply/2027-SWE-College-Jobs"
+    ],
+    "title": "Application Developer Springboot Java 6616263",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/accenturecareers/job/VA---Reston/Application-Developer-Springboot-Java-6616263_14944850",
+    "urls": [
+      "https://accenture.wd103.myworkdayjobs.com/en-US/accenturecareers/job/VA---Reston/Application-Developer-Springboot-Java-6616263_14944850"
+    ]
+  },
   "accenture::engineer software": {
     "company": "Accenture",
     "notified_at": "2026-11-14T08:05:10.249101+00:00",
@@ -1189,7 +1201,7 @@
   },
   "bask::backend engineer junior": {
     "company": "Bask",
-    "notified_at": "2026-12-06T20:15:16.038681+00:00",
+    "notified_at": "2026-12-12T05:40:16.852058+00:00",
     "sources": [
       "speedyapply/2027-SWE-College-Jobs"
     ],
@@ -1237,7 +1249,7 @@
   },
   "bask::engineer software": {
     "company": "Bask",
-    "notified_at": "2026-11-28T19:49:12.692472+00:00",
+    "notified_at": "2026-12-12T05:40:16.852058+00:00",
     "sources": [
       "speedyapply/2027-SWE-College-Jobs"
     ],
@@ -1484,14 +1496,13 @@
   },
   "boeing::associate engineer experienced or software systems": {
     "company": "Boeing",
-    "notified_at": "2026-11-27T21:00:26.809369+00:00",
+    "notified_at": "2026-12-12T05:40:16.852058+00:00",
     "sources": [
       "speedyapply/2027-SWE-College-Jobs"
     ],
     "title": "Software Systems Engineer - Associate or Experienced",
     "url": "https://boeing.wd1.myworkdayjobs.com/en-US/external_subsidiary/job/USA---Colorado-Springs-CO/Software-Systems-Engineer--Associate-or-Experienced-_JR2026520215",
     "urls": [
-      "https://boeing.wd1.myworkdayjobs.com/en-US/external_careers/job/USA---Colorado-Springs-CO/Software-Systems-Engineer--Associate-or-Experienced-_JR2026520215-1",
       "https://boeing.wd1.myworkdayjobs.com/en-US/external_subsidiary/job/USA---Colorado-Springs-CO/Software-Systems-Engineer--Associate-or-Experienced-_JR2026520215"
     ]
   },
@@ -2100,6 +2111,18 @@
     "url": "https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/San-Jose-California-US/Software-Engineer-Full-Stack---Backend-II--Full-Time----United-States_2023953",
     "urls": [
       "https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/San-Jose-California-US/Software-Engineer-Full-Stack---Backend-II--Full-Time----United-States_2023953"
+    ]
+  },
+  "cisco::backend engineer software stack states united": {
+    "company": "Cisco",
+    "notified_at": "2026-12-12T05:40:16.852058+00:00",
+    "sources": [
+      "speedyapply/2027-SWE-College-Jobs"
+    ],
+    "title": "Software Engineer Full Stack / Backend I - Full Time - United States",
+    "url": "https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/San-Jose-California-US/Software-Engineer-Full-Stack---Backend-I--Full-Time----United-States_2023935-1",
+    "urls": [
+      "https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/San-Jose-California-US/Software-Engineer-Full-Stack---Backend-I--Full-Time----United-States_2023935-1"
     ]
   },
   "cisco::compiler engineer software": {
@@ -3615,16 +3638,14 @@
   },
   "hewlettpackardenterprise::cloud developer software": {
     "company": "Hewlett Packard Enterprise",
-    "notified_at": "2026-12-08T01:45:16.377679+00:00",
+    "notified_at": "2026-12-12T05:40:16.852058+00:00",
     "sources": [
       "speedyapply/2027-SWE-College-Jobs"
     ],
     "title": "Cloud Software Developer",
-    "url": "https://hpe.wd5.myworkdayjobs.com/en-US/wfmathpe/job/Sunnyvale-California-United-States-of-America/Cloud-Software-Developer_1216528-1",
+    "url": "https://hpe.wd5.myworkdayjobs.com/en-US/jobsathpe/job/Sunnyvale-California-United-States-of-America/Cloud-Software-Developer_1216528-2",
     "urls": [
-      "https://hpe.wd5.myworkdayjobs.com/en-US/acjobsite/job/Sunnyvale-California-United-States-of-America/Cloud-Software-Developer_1216528",
-      "https://hpe.wd5.myworkdayjobs.com/en-US/jobsathpe/job/Sunnyvale-California-United-States-of-America/Cloud-Software-Developer_1216528-2",
-      "https://hpe.wd5.myworkdayjobs.com/en-US/wfmathpe/job/Sunnyvale-California-United-States-of-America/Cloud-Software-Developer_1216528-1"
+      "https://hpe.wd5.myworkdayjobs.com/en-US/jobsathpe/job/Sunnyvale-California-United-States-of-America/Cloud-Software-Developer_1216528-2"
     ]
   },
   "hewlettpackardenterprise::engineer software systems": {
@@ -5435,7 +5456,8 @@
     "company": "Netic",
     "notified_at": "2026-12-11T06:10:15.342627+00:00",
     "sources": [
-      "ApplyGuy/2027-New-Grad-Jobs"
+      "ApplyGuy/2027-New-Grad-Jobs",
+      "speedyapply/2027-SWE-College-Jobs"
     ],
     "title": "Software Engineer, Product (New Grad)",
     "url": "https://jobs.ashbyhq.com/netic/6186933a-249f-4700-a690-ebc621a24baf",
@@ -6233,6 +6255,19 @@
       "https://job-boards.greenhouse.io/pathward/jobs/6275418004"
     ]
   },
+  "paypal::android engineer software": {
+    "company": "PayPal",
+    "notified_at": "2026-12-12T05:40:16.852058+00:00",
+    "sources": [
+      "speedyapply/2027-SWE-College-Jobs"
+    ],
+    "title": "Software Engineer - Android",
+    "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/New-York-City-New-York-United-States-of-America/Software-Engineer---Android_R0139266",
+    "urls": [
+      "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Austin-Texas-United-States-of-America/Software-Engineer---Android_R0139262-1",
+      "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/New-York-City-New-York-United-States-of-America/Software-Engineer---Android_R0139266"
+    ]
+  },
   "paypal::engineer learning machine": {
     "company": "PayPal",
     "notified_at": "2026-12-04T00:15:14.983534+00:00",
@@ -6918,6 +6953,18 @@
     "url": "https://go.vansh.nyc/1Gw?s=A",
     "urls": [
       "https://go.vansh.nyc/1Gw?s=A"
+    ]
+  },
+  "roblox::access and engineer identity management software": {
+    "company": "Roblox",
+    "notified_at": "2026-12-12T05:40:16.852058+00:00",
+    "sources": [
+      "speedyapply/2027-SWE-College-Jobs"
+    ],
+    "title": "Software Engineer - Identity and Access Management",
+    "url": "https://careers.roblox.com/jobs/8402973?gh_jid=8402973",
+    "urls": [
+      "https://careers.roblox.com/jobs/8402973?gh_jid=8402973"
     ]
   },
   "roblox::data engineer software tooling": {
