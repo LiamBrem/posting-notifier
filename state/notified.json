@@ -330,6 +330,18 @@
       "https://jobs.ashbyhq.com/agentdynamics/b96f5d3b-7c7d-4715-b2c5-bddc32e9f346/application?embed=true"
     ]
   },
+  "alarmcom::android engineer software": {
+    "company": "Alarm.com",
+    "notified_at": "2026-12-12T00:35:13.963720+00:00",
+    "sources": [
+      "SimplifyJobs/New-Grad-Positions"
+    ],
+    "title": "Software Engineer 1 \u2013 Android",
+    "url": "https://job-boards.greenhouse.io/alarmcom/jobs/8958980002",
+    "urls": [
+      "https://job-boards.greenhouse.io/alarmcom/jobs/8958980002"
+    ]
+  },
   "allianz::associate techstart": {
     "company": "Allianz",
     "notified_at": "2026-12-11T11:20:17.617456+00:00",
@@ -7017,18 +7029,6 @@
       "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Associate-Software-Engineer-I---CDS---Engine-System-Software---Onsite_01884098"
     ]
   },
-  "rtx::cma engineer p1 software": {
-    "company": "RTX",
-    "notified_at": "2026-11-12T00:35:12.258263+00:00",
-    "sources": [
-      "ApplyGuy/2027-New-Grad-Jobs"
-    ],
-    "title": "Software Engineer I (CMA-P1-1)",
-    "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IN-FT-WAYNE-150A--1010-Production-Rd--BLDG-150A/Software-Engineer-I--CMA-P1-1-_01888038",
-    "urls": [
-      "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IN-FT-WAYNE-150A--1010-Production-Rd--BLDG-150A/Software-Engineer-I--CMA-P1-1-_01888038"
-    ]
-  },
   "rtx::e2dny engineer p1 software": {
     "company": "RTX",
     "notified_at": "2026-11-24T19:50:19.629463+00:00",
@@ -7063,18 +7063,6 @@
     "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CA-EL-SEGUNDO-R01--2000-E-Imperial-Hwy--BLDG-R01/Embedded-Security-Software-Engineer-I--Onsite-_01881355",
     "urls": [
       "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CA-EL-SEGUNDO-R01--2000-E-Imperial-Hwy--BLDG-R01/Embedded-Security-Software-Engineer-I--Onsite-_01881355"
-    ]
-  },
-  "rtx::embedded engineer software": {
-    "company": "RTX",
-    "notified_at": "2026-11-12T00:35:12.258263+00:00",
-    "sources": [
-      "ApplyGuy/2027-New-Grad-Jobs"
-    ],
-    "title": "Embedded Software Engineer I (Onsite)",
-    "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CA-GOLETA-H01--6380-Hollister-Ave--BLDG-H01/Embedded-Software-Engineer-I--Onsite-_01888147",
-    "urls": [
-      "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CA-GOLETA-H01--6380-Hollister-Ave--BLDG-H01/Embedded-Software-Engineer-I--Onsite-_01888147"
     ]
   },
   "rtx::engineer hardware in loop software the": {
@@ -8767,6 +8755,18 @@
     "url": "https://trinitylogistics.com/join-us/job/?gh_jid=8933277002",
     "urls": [
       "https://trinitylogistics.com/join-us/job/?gh_jid=8933277002"
+    ]
+  },
+  "trinzic::and computer engineer flight software vision": {
+    "company": "Trinzic",
+    "notified_at": "2026-12-12T00:35:13.963720+00:00",
+    "sources": [
+      "SimplifyJobs/New-Grad-Positions"
+    ],
+    "title": "Entry Level Software Engineer - Flight Software and Computer Vision",
+    "url": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Moffett-Field-California/Entry-Level-Software-Engineer---Flight-Software-and-Computer-Vision_R3002155-1",
+    "urls": [
+      "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Moffett-Field-California/Entry-Level-Software-Engineer---Flight-Software-and-Computer-Vision_R3002155-1"
     ]
   },
   "trinzic::engineer junior software": {
