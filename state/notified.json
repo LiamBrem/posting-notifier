@@ -2609,11 +2609,14 @@
     "company": "DMC Engineering - Campus Recruiting",
     "notified_at": "2026-12-11T20:55:14.680628+00:00",
     "sources": [
-      "ApplyGuy/2027-New-Grad-Jobs"
+      "ApplyGuy/2027-New-Grad-Jobs",
+      "SimplifyJobs/New-Grad-Positions"
     ],
     "title": "Entry Level Software Engineer (University of Cincinnati Spring 2027)",
     "url": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509055008",
     "urls": [
+      "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509035008",
+      "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509047008",
       "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509055008"
     ]
   },
@@ -2621,7 +2624,8 @@
     "company": "DMC Engineering - Campus Recruiting",
     "notified_at": "2026-12-11T20:55:14.680628+00:00",
     "sources": [
-      "ApplyGuy/2027-New-Grad-Jobs"
+      "ApplyGuy/2027-New-Grad-Jobs",
+      "SimplifyJobs/New-Grad-Positions"
     ],
     "title": "Entry Level Software Engineer (University of Dayton Spring 2027)",
     "url": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509058008",
@@ -2633,7 +2637,8 @@
     "company": "DMC Engineering - Campus Recruiting",
     "notified_at": "2026-12-11T20:55:14.680628+00:00",
     "sources": [
-      "ApplyGuy/2027-New-Grad-Jobs"
+      "ApplyGuy/2027-New-Grad-Jobs",
+      "SimplifyJobs/New-Grad-Positions"
     ],
     "title": "Entry Level Software Engineer (Mines Spring 2027)",
     "url": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5508984008",
@@ -2669,7 +2674,8 @@
     "company": "DMC Engineering - Campus Recruiting",
     "notified_at": "2026-12-11T20:55:14.680628+00:00",
     "sources": [
-      "ApplyGuy/2027-New-Grad-Jobs"
+      "ApplyGuy/2027-New-Grad-Jobs",
+      "SimplifyJobs/New-Grad-Positions"
     ],
     "title": "Entry Level Software Engineer (NC State Spring 2027)",
     "url": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509001008",
