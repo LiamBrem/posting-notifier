@@ -5730,12 +5730,14 @@
     "company": "NXP Semiconductors",
     "notified_at": "2026-12-11T07:20:16.600083+00:00",
     "sources": [
+      "ApplyGuy/2027-New-Grad-Jobs",
       "vanshb03/New-Grad-2027"
     ],
     "title": "HPC/Linux DevOps Engineer",
     "url": "https://go.vansh.nyc/1XN?s=A",
     "urls": [
-      "https://go.vansh.nyc/1XN?s=A"
+      "https://go.vansh.nyc/1XN?s=A",
+      "https://nxp.wd116.myworkdayjobs.com/careers/job/Austin-Oakhill-Office/Entry-Level-HPC-Linux-DevOps-Engineer_R-10068433"
     ]
   },
   "oldmissioncapital::engineer production trading": {
@@ -8546,6 +8548,7 @@
     "company": "Trinzic",
     "notified_at": "2026-12-12T00:35:13.963720+00:00",
     "sources": [
+      "ApplyGuy/2027-New-Grad-Jobs",
       "SimplifyJobs/New-Grad-Positions"
     ],
     "title": "Entry Level Software Engineer - Flight Software and Computer Vision",
@@ -8554,18 +8557,28 @@
       "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Moffett-Field-California/Entry-Level-Software-Engineer---Flight-Software-and-Computer-Vision_R3002155-1"
     ]
   },
+  "trinzic::astro developer engineer jr software": {
+    "company": "Trinzic",
+    "notified_at": "2026-12-12T22:35:13.207086+00:00",
+    "sources": [
+      "ApplyGuy/2027-New-Grad-Jobs"
+    ],
+    "title": "Jr Software Developer Astro Engineer",
+    "url": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Colorado-Springs-Colorado/Jr-Software-Developer-Astro-Engineer_R2129077",
+    "urls": [
+      "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Colorado-Springs-Colorado/Jr-Software-Developer-Astro-Engineer_R2129077"
+    ]
+  },
   "trinzic::engineer junior software": {
     "company": "Trinzic",
-    "notified_at": "2026-11-28T00:35:12.464019+00:00",
+    "notified_at": "2026-12-12T22:35:13.207086+00:00",
     "sources": [
-      "SimplifyJobs/New-Grad-Positions"
+      "ApplyGuy/2027-New-Grad-Jobs"
     ],
     "title": "Junior Software Engineer",
     "url": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Beavercreek-Ohio/Junior-Software-Engineer_R3001689",
     "urls": [
-      "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Beavercreek-Ohio/Junior-Software-Engineer_R3000437",
-      "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Beavercreek-Ohio/Junior-Software-Engineer_R3001689",
-      "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Chantilly-Virginia/JR-Software-Engineer_R2128745"
+      "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Beavercreek-Ohio/Junior-Software-Engineer_R3001689"
     ]
   },
   "trinzic::engineer software": {
