@@ -824,18 +824,6 @@
       "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016677"
     ]
   },
-  "americanexpress::engineer enterprise services software technology": {
-    "company": "American Express",
-    "notified_at": "2026-11-12T23:35:14.659966+00:00",
-    "sources": [
-      "SimplifyJobs/New-Grad-Positions"
-    ],
-    "title": "Software Engineer 1 - Enterprise Technology Services",
-    "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26012796",
-    "urls": [
-      "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26012796"
-    ]
-  },
   "analogdevices::associate engineer engineering quality": {
     "company": "Analog Devices",
     "notified_at": "2026-11-24T22:55:13.216225+00:00",
@@ -3573,19 +3561,6 @@
       "https://hpe.wd5.myworkdayjobs.com/en-US/jobsathpe/job/Sunnyvale-California-United-States-of-America/Cloud-Software-Developer_1216528-2"
     ]
   },
-  "hewlettpackardenterprise::engineer software systems": {
-    "company": "Hewlett Packard Enterprise",
-    "notified_at": "2026-11-12T23:35:14.659966+00:00",
-    "sources": [
-      "SimplifyJobs/New-Grad-Positions"
-    ],
-    "title": "Systems/Software Engineer 1",
-    "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California-United-States-of-America/Systems-Software-Engineer-I_1215821-2",
-    "urls": [
-      "https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Sunnyvale-California-United-States-of-America/Systems-Software-Engineer-I_1215821",
-      "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California-United-States-of-America/Systems-Software-Engineer-I_1215821-2"
-    ]
-  },
   "highmarkhealth::associate engineer software": {
     "company": "Highmarkhealth",
     "notified_at": "2026-12-08T21:30:18.155879+00:00",
@@ -5062,7 +5037,7 @@
   },
   "microsoft::engineer reliability site": {
     "company": "Microsoft",
-    "notified_at": "2026-12-09T22:25:14.216817+00:00",
+    "notified_at": "2026-12-12T23:40:25.290363+00:00",
     "sources": [
       "ApplyGuy/2027-New-Grad-Jobs"
     ],
@@ -6841,18 +6816,6 @@
     "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-PR-AGUADILLA-110--Rd-110-N-Km-288--RD110/Software-Engineer-I--Hybrid---Aguadilla--PR-_01892653",
     "urls": [
       "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-PR-AGUADILLA-110--Rd-110-N-Km-288--RD110/Software-Engineer-I--Hybrid---Aguadilla--PR-_01892653"
-    ]
-  },
-  "rtx::air engineer software solutions traffic": {
-    "company": "RTX",
-    "notified_at": "2026-11-12T23:35:14.659966+00:00",
-    "sources": [
-      "SimplifyJobs/New-Grad-Positions"
-    ],
-    "title": "Software Engineer 1 - Air Traffic Solutions",
-    "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-MARLBOROUGH-MA3--1001-Boston-Post-Rd--BLDG-3/Software-Engineer-I---Air-Traffic-Solutions--Onsite-_01864077",
-    "urls": [
-      "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-MARLBOROUGH-MA3--1001-Boston-Post-Rd--BLDG-3/Software-Engineer-I---Air-Traffic-Solutions--Onsite-_01864077"
     ]
   },
   "rtx::associate cds engine engineer software system": {
