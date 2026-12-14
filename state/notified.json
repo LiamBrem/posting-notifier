@@ -4065,12 +4065,14 @@
     "company": "Johns Hopkins Applied Physics Laboratory",
     "notified_at": "2026-12-14T16:05:13.674786+00:00",
     "sources": [
-      "SimplifyJobs/New-Grad-Positions"
+      "SimplifyJobs/New-Grad-Positions",
+      "vanshb03/New-Grad-2027"
     ],
     "title": "Quantum Software Engineer New Grad",
     "url": "https://careers.jhuapl.edu/jobs/61484?icims=1&lang=en-us",
     "urls": [
-      "https://careers.jhuapl.edu/jobs/61484?icims=1&lang=en-us"
+      "https://careers.jhuapl.edu/jobs/61484?icims=1&lang=en-us",
+      "https://go.vansh.nyc/1ZM?s=A"
     ]
   },
   "johnsoncontrols::engineer nextgen software": {
