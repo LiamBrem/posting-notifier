@@ -2920,6 +2920,18 @@
       "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/73527"
     ]
   },
+  "forgerock::engineer reliability site": {
+    "company": "Forgerock",
+    "notified_at": "2026-12-14T14:45:16.823024+00:00",
+    "sources": [
+      "vanshb03/New-Grad-2027"
+    ],
+    "title": "Site Reliability Engineer I",
+    "url": "https://go.vansh.nyc/1ZD?s=A",
+    "urls": [
+      "https://go.vansh.nyc/1ZD?s=A"
+    ]
+  },
   "formlabs::embedded engineer software": {
     "company": "Formlabs",
     "notified_at": "2026-11-19T21:05:13.857640+00:00",
