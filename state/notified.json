@@ -1214,7 +1214,7 @@
   },
   "bask::backend engineer": {
     "company": "Bask",
-    "notified_at": "2026-12-04T20:40:14.698915+00:00",
+    "notified_at": "2026-12-14T03:35:17.675391+00:00",
     "sources": [
       "speedyapply/2027-SWE-College-Jobs"
     ],
@@ -1238,7 +1238,7 @@
   },
   "bask::backend engineer junior platform": {
     "company": "Bask",
-    "notified_at": "2026-12-03T14:55:16.469174+00:00",
+    "notified_at": "2026-12-14T03:35:17.675391+00:00",
     "sources": [
       "speedyapply/2027-SWE-College-Jobs"
     ],
@@ -1495,14 +1495,14 @@
   },
   "boeing::associate engineer experienced or software": {
     "company": "Boeing",
-    "notified_at": "2026-12-04T20:40:14.698915+00:00",
+    "notified_at": "2026-12-14T03:35:17.675391+00:00",
     "sources": [
       "speedyapply/2027-SWE-College-Jobs"
     ],
     "title": "Software Engineer - Associate or Experienced",
-    "url": "https://boeing.wd1.myworkdayjobs.com/en-US/external_careers/job/USA---Chantilly-VA/Software-Engineer--Associate-or-Experienced-_JR2026525287-1",
+    "url": "https://boeing.wd1.myworkdayjobs.com/en-US/external_subsidiary/job/USA---Colorado-Springs-CO/Software-Engineer--Associate-or-Experienced-_JR2026523054",
     "urls": [
-      "https://boeing.wd1.myworkdayjobs.com/en-US/external_careers/job/USA---Chantilly-VA/Software-Engineer--Associate-or-Experienced-_JR2026525287-1"
+      "https://boeing.wd1.myworkdayjobs.com/en-US/external_subsidiary/job/USA---Colorado-Springs-CO/Software-Engineer--Associate-or-Experienced-_JR2026523054"
     ]
   },
   "boeing::associate engineer experienced or software systems": {
@@ -1522,12 +1522,15 @@
     "company": "Boeing",
     "notified_at": "2026-12-13T03:40:15.312050+00:00",
     "sources": [
-      "ApplyGuy/2027-New-Grad-Jobs"
+      "ApplyGuy/2027-New-Grad-Jobs",
+      "speedyapply/2027-SWE-College-Jobs"
     ],
     "title": "Associate Software Engineer",
     "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Associate-Software-Engineer_JR2026524131",
     "urls": [
-      "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Associate-Software-Engineer_JR2026524131"
+      "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Associate-Software-Engineer_JR2026524131",
+      "https://boeing.wd1.myworkdayjobs.com/en-US/external_careers/job/USA---Berkeley-MO/Associate-Software-Engineer_JR2026524131",
+      "https://boeing.wd1.myworkdayjobs.com/en-US/external_subsidiary/job/USA---Berkeley-MO/Associate-Software-Engineer_JR2026524131-2"
     ]
   },
   "boeing::developer engineer software": {
@@ -2092,7 +2095,7 @@
   },
   "cisco::backend engineer ii software stack states united": {
     "company": "Cisco",
-    "notified_at": "2026-12-03T14:55:16.469174+00:00",
+    "notified_at": "2026-12-14T03:35:17.675391+00:00",
     "sources": [
       "speedyapply/2027-SWE-College-Jobs"
     ],
@@ -3555,6 +3558,7 @@
     "title": "Cloud Software Developer",
     "url": "https://hpe.wd5.myworkdayjobs.com/en-US/jobsathpe/job/Sunnyvale-California-United-States-of-America/Cloud-Software-Developer_1216528-2",
     "urls": [
+      "https://hpe.wd5.myworkdayjobs.com/en-US/acjobsite/job/Sunnyvale-California-United-States-of-America/Cloud-Software-Developer_1216528",
       "https://hpe.wd5.myworkdayjobs.com/en-US/jobsathpe/job/Sunnyvale-California-United-States-of-America/Cloud-Software-Developer_1216528-2",
       "https://hpe.wd5.myworkdayjobs.com/en-US/wfmathpe/job/Sunnyvale-California-United-States-of-America/Cloud-Software-Developer_1216528-1"
     ]
@@ -6003,6 +6007,7 @@
     "title": "Software Engineer",
     "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Software-Engineer_R0139260",
     "urls": [
+      "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/New-York-City-New-York-United-States-of-America/Software-Engineer_R0139261-1",
       "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Software-Engineer_R0139260"
     ]
   },
@@ -6164,15 +6169,14 @@
   },
   "powerschool::associate engineer software": {
     "company": "PowerSchool",
-    "notified_at": "2026-12-06T20:15:16.038681+00:00",
+    "notified_at": "2026-12-14T03:35:17.675391+00:00",
     "sources": [
       "speedyapply/2027-SWE-College-Jobs"
     ],
     "title": "Associate Software Engineer",
     "url": "https://careers-powerschool.icims.com/jobs/53182/associate-software-engineer---ic1-%28sofeng---software-engineering%29/job",
     "urls": [
-      "https://careers-powerschool.icims.com/jobs/53182/associate-software-engineer---ic1-%28sofeng---software-engineering%29/job",
-      "https://careers-powerschool.icims.com/jobs/53182/associate-software-engineer/job"
+      "https://careers-powerschool.icims.com/jobs/53182/associate-software-engineer---ic1-%28sofeng---software-engineering%29/job"
     ]
   },
   "predictant::c engineer junior net software": {
@@ -6425,7 +6429,8 @@
     "title": "Flight Control Software Engineer I - Onsite",
     "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-193--1120-Collins-Rd-NE--BLDG193/Flight-Control-Software-Engineer-I--Onsite-_01871038",
     "urls": [
-      "https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-193--1120-Collins-Rd-NE--BLDG193/Flight-Control-Software-Engineer-I--Onsite-_01871038"
+      "https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-193--1120-Collins-Rd-NE--BLDG193/Flight-Control-Software-Engineer-I--Onsite-_01871038",
+      "https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-193--1120-Collins-Rd-NE--BLDG193/Flight-Control-Software-Engineer-I--Onsite-_01871083"
     ]
   },
   "raytheon::developer embedded software": {
