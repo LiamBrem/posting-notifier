@@ -810,6 +810,30 @@
       "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016677"
     ]
   },
+  "amplitude::engineer engineering product replay session software": {
+    "company": "Amplitude",
+    "notified_at": "2026-12-14T23:35:15.868374+00:00",
+    "sources": [
+      "SimplifyJobs/New-Grad-Positions"
+    ],
+    "title": "Software Engineer 1 - Session Replay - Product Engineering",
+    "url": "https://jobs.ashbyhq.com/amplitude/7b701a7d-c084-4688-9952-ae69981ab9bc/application?embed=true",
+    "urls": [
+      "https://jobs.ashbyhq.com/amplitude/7b701a7d-c084-4688-9952-ae69981ab9bc/application?embed=true"
+    ]
+  },
+  "amplitude::engineer infrastructure replay session software": {
+    "company": "Amplitude",
+    "notified_at": "2026-12-14T23:35:15.868374+00:00",
+    "sources": [
+      "SimplifyJobs/New-Grad-Positions"
+    ],
+    "title": "Software Engineer 1 - Session Replay - Infrastructure",
+    "url": "https://jobs.ashbyhq.com/amplitude/6188144e-15cc-4044-aba8-6f5e9e33291f/application?embed=true",
+    "urls": [
+      "https://jobs.ashbyhq.com/amplitude/6188144e-15cc-4044-aba8-6f5e9e33291f/application?embed=true"
+    ]
+  },
   "analogdevices::associate engineer engineering quality": {
     "company": "Analog Devices",
     "notified_at": "2026-11-24T22:55:13.216225+00:00",
@@ -4085,20 +4109,6 @@
     "urls": [
       "https://careers.jhuapl.edu/jobs/61484?icims=1&lang=en-us",
       "https://go.vansh.nyc/1ZM?s=A"
-    ]
-  },
-  "johnsoncontrols::engineer nextgen software": {
-    "company": "Johnson Controls",
-    "notified_at": "2026-11-14T23:35:11.015117+00:00",
-    "sources": [
-      "SimplifyJobs/New-Grad-Positions",
-      "vanshb03/New-Grad-2027"
-    ],
-    "title": "Nextgen Software Engineer New Grad",
-    "url": "https://jci.wd5.myworkdayjobs.com/JCI_Confidential/job/Glendale-Wisconsin-United-States-of-America/NextGen-Software-Engineer_WD30279373-2",
-    "urls": [
-      "https://go.vansh.nyc/1zN?s=A",
-      "https://jci.wd5.myworkdayjobs.com/JCI_Confidential/job/Glendale-Wisconsin-United-States-of-America/NextGen-Software-Engineer_WD30279373-2"
     ]
   },
   "jorieai::engineer software": {
