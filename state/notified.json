@@ -4880,7 +4880,7 @@
   },
   "microsoft::coreai engineering software": {
     "company": "Microsoft",
-    "notified_at": "2026-12-11T21:10:15.393472+00:00",
+    "notified_at": "2026-12-14T21:30:30.214830+00:00",
     "sources": [
       "ApplyGuy/2027-New-Grad-Jobs"
     ],
@@ -4904,7 +4904,7 @@
   },
   "microsoft::ctj engineer sci software ts": {
     "company": "Microsoft",
-    "notified_at": "2026-12-11T21:10:15.393472+00:00",
+    "notified_at": "2026-12-14T21:30:30.214830+00:00",
     "sources": [
       "ApplyGuy/2027-New-Grad-Jobs"
     ],
@@ -6044,6 +6044,18 @@
     "url": "https://go.vansh.nyc/1Bi?s=A",
     "urls": [
       "https://go.vansh.nyc/1Bi?s=A"
+    ]
+  },
+  "peraton::engineer java junior missions software space": {
+    "company": "Peraton",
+    "notified_at": "2026-12-14T21:30:30.214830+00:00",
+    "sources": [
+      "ApplyGuy/2027-New-Grad-Jobs"
+    ],
+    "title": "Junior Software Engineer - Java - Space Missions",
+    "url": "https://careers-peraton.icims.com/jobs/183654/junior-software-engineer---java---space-missions/job",
+    "urls": [
+      "https://careers-peraton.icims.com/jobs/183654/junior-software-engineer---java---space-missions/job"
     ]
   },
   "peraton::engineer poly sci software ts w": {
