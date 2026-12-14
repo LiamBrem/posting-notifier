@@ -7405,6 +7405,18 @@
       "https://job-boards.greenhouse.io/skyryse/jobs/8384242"
     ]
   },
+  "slate::sde": {
+    "company": "SLATE",
+    "notified_at": "2026-12-14T23:20:26.248811+00:00",
+    "sources": [
+      "ApplyGuy/2027-New-Grad-Jobs"
+    ],
+    "title": "SDE I",
+    "url": "https://recar.wd108.myworkdayjobs.com/slatecareers/job/Remote/Frontend-SDE-II_JR101148",
+    "urls": [
+      "https://recar.wd108.myworkdayjobs.com/slatecareers/job/Remote/Frontend-SDE-II_JR101148"
+    ]
+  },
   "smx::5510 engineer junior software": {
     "company": "SMX",
     "notified_at": "2026-11-24T22:15:16.299593+00:00",
