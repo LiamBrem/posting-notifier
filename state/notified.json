@@ -966,18 +966,6 @@
       "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Software-Engineer-New-College-Grad---BS-MS-Degree--Santa-Clara--CA-_R2635328-1"
     ]
   },
-  "appliedmaterials::engineer global software support": {
-    "company": "Applied Materials",
-    "notified_at": "2026-11-15T18:45:14.950159+00:00",
-    "sources": [
-      "speedyapply/2027-SWE-College-Jobs"
-    ],
-    "title": "Global Software Support Engineer I",
-    "url": "https://amat.wd1.myworkdayjobs.com/en-US/external/job/Dallas-RichardsonTX/Global-Software-Support-Engineer-I_R2630046",
-    "urls": [
-      "https://amat.wd1.myworkdayjobs.com/en-US/external/job/Dallas-RichardsonTX/Global-Software-Support-Engineer-I_R2630046"
-    ]
-  },
   "appliedmaterials::engineer ii master s software": {
     "company": "Applied Materials",
     "notified_at": "2026-11-25T12:25:14.071538+00:00",
@@ -4664,30 +4652,6 @@
     "url": "https://studentopportunities-lutron.icims.com/jobs/5471/project-application-software-engineer-2027---boston%2c-ma/job",
     "urls": [
       "https://studentopportunities-lutron.icims.com/jobs/5471/project-application-software-engineer-2027---boston%2c-ma/job"
-    ]
-  },
-  "lutron::application cincinnati engineer oh project software": {
-    "company": "Lutron",
-    "notified_at": "2026-11-15T18:45:14.950159+00:00",
-    "sources": [
-      "speedyapply/2027-SWE-College-Jobs"
-    ],
-    "title": "Project Application Software Engineer 2027 - Cincinnati - OH",
-    "url": "https://studentopportunities-lutron.icims.com/jobs/5472/project-application-software-engineer-2027---cincinnati%2c-oh/job",
-    "urls": [
-      "https://studentopportunities-lutron.icims.com/jobs/5472/project-application-software-engineer-2027---cincinnati%2c-oh/job"
-    ]
-  },
-  "lutron::application engineer pa philadelphia project software": {
-    "company": "Lutron",
-    "notified_at": "2026-11-15T18:45:14.950159+00:00",
-    "sources": [
-      "speedyapply/2027-SWE-College-Jobs"
-    ],
-    "title": "Project Application Software Engineer 2027 - Philadelphia - PA",
-    "url": "https://studentopportunities-lutron.icims.com/jobs/5470/project-application-software-engineer-2027---philadelphia%2c-pa/job",
-    "urls": [
-      "https://studentopportunities-lutron.icims.com/jobs/5470/project-application-software-engineer-2027---philadelphia%2c-pa/job"
     ]
   },
   "lutron::austin embedded engineer firmware project tx": {
