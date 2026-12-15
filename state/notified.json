@@ -2224,6 +2224,18 @@
       "https://jobs.lever.co/clearedge/247984c5-4d91-4e5a-8252-05334488b19c"
     ]
   },
+  "clera::automation dealership engineer integrations": {
+    "company": "Clera",
+    "notified_at": "2026-12-15T14:15:16.767475+00:00",
+    "sources": [
+      "vanshb03/New-Grad-2027"
+    ],
+    "title": "Automation Engineer, Dealership Integrations",
+    "url": "https://go.vansh.nyc/21h?s=A",
+    "urls": [
+      "https://go.vansh.nyc/21h?s=A"
+    ]
+  },
   "cmu::associate engineer software": {
     "company": "Cmu",
     "notified_at": "2026-11-25T04:50:16.928855+00:00",
@@ -9326,6 +9338,30 @@
     "url": "https://go.vansh.nyc/1Jt?s=A",
     "urls": [
       "https://go.vansh.nyc/1Jt?s=A"
+    ]
+  },
+  "zaimler::cloud deployments engineer infrastructure software": {
+    "company": "Zaimler",
+    "notified_at": "2026-12-15T14:15:16.767475+00:00",
+    "sources": [
+      "vanshb03/New-Grad-2027"
+    ],
+    "title": "Infrastructure Software Engineer, Cloud Deployments",
+    "url": "https://go.vansh.nyc/21g?s=A",
+    "urls": [
+      "https://go.vansh.nyc/21g?s=A"
+    ]
+  },
+  "zaimler::engine engineer query software": {
+    "company": "Zaimler",
+    "notified_at": "2026-12-15T14:15:16.767475+00:00",
+    "sources": [
+      "vanshb03/New-Grad-2027"
+    ],
+    "title": "Software Engineer, Query Engine",
+    "url": "https://go.vansh.nyc/21f?s=A",
+    "urls": [
+      "https://go.vansh.nyc/21f?s=A"
     ]
   },
   "zotecpartners::analytics automation engineer platform security splunk": {
