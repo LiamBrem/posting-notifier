@@ -3420,6 +3420,18 @@
       "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3002/job/178036"
     ]
   },
+  "google::engineer polaris research": {
+    "company": "Google",
+    "notified_at": "2026-12-15T00:15:17.866325+00:00",
+    "sources": [
+      "vanshb03/New-Grad-2027"
+    ],
+    "title": "Research Engineer, Polaris",
+    "url": "https://go.vansh.nyc/20B?s=A",
+    "urls": [
+      "https://go.vansh.nyc/20B?s=A"
+    ]
+  },
   "gradientmsp::developer junior stack": {
     "company": "Gradient MSP",
     "notified_at": "2026-11-22T00:35:15.020886+00:00",
@@ -4133,6 +4145,18 @@
     "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803021",
     "urls": [
       "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803021"
+    ]
+  },
+  "kafene::automation engineer operations revenue": {
+    "company": "Kafene",
+    "notified_at": "2026-12-15T00:15:17.866325+00:00",
+    "sources": [
+      "vanshb03/New-Grad-2027"
+    ],
+    "title": "Revenue Operations Automation Engineer",
+    "url": "https://go.vansh.nyc/20C?s=A",
+    "urls": [
+      "https://go.vansh.nyc/20C?s=A"
     ]
   },
   "kaluza::2 c2 engineer pipeline software": {
@@ -8563,6 +8587,18 @@
     "url": "https://go.vansh.nyc/1JI?s=A",
     "urls": [
       "https://go.vansh.nyc/1JI?s=A"
+    ]
+  },
+  "txse::core developer exchange": {
+    "company": "TXSE",
+    "notified_at": "2026-12-15T00:15:17.866325+00:00",
+    "sources": [
+      "vanshb03/New-Grad-2027"
+    ],
+    "title": "Core Exchange Developer",
+    "url": "https://go.vansh.nyc/20A?s=A",
+    "urls": [
+      "https://go.vansh.nyc/20A?s=A"
     ]
   },
   "udig::associate consultant engineering software": {
