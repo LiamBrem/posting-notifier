@@ -2005,6 +2005,30 @@
       "https://go.vansh.nyc/1BG?s=A"
     ]
   },
+  "celestica::engineer mgmt program project": {
+    "company": "Celestica",
+    "notified_at": "2026-12-15T03:15:15.371143+00:00",
+    "sources": [
+      "vanshb03/New-Grad-2027"
+    ],
+    "title": "New Grad 2027: Engineer, Program/Project Mgmt",
+    "url": "https://go.vansh.nyc/20X?s=A",
+    "urls": [
+      "https://go.vansh.nyc/20X?s=A"
+    ]
+  },
+  "celestica::engineer software": {
+    "company": "Celestica",
+    "notified_at": "2026-12-15T03:15:15.371143+00:00",
+    "sources": [
+      "vanshb03/New-Grad-2027"
+    ],
+    "title": "New Grad 2027: Software Engineer",
+    "url": "https://go.vansh.nyc/20Y?s=A",
+    "urls": [
+      "https://go.vansh.nyc/20Y?s=A"
+    ]
+  },
   "charlesschwab::angular developer net": {
     "company": "Charles Schwab",
     "notified_at": "2026-11-24T22:15:16.299593+00:00",
@@ -7902,6 +7926,18 @@
     "url": "https://stryker.wd1.myworkdayjobs.com/en-US/strykercareers/job/Portage-Michigan/Software-Developer-in-Test_R576081",
     "urls": [
       "https://stryker.wd1.myworkdayjobs.com/en-US/strykercareers/job/Portage-Michigan/Software-Developer-in-Test_R576081"
+    ]
+  },
+  "supermicrocomputer::design engineer software switch": {
+    "company": "Super Micro Computer",
+    "notified_at": "2026-12-15T03:15:15.371143+00:00",
+    "sources": [
+      "vanshb03/New-Grad-2027"
+    ],
+    "title": "Software Engineer - Switch Design",
+    "url": "https://go.vansh.nyc/20Z?s=A",
+    "urls": [
+      "https://go.vansh.nyc/20Z?s=A"
     ]
   },
   "susquehannainternational::associate engineer linux windows": {
