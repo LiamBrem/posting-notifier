@@ -5002,7 +5002,7 @@
   },
   "microsoft::engineer reliability site": {
     "company": "Microsoft",
-    "notified_at": "2026-12-12T23:40:25.290363+00:00",
+    "notified_at": "2026-12-15T23:50:16.017329+00:00",
     "sources": [
       "ApplyGuy/2027-New-Grad-Jobs"
     ],
@@ -5901,15 +5901,14 @@
   },
   "pae::engineer software": {
     "company": "Pae",
-    "notified_at": "2026-12-09T21:00:29.036819+00:00",
+    "notified_at": "2026-12-15T23:50:16.017329+00:00",
     "sources": [
       "ApplyGuy/2027-New-Grad-Jobs"
     ],
     "title": "Entry Level Software Engineer",
-    "url": "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0148259",
+    "url": "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0177710",
     "urls": [
-      "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0148259",
-      "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0177513"
+      "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0177710"
     ]
   },
   "palantir::commercial deployed engineer forward software": {
@@ -6786,6 +6785,18 @@
       "https://careers.roblox.com/jobs/8430269?gh_jid=8430269"
     ]
   },
+  "roblox::engineer learning machine": {
+    "company": "Roblox",
+    "notified_at": "2026-12-15T23:50:16.017329+00:00",
+    "sources": [
+      "vanshb03/New-Grad-2027"
+    ],
+    "title": "Machine Learning Engineer",
+    "url": "https://go.vansh.nyc/21K?s=A",
+    "urls": [
+      "https://go.vansh.nyc/21K?s=A"
+    ]
+  },
   "roblox::engineer rendering software": {
     "company": "\ud83d\udd25 Roblox",
     "notified_at": "2026-12-15T23:35:11.987716+00:00",
@@ -6798,16 +6809,30 @@
       "https://careers.roblox.com/jobs/8435829?gh_jid=8435829"
     ]
   },
+  "roblox::engineer security software": {
+    "company": "Roblox",
+    "notified_at": "2026-12-15T23:50:16.017329+00:00",
+    "sources": [
+      "vanshb03/New-Grad-2027"
+    ],
+    "title": "New Grad 2027: Security Software Engineer",
+    "url": "https://go.vansh.nyc/21N?s=A",
+    "urls": [
+      "https://go.vansh.nyc/21N?s=A"
+    ]
+  },
   "roblox::engineer software": {
     "company": "\ud83d\udd25 Roblox",
     "notified_at": "2026-12-15T23:35:11.987716+00:00",
     "sources": [
-      "SimplifyJobs/New-Grad-Positions"
+      "SimplifyJobs/New-Grad-Positions",
+      "vanshb03/New-Grad-2027"
     ],
     "title": "Software Engineer \u2013 Early Career",
     "url": "https://careers.roblox.com/jobs/8435831?gh_jid=8435831",
     "urls": [
-      "https://careers.roblox.com/jobs/8435831?gh_jid=8435831"
+      "https://careers.roblox.com/jobs/8435831?gh_jid=8435831",
+      "https://go.vansh.nyc/21M?s=A"
     ]
   },
   "roche::engineer software": {
