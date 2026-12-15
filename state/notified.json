@@ -9086,12 +9086,14 @@
     "company": "Wolverine Trading",
     "notified_at": "2026-12-14T21:15:17.796121+00:00",
     "sources": [
+      "SimplifyJobs/New-Grad-Positions",
       "vanshb03/New-Grad-2027"
     ],
     "title": "C++ Software Engineer",
     "url": "https://go.vansh.nyc/206?s=A",
     "urls": [
-      "https://go.vansh.nyc/206?s=A"
+      "https://go.vansh.nyc/206?s=A",
+      "https://wolve.pinpointhq.com/en/postings/942c46cb-5ba6-4902-b2e2-b982335603f7?ats=pinpointhq"
     ]
   },
   "wonder::associate engineer robotics software": {
