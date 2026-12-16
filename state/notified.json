@@ -97,7 +97,7 @@
   },
   "ace::a associate d data engineer": {
     "company": "Ace",
-    "notified_at": "2026-12-12T01:50:17.059735+00:00",
+    "notified_at": "2026-12-16T02:20:12.734831+00:00",
     "sources": [
       "ApplyGuy/2027-New-Grad-Jobs"
     ],
@@ -6778,6 +6778,7 @@
     "company": "\ud83d\udd25 Roblox",
     "notified_at": "2026-12-15T23:35:11.987716+00:00",
     "sources": [
+      "ApplyGuy/2027-New-Grad-Jobs",
       "SimplifyJobs/New-Grad-Positions"
     ],
     "title": "Frontend Software Engineer \u2013 Early Career",
@@ -6790,11 +6791,13 @@
     "company": "Roblox",
     "notified_at": "2026-12-15T23:50:16.017329+00:00",
     "sources": [
+      "ApplyGuy/2027-New-Grad-Jobs",
       "vanshb03/New-Grad-2027"
     ],
     "title": "Machine Learning Engineer",
     "url": "https://go.vansh.nyc/21K?s=A",
     "urls": [
+      "https://careers.roblox.com/jobs/8486186?gh_jid=8486186",
       "https://go.vansh.nyc/21K?s=A"
     ]
   },
@@ -6814,11 +6817,13 @@
     "company": "Roblox",
     "notified_at": "2026-12-15T23:50:16.017329+00:00",
     "sources": [
+      "ApplyGuy/2027-New-Grad-Jobs",
       "vanshb03/New-Grad-2027"
     ],
     "title": "New Grad 2027: Security Software Engineer",
     "url": "https://go.vansh.nyc/21N?s=A",
     "urls": [
+      "https://careers.roblox.com/jobs/8431693?gh_jid=8431693",
       "https://go.vansh.nyc/21N?s=A"
     ]
   },
@@ -6826,6 +6831,7 @@
     "company": "\ud83d\udd25 Roblox",
     "notified_at": "2026-12-15T23:35:11.987716+00:00",
     "sources": [
+      "ApplyGuy/2027-New-Grad-Jobs",
       "SimplifyJobs/New-Grad-Positions",
       "vanshb03/New-Grad-2027"
     ],
