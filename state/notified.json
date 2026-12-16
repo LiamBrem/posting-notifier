@@ -4808,6 +4808,18 @@
       "https://go.vansh.nyc/1GN?s=A"
     ]
   },
+  "mcdonalds::engineer software": {
+    "company": "McDonald's",
+    "notified_at": "2026-12-16T23:35:12.199350+00:00",
+    "sources": [
+      "SimplifyJobs/New-Grad-Positions"
+    ],
+    "title": "Software Engineer 1",
+    "url": "https://jobs.mcdonalds.com/job/Chicago-Software-Engineer-I-IL-60607/1459354800/?ats=successfactors",
+    "urls": [
+      "https://jobs.mcdonalds.com/job/Chicago-Software-Engineer-I-IL-60607/1459354800/?ats=successfactors"
+    ]
+  },
   "meadhunt::ai automation developer junior solutions": {
     "company": "Mead & Hunt",
     "notified_at": "2026-12-05T00:15:24.527876+00:00",
