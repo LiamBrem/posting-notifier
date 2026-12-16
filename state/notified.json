@@ -4800,11 +4800,13 @@
     "company": "McDonald's",
     "notified_at": "2026-12-16T23:35:12.199350+00:00",
     "sources": [
-      "SimplifyJobs/New-Grad-Positions"
+      "SimplifyJobs/New-Grad-Positions",
+      "vanshb03/New-Grad-2027"
     ],
     "title": "Software Engineer 1",
     "url": "https://jobs.mcdonalds.com/job/Chicago-Software-Engineer-I-IL-60607/1459354800/?ats=successfactors",
     "urls": [
+      "https://go.vansh.nyc/238?s=A",
       "https://jobs.mcdonalds.com/job/Chicago-Software-Engineer-I-IL-60607/1459354800/?ats=successfactors"
     ]
   },
