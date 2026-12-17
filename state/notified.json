@@ -2980,12 +2980,14 @@
     "company": "EXL",
     "notified_at": "2026-12-17T19:35:21.521045+00:00",
     "sources": [
-      "SimplifyJobs/New-Grad-Positions"
+      "SimplifyJobs/New-Grad-Positions",
+      "vanshb03/New-Grad-2027"
     ],
     "title": "Junior Software Developer",
     "url": "https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/23855",
     "urls": [
-      "https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/23855"
+      "https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/23855",
+      "https://go.vansh.nyc/23Q?s=A"
     ]
   },
   "fogsphere::engineer engineering influences junior reliability site software with": {
@@ -8628,6 +8630,18 @@
     "url": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Huntsville-Alabama/Software-Engineer_R3001308",
     "urls": [
       "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Huntsville-Alabama/Software-Engineer_R3001308"
+    ]
+  },
+  "triumphlabs::data engineer": {
+    "company": "Triumph Labs",
+    "notified_at": "2026-12-17T19:55:28.410603+00:00",
+    "sources": [
+      "vanshb03/New-Grad-2027"
+    ],
+    "title": "Data Engineer",
+    "url": "https://go.vansh.nyc/23R?s=A",
+    "urls": [
+      "https://go.vansh.nyc/23R?s=A"
     ]
   },
   "trueanomaly::engineer software stack": {
