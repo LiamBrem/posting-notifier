@@ -2627,6 +2627,18 @@
       "https://www.digitalocean.com/careers/position/apply/?gh_jid=8351049"
     ]
   },
+  "disco::ai engineer junior product": {
+    "company": "Disco",
+    "notified_at": "2026-12-17T00:05:13.583515+00:00",
+    "sources": [
+      "SimplifyJobs/New-Grad-Positions"
+    ],
+    "title": "Junior AI Product Engineer",
+    "url": "https://ats.rippling.com/careers-at-disco/jobs/d4636dcb-0baf-47dc-8715-082616b3a288",
+    "urls": [
+      "https://ats.rippling.com/careers-at-disco/jobs/d4636dcb-0baf-47dc-8715-082616b3a288"
+    ]
+  },
   "diversifiedservicesnetwork::1121223 embedded engineer role software": {
     "company": "Diversified Services Network, Inc.",
     "notified_at": "2026-11-30T02:35:14.454223+00:00",
@@ -3034,30 +3046,6 @@
     "url": "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24983",
     "urls": [
       "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24983"
-    ]
-  },
-  "fortinet::embedded engineer software": {
-    "company": "Fortinet",
-    "notified_at": "2026-11-17T00:05:11.430767+00:00",
-    "sources": [
-      "SimplifyJobs/New-Grad-Positions"
-    ],
-    "title": "Embedded Software Engineer - Early Careers",
-    "url": "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24969",
-    "urls": [
-      "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24969"
-    ]
-  },
-  "fortinet::engineer software": {
-    "company": "Fortinet",
-    "notified_at": "2026-11-17T00:05:11.430767+00:00",
-    "sources": [
-      "SimplifyJobs/New-Grad-Positions"
-    ],
-    "title": "Early Careers: Software Engineer",
-    "url": "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24960",
-    "urls": [
-      "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24960"
     ]
   },
   "foxconnindustrialinternetfii::engineer reliability site": {
