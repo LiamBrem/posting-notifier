@@ -689,18 +689,6 @@
       "https://www.amazon.jobs/jobs/10575843/apply"
     ]
   },
-  "amazon::development engineer robotics software": {
-    "company": "Amazon",
-    "notified_at": "2026-11-18T02:30:15.141449+00:00",
-    "sources": [
-      "vanshb03/New-Grad-2027"
-    ],
-    "title": "New Grad 2027: Software Development Engineer, Robotics",
-    "url": "https://go.vansh.nyc/1C2?s=A",
-    "urls": [
-      "https://go.vansh.nyc/1C2?s=A"
-    ]
-  },
   "amazon::development engineer systems": {
     "company": "Amazon",
     "notified_at": "2026-12-11T22:15:24.524754+00:00",
@@ -8631,6 +8619,18 @@
     "url": "https://job-boards.greenhouse.io/twitch/jobs/8971865002",
     "urls": [
       "https://job-boards.greenhouse.io/twitch/jobs/8971865002"
+    ]
+  },
+  "twitch::creator engineer monetization software": {
+    "company": "Twitch",
+    "notified_at": "2026-12-18T02:30:15.969334+00:00",
+    "sources": [
+      "ApplyGuy/2027-New-Grad-Jobs"
+    ],
+    "title": "Software Engineer I, Creator Monetization",
+    "url": "https://job-boards.greenhouse.io/twitch/jobs/8986120002",
+    "urls": [
+      "https://job-boards.greenhouse.io/twitch/jobs/8986120002"
     ]
   },
   "twosigma::quantitative trader": {
