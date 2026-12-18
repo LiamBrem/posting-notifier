@@ -3454,11 +3454,13 @@
     "company": "Gorbel",
     "notified_at": "2026-12-16T21:00:23.256607+00:00",
     "sources": [
-      "speedyapply/2027-SWE-College-Jobs"
+      "speedyapply/2027-SWE-College-Jobs",
+      "vanshb03/New-Grad-2027"
     ],
     "title": "Software Engineer",
     "url": "https://gorbel.wd501.myworkdayjobs.com/en-US/gorbelcareers/job/USA-New-York-Victor/Software-Engineer_REQ-2026-2410-1",
     "urls": [
+      "https://go.vansh.nyc/24j?s=A",
       "https://gorbel.wd501.myworkdayjobs.com/en-US/gorbelcareers/job/USA-New-York-Victor/Software-Engineer_REQ-2026-2410-1"
     ]
   },
@@ -5479,6 +5481,18 @@
     "url": "https://go.vansh.nyc/1S6?s=A",
     "urls": [
       "https://go.vansh.nyc/1S6?s=A"
+    ]
+  },
+  "nvidia::ai developer engineer master s technology": {
+    "company": "NVIDIA",
+    "notified_at": "2026-12-18T08:30:22.278961+00:00",
+    "sources": [
+      "vanshb03/New-Grad-2027"
+    ],
+    "title": "Developer Technology Engineer, AI (Master's)",
+    "url": "https://go.vansh.nyc/24k?s=A",
+    "urls": [
+      "https://go.vansh.nyc/24k?s=A"
     ]
   },
   "nvidia::and compression compute data developer engineer master processing s technology": {
