@@ -11,18 +11,6 @@
       "https://go.vansh.nyc/1Ti?s=A"
     ]
   },
-  "9to9softwaresolutions::developer software": {
-    "company": "9to9 Software Solutions",
-    "notified_at": "2026-11-18T03:05:11.176190+00:00",
-    "sources": [
-      "SimplifyJobs/New-Grad-Positions"
-    ],
-    "title": "Entry Level Software Developer",
-    "url": "https://jobs.smartrecruiters.com/9to9SoftwareSolutionsLLC/743999677188473",
-    "urls": [
-      "https://jobs.smartrecruiters.com/9to9SoftwareSolutionsLLC/743999677188473"
-    ]
-  },
   "::developer junior": {
     "company": "\u0410\u0434\u0430\u043c\u0430\u043d\u0442 \u041f\u0440\u043e",
     "notified_at": "2026-11-27T20:30:21.835141+00:00",
@@ -133,7 +121,7 @@
   },
   "adobe::engineer learning machine": {
     "company": "Adobe",
-    "notified_at": "2026-12-03T01:20:16.790080+00:00",
+    "notified_at": "2026-12-18T03:05:41.412721+00:00",
     "sources": [
       "ApplyGuy/2027-New-Grad-Jobs"
     ],
@@ -1500,18 +1488,14 @@
   },
   "boeing::associate engineer software": {
     "company": "Boeing",
-    "notified_at": "2026-12-13T03:40:15.312050+00:00",
+    "notified_at": "2026-12-18T03:05:41.412721+00:00",
     "sources": [
-      "ApplyGuy/2027-New-Grad-Jobs",
-      "speedyapply/2027-SWE-College-Jobs"
+      "ApplyGuy/2027-New-Grad-Jobs"
     ],
     "title": "Associate Software Engineer",
     "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Associate-Software-Engineer_JR2026524131",
     "urls": [
-      "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Associate-Software-Engineer_JR2026524131",
-      "https://boeing.wd1.myworkdayjobs.com/en-US/external_careers/job/USA---Berkeley-MO/Associate-Software-Engineer_JR2026524131",
-      "https://boeing.wd1.myworkdayjobs.com/en-US/external_subsidiary/job/USA---Berkeley-MO/Associate-Software-Engineer_JR2026524131-2",
-      "https://boeing.wd1.myworkdayjobs.com/external_careers/job/USA---Albuquerque-NM/Associate-Software-Engineer_JR2026528420-1"
+      "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Associate-Software-Engineer_JR2026524131"
     ]
   },
   "boeing::developer engineer software": {
@@ -2148,7 +2132,7 @@
   },
   "cisive::associate developer software": {
     "company": "Cisive",
-    "notified_at": "2026-11-25T04:50:16.928855+00:00",
+    "notified_at": "2026-12-18T03:05:41.412721+00:00",
     "sources": [
       "ApplyGuy/2027-New-Grad-Jobs"
     ],
@@ -3287,15 +3271,13 @@
   },
   "generalmotors::and av engineer hil platform services software": {
     "company": "Generalmotors",
-    "notified_at": "2026-12-04T21:20:16.759922+00:00",
+    "notified_at": "2026-12-18T03:05:41.412721+00:00",
     "sources": [
-      "ApplyGuy/2027-New-Grad-Jobs",
-      "SimplifyJobs/New-Grad-Positions"
+      "ApplyGuy/2027-New-Grad-Jobs"
     ],
     "title": "Software Engineer AV HIL Platform and Services (Early Career)",
     "url": "https://generalmotors.wd5.myworkdayjobs.com/careers_gm/job/Sunnyvale-California-United-States-of-America/Software-Engineer-AV-HIL-Platform-and-Services--Early-Career-_JR-202625139",
     "urls": [
-      "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/Software-Engineer-AV-HIL-Platform-and-Services--Early-Career-_JR-202625139",
       "https://generalmotors.wd5.myworkdayjobs.com/careers_gm/job/Sunnyvale-California-United-States-of-America/Software-Engineer-AV-HIL-Platform-and-Services--Early-Career-_JR-202625139"
     ]
   },
@@ -3890,6 +3872,18 @@
       "https://jobs.workable.com/view/x3eRFgGx3R9oqicKyEJQr9/hybrid-associate-machine-learning-engineer-in-chicago-at-infleqtion"
     ]
   },
+  "instalily::engineer software": {
+    "company": "InstaLILY",
+    "notified_at": "2026-12-18T03:05:41.412721+00:00",
+    "sources": [
+      "SimplifyJobs/New-Grad-Positions"
+    ],
+    "title": "Software Engineer 1",
+    "url": "https://job-boards.greenhouse.io/instalilyai/jobs/4421635009",
+    "urls": [
+      "https://job-boards.greenhouse.io/instalilyai/jobs/4421635009"
+    ]
+  },
   "intel::application development engineer software": {
     "company": "Intel",
     "notified_at": "2026-12-10T00:15:17.021456+00:00",
@@ -4441,14 +4435,14 @@
   },
   "leidos::engineer junior software": {
     "company": "Leidos",
-    "notified_at": "2026-12-04T22:10:17.299991+00:00",
+    "notified_at": "2026-12-18T03:05:41.412721+00:00",
     "sources": [
       "ApplyGuy/2027-New-Grad-Jobs"
     ],
     "title": "Junior Software Engineer",
-    "url": "https://leidos.wd5.myworkdayjobs.com/external/job/3325-Fort-George-G-Meade-MD/Junior-Software-Engineer_R-00198467",
+    "url": "https://leidos.wd5.myworkdayjobs.com/external/job/Clarksburg-WV/Junior-Software-Engineer_R-00197937-1",
     "urls": [
-      "https://leidos.wd5.myworkdayjobs.com/external/job/3325-Fort-George-G-Meade-MD/Junior-Software-Engineer_R-00198467"
+      "https://leidos.wd5.myworkdayjobs.com/external/job/Clarksburg-WV/Junior-Software-Engineer_R-00197937-1"
     ]
   },
   "leidos::software tester": {
@@ -4703,7 +4697,7 @@
   },
   "marvell::dec engineer firmware jan software start": {
     "company": "Marvell",
-    "notified_at": "2026-12-01T04:25:14.654800+00:00",
+    "notified_at": "2026-12-18T03:05:41.412721+00:00",
     "sources": [
       "ApplyGuy/2027-New-Grad-Jobs"
     ],
@@ -5429,7 +5423,7 @@
   },
   "northwesternmutual::associate engineer software": {
     "company": "Northwesternmutual",
-    "notified_at": "2026-12-05T05:10:13.980440+00:00",
+    "notified_at": "2026-12-18T03:05:41.412721+00:00",
     "sources": [
       "ApplyGuy/2027-New-Grad-Jobs"
     ],
@@ -5501,15 +5495,14 @@
   },
   "nvidia::and deep engineer inference learning model optimization software": {
     "company": "NVIDIA",
-    "notified_at": "2026-12-01T04:25:14.654800+00:00",
+    "notified_at": "2026-12-18T03:05:41.412721+00:00",
     "sources": [
       "ApplyGuy/2027-New-Grad-Jobs"
     ],
     "title": "Deep Learning Software Engineer, Inference and Model Optimization - New College Grad 2027",
-    "url": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Deep-Learning-Software-Engineer--Inference-and-Model-Optimization---New-College-Grad-2027_JR2030928",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Software-Engineer--Inference-and-Model-Optimization---New-College-Grad-2027_JR2030928",
     "urls": [
-      "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Software-Engineer--Inference-and-Model-Optimization---New-College-Grad-2027_JR2030928",
-      "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Deep-Learning-Software-Engineer--Inference-and-Model-Optimization---New-College-Grad-2027_JR2030928"
+      "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Software-Engineer--Inference-and-Model-Optimization---New-College-Grad-2027_JR2030928"
     ]
   },
   "nvidia::backend compiler engineer": {
@@ -6342,6 +6335,7 @@
     "title": "Software Engineer I",
     "url": "https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Software-Engineer-I_R-083877",
     "urls": [
+      "https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Software-Engineer-I_R-083858",
       "https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Software-Engineer-I_R-083877"
     ]
   },
@@ -6495,7 +6489,8 @@
     "title": "Tech Accelerate Graduate Program - Software Engineer I",
     "url": "https://relx.wd3.myworkdayjobs.com/relx/job/Alpharetta-GA/Tech-Accelerate-Graduate-Program_R120836-1",
     "urls": [
-      "https://relx.wd3.myworkdayjobs.com/relx/job/Alpharetta-GA/Tech-Accelerate-Graduate-Program_R120836-1"
+      "https://relx.wd3.myworkdayjobs.com/relx/job/Alpharetta-GA/Tech-Accelerate-Graduate-Program_R120836-1",
+      "https://relx.wd3.myworkdayjobs.com/risksolutions/job/Alpharetta-GA/Tech-Accelerate-Graduate-Program_R120836"
     ]
   },
   "rendezvousrobotics::engineer flight software": {
@@ -8453,7 +8448,7 @@
   },
   "tplink::embedded engineer software": {
     "company": "Tplink",
-    "notified_at": "2026-11-29T22:05:13.008893+00:00",
+    "notified_at": "2026-12-18T03:05:41.412721+00:00",
     "sources": [
       "ApplyGuy/2027-New-Grad-Jobs"
     ],
@@ -8549,10 +8544,9 @@
   },
   "trinzic::and computer engineer flight software vision": {
     "company": "Trinzic",
-    "notified_at": "2026-12-12T00:35:13.963720+00:00",
+    "notified_at": "2026-12-18T03:05:41.412721+00:00",
     "sources": [
-      "ApplyGuy/2027-New-Grad-Jobs",
-      "SimplifyJobs/New-Grad-Positions"
+      "ApplyGuy/2027-New-Grad-Jobs"
     ],
     "title": "Entry Level Software Engineer - Flight Software and Computer Vision",
     "url": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Moffett-Field-California/Entry-Level-Software-Engineer---Flight-Software-and-Computer-Vision_R3002155-1",
@@ -8721,7 +8715,7 @@
   },
   "unum::and aws development engineer hands is net on required software": {
     "company": "Unum",
-    "notified_at": "2026-12-12T10:50:15.573113+00:00",
+    "notified_at": "2026-12-18T03:05:41.412721+00:00",
     "sources": [
       "ApplyGuy/2027-New-Grad-Jobs"
     ],
@@ -8733,7 +8727,7 @@
   },
   "unum::engineer software": {
     "company": "Unum",
-    "notified_at": "2026-12-11T18:10:16.882670+00:00",
+    "notified_at": "2026-12-18T03:05:41.412721+00:00",
     "sources": [
       "ApplyGuy/2027-New-Grad-Jobs"
     ],
@@ -8757,7 +8751,7 @@
   },
   "usaa::engineer software": {
     "company": "Usaa",
-    "notified_at": "2026-11-30T06:30:15.921822+00:00",
+    "notified_at": "2026-12-18T03:05:41.412721+00:00",
     "sources": [
       "ApplyGuy/2027-New-Grad-Jobs"
     ],
@@ -8805,7 +8799,7 @@
   },
   "usbank::cobol engineer mainframe software": {
     "company": "U.S. Bank",
-    "notified_at": "2026-12-10T21:50:20.317324+00:00",
+    "notified_at": "2026-12-18T03:05:41.412721+00:00",
     "sources": [
       "ApplyGuy/2027-New-Grad-Jobs"
     ],
@@ -8943,7 +8937,7 @@
   },
   "visa::ai associate data engineer studio": {
     "company": "Visa",
-    "notified_at": "2026-11-25T12:50:14.364933+00:00",
+    "notified_at": "2026-12-18T03:05:41.412721+00:00",
     "sources": [
       "ApplyGuy/2027-New-Grad-Jobs"
     ],
@@ -8955,7 +8949,7 @@
   },
   "visa::associate data engineer": {
     "company": "Visa",
-    "notified_at": "2026-12-03T19:20:15.205453+00:00",
+    "notified_at": "2026-12-18T03:05:41.412721+00:00",
     "sources": [
       "ApplyGuy/2027-New-Grad-Jobs"
     ],
@@ -9152,7 +9146,7 @@
   },
   "wgu::associate engineer software": {
     "company": "Wgu",
-    "notified_at": "2026-12-07T18:45:29.672836+00:00",
+    "notified_at": "2026-12-18T03:05:41.412721+00:00",
     "sources": [
       "ApplyGuy/2027-New-Grad-Jobs"
     ],
