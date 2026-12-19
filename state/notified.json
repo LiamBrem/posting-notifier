@@ -3638,11 +3638,13 @@
     "company": "Hedge Specialty",
     "notified_at": "2026-12-19T00:35:29.412001+00:00",
     "sources": [
-      "SimplifyJobs/New-Grad-Positions"
+      "SimplifyJobs/New-Grad-Positions",
+      "vanshb03/New-Grad-2027"
     ],
     "title": "Software Engineer New Grad",
     "url": "https://jobs.ashbyhq.com/hedge/de6b724a-38f4-42cb-aeef-6ebe9c03f5cc/application?embed=true",
     "urls": [
+      "https://go.vansh.nyc/25M?s=A",
       "https://jobs.ashbyhq.com/hedge/de6b724a-38f4-42cb-aeef-6ebe9c03f5cc/application?embed=true"
     ]
   },
