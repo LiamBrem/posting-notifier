@@ -669,12 +669,14 @@
     "company": "\ud83d\udd25 Amazon",
     "notified_at": "2026-12-19T00:10:52.984372+00:00",
     "sources": [
-      "SimplifyJobs/New-Grad-Positions"
+      "SimplifyJobs/New-Grad-Positions",
+      "vanshb03/New-Grad-2027"
     ],
     "title": "Software Development Engineer New Grad - Product Knowledge Store",
     "url": "https://amazon.jobs/en/jobs/10633785/software-dev-engineer-product-knowledge-store",
     "urls": [
-      "https://amazon.jobs/en/jobs/10633785/software-dev-engineer-product-knowledge-store"
+      "https://amazon.jobs/en/jobs/10633785/software-dev-engineer-product-knowledge-store",
+      "https://go.vansh.nyc/25J?s=A"
     ]
   },
   "amazon::development engineer robotics software": {
@@ -8745,6 +8747,18 @@
     "url": "https://go.vansh.nyc/1FK?s=A",
     "urls": [
       "https://go.vansh.nyc/1FK?s=A"
+    ]
+  },
+  "trinet::associate developer end front": {
+    "company": "TriNet",
+    "notified_at": "2026-12-19T00:30:21.609275+00:00",
+    "sources": [
+      "vanshb03/New-Grad-2027"
+    ],
+    "title": "Associate Front-End Developer",
+    "url": "https://go.vansh.nyc/25I?s=A",
+    "urls": [
+      "https://go.vansh.nyc/25I?s=A"
     ]
   },
   "trinitylogistics::engineer software": {
