@@ -665,6 +665,18 @@
       "https://www.amazon.jobs/jobs/10575843/apply"
     ]
   },
+  "amazon::development engineer knowledge product software store": {
+    "company": "\ud83d\udd25 Amazon",
+    "notified_at": "2026-12-19T00:05:13.810483+00:00",
+    "sources": [
+      "SimplifyJobs/New-Grad-Positions"
+    ],
+    "title": "Software Development Engineer New Grad - Product Knowledge Store",
+    "url": "https://amazon.jobs/en/jobs/10633785/software-dev-engineer-product-knowledge-store",
+    "urls": [
+      "https://amazon.jobs/en/jobs/10633785/software-dev-engineer-product-knowledge-store"
+    ]
+  },
   "amazon::development engineer robotics software": {
     "company": "\ud83d\udd25 Amazon",
     "notified_at": "2026-12-18T20:05:44.587031+00:00",
@@ -1043,6 +1055,18 @@
     "url": "https://www.asm.com/open-vacancies/?gh_jid=5019821101",
     "urls": [
       "https://www.asm.com/open-vacancies/?gh_jid=5019821101"
+    ]
+  },
+  "assetmark::calculations engineer junior software": {
+    "company": "AssetMark",
+    "notified_at": "2026-12-19T00:05:13.810483+00:00",
+    "sources": [
+      "SimplifyJobs/New-Grad-Positions"
+    ],
+    "title": "Junior Calculations Software Engineer",
+    "url": "https://assetmark.wd5.myworkdayjobs.com/AssetMark_Careers/job/Austin-TX/Junior-Calculations-Software-Engineer_Req-004115",
+    "urls": [
+      "https://assetmark.wd5.myworkdayjobs.com/AssetMark_Careers/job/Austin-TX/Junior-Calculations-Software-Engineer_Req-004115"
     ]
   },
   "asteralabs::diagnostics engineer platform software": {
@@ -4146,12 +4170,14 @@
     "company": "Jack Henry",
     "notified_at": "2026-12-18T20:55:17.210006+00:00",
     "sources": [
+      "SimplifyJobs/New-Grad-Positions",
       "vanshb03/New-Grad-2027"
     ],
     "title": "Software Engineer",
     "url": "https://go.vansh.nyc/25a?s=A",
     "urls": [
-      "https://go.vansh.nyc/25a?s=A"
+      "https://go.vansh.nyc/25a?s=A",
+      "https://jackhenry.avature.net/careers/JobDetail/17462"
     ]
   },
   "jda::engineer java required software": {
@@ -8058,12 +8084,14 @@
     "company": "SteerBridge",
     "notified_at": "2026-12-18T22:20:34.695338+00:00",
     "sources": [
-      "ApplyGuy/2027-New-Grad-Jobs"
+      "ApplyGuy/2027-New-Grad-Jobs",
+      "SimplifyJobs/New-Grad-Positions"
     ],
     "title": "Junior Software Engineer",
     "url": "https://jobs.lever.co/steerbridge/1dc234b6-6fc2-4f2f-b713-23eef905d67a",
     "urls": [
-      "https://jobs.lever.co/steerbridge/1dc234b6-6fc2-4f2f-b713-23eef905d67a"
+      "https://jobs.lever.co/steerbridge/1dc234b6-6fc2-4f2f-b713-23eef905d67a",
+      "https://jobs.lever.co/steerbridge/1dc234b6-6fc2-4f2f-b713-23eef905d67a/apply"
     ]
   },
   "strongtie::associate engineer equipment software": {
