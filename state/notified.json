@@ -765,21 +765,14 @@
   },
   "amentum::engineer software": {
     "company": "Amentum",
-    "notified_at": "2026-12-15T20:35:12.525286+00:00",
+    "notified_at": "2026-12-19T00:35:29.412001+00:00",
     "sources": [
-      "SimplifyJobs/New-Grad-Positions",
-      "speedyapply/2027-SWE-College-Jobs"
+      "SimplifyJobs/New-Grad-Positions"
     ],
     "title": "Entry Level Software Engineer",
-    "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0177710",
+    "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0178908",
     "urls": [
-      "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-MD-Hanover/Software-Engineer-1_R0178796-1",
-      "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0177709",
-      "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0177710",
-      "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0177711-1",
-      "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0177712",
-      "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0177713",
-      "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0177714"
+      "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0178908"
     ]
   },
   "ameren::analyst analytics business data": {
@@ -3477,6 +3470,18 @@
       "https://globusmedical.wd5.myworkdayjobs.com/gmed_careers/job/Audubon-PA/Associate-Software-Engineer_JR107947-1"
     ]
   },
+  "gmfinancial::development engineer multiple software teams": {
+    "company": "GM Financial",
+    "notified_at": "2026-12-19T00:35:29.412001+00:00",
+    "sources": [
+      "SimplifyJobs/New-Grad-Positions"
+    ],
+    "title": "Software Development Engineer 1 - Multiple Teams",
+    "url": "https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261498",
+    "urls": [
+      "https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261498"
+    ]
+  },
   "goaly::ai engineer infra": {
     "company": "Goaly",
     "notified_at": "2026-12-18T00:30:23.278376+00:00",
@@ -3627,6 +3632,18 @@
     "url": "https://recruiting-gateway-heb.icims.com/jobs/238089/job?mobile=true&needsRedirect=false",
     "urls": [
       "https://recruiting-gateway-heb.icims.com/jobs/238089/job?mobile=true&needsRedirect=false"
+    ]
+  },
+  "hedgespecialty::engineer software": {
+    "company": "Hedge Specialty",
+    "notified_at": "2026-12-19T00:35:29.412001+00:00",
+    "sources": [
+      "SimplifyJobs/New-Grad-Positions"
+    ],
+    "title": "Software Engineer New Grad",
+    "url": "https://jobs.ashbyhq.com/hedge/de6b724a-38f4-42cb-aeef-6ebe9c03f5cc/application?embed=true",
+    "urls": [
+      "https://jobs.ashbyhq.com/hedge/de6b724a-38f4-42cb-aeef-6ebe9c03f5cc/application?embed=true"
     ]
   },
   "hewlettpackardenterprise::2 access development engineer point software wireless": {
