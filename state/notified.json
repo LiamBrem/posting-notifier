@@ -739,15 +739,29 @@
       "https://go.vansh.nyc/23V?s=A"
     ]
   },
+  "amentum::c developer software": {
+    "company": "Amentum",
+    "notified_at": "2026-12-20T17:05:19.479052+00:00",
+    "sources": [
+      "speedyapply/2027-SWE-College-Jobs"
+    ],
+    "title": "C/C++ Software Developer",
+    "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/C-C---Software-Developer_R0178174-1",
+    "urls": [
+      "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/C-C---Software-Developer_R0178174-1"
+    ]
+  },
   "amentum::engineer software": {
     "company": "Amentum",
     "notified_at": "2026-12-19T00:35:29.412001+00:00",
     "sources": [
-      "SimplifyJobs/New-Grad-Positions"
+      "SimplifyJobs/New-Grad-Positions",
+      "speedyapply/2027-SWE-College-Jobs"
     ],
     "title": "Entry Level Software Engineer",
     "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0178908",
     "urls": [
+      "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0177709",
       "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0178908"
     ]
   },
@@ -1165,7 +1179,7 @@
   },
   "bask::backend engineer": {
     "company": "Bask",
-    "notified_at": "2026-12-14T03:35:17.675391+00:00",
+    "notified_at": "2026-12-20T17:05:19.479052+00:00",
     "sources": [
       "speedyapply/2027-SWE-College-Jobs"
     ],
@@ -1578,15 +1592,14 @@
   },
   "boozallen::devops engineer": {
     "company": "Booz Allen",
-    "notified_at": "2026-12-03T14:55:16.469174+00:00",
+    "notified_at": "2026-12-20T17:05:19.479052+00:00",
     "sources": [
       "speedyapply/2027-SWE-College-Jobs"
     ],
     "title": "DevOps Engineer",
-    "url": "https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/McLean-VA/DevOps-Engineer_R0253776",
+    "url": "https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/McLean-VA/DevOps-Engineer_R0253745",
     "urls": [
-      "https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/McLean-VA/DevOps-Engineer_R0253776",
-      "https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/McLean-VA/DevOps-Engineer_R0253779"
+      "https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/McLean-VA/DevOps-Engineer_R0253745"
     ]
   },
   "boozallen::engineer software": {
@@ -3167,6 +3180,19 @@
     "url": "https://careers-gdms.icims.com/jobs/75608/entry-level-software-engineer-%28spring-2027%29/job",
     "urls": [
       "https://careers-gdms.icims.com/jobs/75608/entry-level-software-engineer-%28spring-2027%29/job"
+    ]
+  },
+  "gdit::applications developer palantir software": {
+    "company": "GDIT",
+    "notified_at": "2026-12-20T17:05:19.479052+00:00",
+    "sources": [
+      "speedyapply/2027-SWE-College-Jobs"
+    ],
+    "title": "Software Applications Developer - Palantir",
+    "url": "https://gdit.wd5.myworkdayjobs.com/en-US/external_career_site/job/USA-VA-Falls-Church/Software-Applications-Developer--Palantir-_RQ234253-1",
+    "urls": [
+      "https://gdit.wd5.myworkdayjobs.com/en-US/external_career_site/job/USA-VA-Falls-Church/Software-Applications-Developer--Palantir-_RQ234253-1",
+      "https://gdit.wd5.myworkdayjobs.com/en-US/gdit_empl_ref/job/USA-VA-Falls-Church/Software-Applications-Developer--Palantir-_RQ234253"
     ]
   },
   "gdit::applications developer polygraph sci ts with": {
@@ -5872,14 +5898,14 @@
   },
   "paypal::android engineer software": {
     "company": "PayPal",
-    "notified_at": "2026-12-16T21:00:23.256607+00:00",
+    "notified_at": "2026-12-20T17:05:19.479052+00:00",
     "sources": [
       "speedyapply/2027-SWE-College-Jobs"
     ],
     "title": "Software Engineer - Android",
-    "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/New-York-City-New-York-United-States-of-America/Software-Engineer---Android_R0139266",
+    "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Austin-Texas-United-States-of-America/Software-Engineer---Android_R0139262-1",
     "urls": [
-      "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/New-York-City-New-York-United-States-of-America/Software-Engineer---Android_R0139266"
+      "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Austin-Texas-United-States-of-America/Software-Engineer---Android_R0139262-1"
     ]
   },
   "paypal::backend engineer fraud protection": {
