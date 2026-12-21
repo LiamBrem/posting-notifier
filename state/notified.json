@@ -1010,6 +1010,18 @@
       "https://job-boards.greenhouse.io/appodeal/jobs/4918549008"
     ]
   },
+  "aptimaalljobs::associate engineer software": {
+    "company": "Aptima Inc. (All Jobs)",
+    "notified_at": "2026-12-21T21:40:18.233210+00:00",
+    "sources": [
+      "ApplyGuy/2027-New-Grad-Jobs"
+    ],
+    "title": "Associate Software Engineer",
+    "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4748709",
+    "urls": [
+      "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4748709"
+    ]
+  },
   "arcfield::engineer software": {
     "company": "Arcfield",
     "notified_at": "2026-11-25T16:05:18.824299+00:00",
