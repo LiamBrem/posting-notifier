@@ -775,6 +775,9 @@
     "urls": [
       "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0148259",
       "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0177709",
+      "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0177712",
+      "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0177713",
+      "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0177714",
       "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0178908"
     ]
   },
@@ -1216,7 +1219,7 @@
   },
   "bask::engineer junior merchant stack tools": {
     "company": "Bask",
-    "notified_at": "2026-12-01T01:40:17.758944+00:00",
+    "notified_at": "2026-12-21T21:00:22.799721+00:00",
     "sources": [
       "speedyapply/2027-SWE-College-Jobs"
     ],
@@ -1450,16 +1453,14 @@
   },
   "boeing::associate engineer software": {
     "company": "Boeing",
-    "notified_at": "2026-12-18T03:05:41.412721+00:00",
+    "notified_at": "2026-12-21T21:00:22.799721+00:00",
     "sources": [
-      "ApplyGuy/2027-New-Grad-Jobs"
+      "speedyapply/2027-SWE-College-Jobs"
     ],
     "title": "Associate Software Engineer",
-    "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Associate-Software-Engineer_JR2026524131",
+    "url": "https://boeing.wd1.myworkdayjobs.com/en-US/external_subsidiary/job/USA---Hazelwood-MO/Associate-Software-Engineer_JR2026511462",
     "urls": [
-      "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Associate-Software-Engineer_JR2026524131",
-      "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Huntsville-AL/Associate-Software-Engineer_JR2026527390-1",
-      "https://boeing.wd1.myworkdayjobs.com/external_careers/job/USA---Maryland-Heights-MO/Associate-Software-Engineer_JR2026526323-1"
+      "https://boeing.wd1.myworkdayjobs.com/en-US/external_subsidiary/job/USA---Hazelwood-MO/Associate-Software-Engineer_JR2026511462"
     ]
   },
   "boeing::developer engineer software": {
@@ -1545,7 +1546,7 @@
   },
   "boozallen::cloud cybersecurity engineer": {
     "company": "Booz Allen",
-    "notified_at": "2026-11-27T21:00:26.809369+00:00",
+    "notified_at": "2026-12-21T21:00:22.799721+00:00",
     "sources": [
       "speedyapply/2027-SWE-College-Jobs"
     ],
@@ -1600,7 +1601,8 @@
     "title": "DevOps Engineer",
     "url": "https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/McLean-VA/DevOps-Engineer_R0253745",
     "urls": [
-      "https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/McLean-VA/DevOps-Engineer_R0253745"
+      "https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/McLean-VA/DevOps-Engineer_R0253745",
+      "https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/McLean-VA/DevOps-Engineer_R0253779"
     ]
   },
   "boozallen::engineer software": {
@@ -3943,6 +3945,18 @@
       "https://go.vansh.nyc/26G?s=A"
     ]
   },
+  "ion::developer development leadership program software uniondale": {
+    "company": "ION Group",
+    "notified_at": "2026-12-21T21:00:22.799721+00:00",
+    "sources": [
+      "speedyapply/2027-SWE-College-Jobs"
+    ],
+    "title": "Software Developer - 2027 Leadership Development Program - Uniondale",
+    "url": "https://jobs.lever.co/ion/50fd812c-dded-459b-925a-d10c7eeb0a98",
+    "urls": [
+      "https://jobs.lever.co/ion/50fd812c-dded-459b-925a-d10c7eeb0a98"
+    ]
+  },
   "iridiumcommunications::engineer software test": {
     "company": "Iridium Communications",
     "notified_at": "2026-11-24T05:30:17.639758+00:00",
@@ -5845,7 +5859,8 @@
     "title": "Software Engineer - Android",
     "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Austin-Texas-United-States-of-America/Software-Engineer---Android_R0139262-1",
     "urls": [
-      "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Austin-Texas-United-States-of-America/Software-Engineer---Android_R0139262-1"
+      "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Austin-Texas-United-States-of-America/Software-Engineer---Android_R0139262-1",
+      "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/New-York-City-New-York-United-States-of-America/Software-Engineer---Android_R0139266"
     ]
   },
   "paypal::backend engineer fraud protection": {
@@ -6281,16 +6296,28 @@
       "https://go.vansh.nyc/1PV?s=A"
     ]
   },
+  "raydar::engineer software": {
+    "company": "Raydar",
+    "notified_at": "2026-12-21T21:00:22.799721+00:00",
+    "sources": [
+      "speedyapply/2027-SWE-College-Jobs"
+    ],
+    "title": "Software Engineer",
+    "url": "https://apply.workable.com/raydar/j/8E414F3150/",
+    "urls": [
+      "https://apply.workable.com/raydar/j/8E414F3150/"
+    ]
+  },
   "raytheon::control engineer flight software": {
     "company": "Raytheon",
-    "notified_at": "2026-12-16T21:00:23.256607+00:00",
+    "notified_at": "2026-12-21T21:00:22.799721+00:00",
     "sources": [
       "speedyapply/2027-SWE-College-Jobs"
     ],
     "title": "Flight Control Software Engineer I - Onsite",
-    "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-193--1120-Collins-Rd-NE--BLDG193/Flight-Control-Software-Engineer-I--Onsite-_01871038",
+    "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-193--1120-Collins-Rd-NE--BLDG193/Flight-Control-Software-Engineer-I--Onsite-_01871083",
     "urls": [
-      "https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-193--1120-Collins-Rd-NE--BLDG193/Flight-Control-Software-Engineer-I--Onsite-_01871038"
+      "https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-193--1120-Collins-Rd-NE--BLDG193/Flight-Control-Software-Engineer-I--Onsite-_01871083"
     ]
   },
   "raytheon::engineer software": {
