@@ -773,6 +773,7 @@
     "title": "Entry Level Software Engineer",
     "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0178908",
     "urls": [
+      "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0148259",
       "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0177709",
       "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0178908"
     ]
@@ -6638,6 +6639,30 @@
       "https://www.weareroku.com/jobs/8475677?gh_jid=8475677"
     ]
   },
+  "royalbankofcanada::engineer learning machine software": {
+    "company": "Royal Bank of Canada",
+    "notified_at": "2026-12-21T20:05:28.617703+00:00",
+    "sources": [
+      "SimplifyJobs/New-Grad-Positions"
+    ],
+    "title": "Machine Learning Software Engineer New Grad",
+    "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/MONTRAL-Quebec-Canada/Machine-Learning-Software-Engineer---New-Grad_R-0000195033",
+    "urls": [
+      "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/MONTRAL-Quebec-Canada/Machine-Learning-Software-Engineer---New-Grad_R-0000195033"
+    ]
+  },
+  "royalbankofcanada::engineer software": {
+    "company": "Royal Bank of Canada",
+    "notified_at": "2026-12-21T20:05:28.617703+00:00",
+    "sources": [
+      "SimplifyJobs/New-Grad-Positions"
+    ],
+    "title": "Software Engineer New Grad",
+    "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Software-Engineer---New-Grad_R-0000195493",
+    "urls": [
+      "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Software-Engineer---New-Grad_R-0000195493"
+    ]
+  },
   "rtx::aguadilla embedded engineer pr software": {
     "company": "RTX",
     "notified_at": "2026-12-02T20:30:19.970690+00:00",
@@ -7894,6 +7919,30 @@
     "urls": [
       "https://go.vansh.nyc/21F?s=A",
       "https://tandemdiabetes.wd12.myworkdayjobs.com/en-US/tandemdiabetes/job/California---High-Bluff/Embedded-Software-Engineer-I_JR101820-1"
+    ]
+  },
+  "tastylive::engineer junior software": {
+    "company": "Tastylive",
+    "notified_at": "2026-12-21T20:05:28.617703+00:00",
+    "sources": [
+      "SimplifyJobs/New-Grad-Positions"
+    ],
+    "title": "Junior Software Engineer",
+    "url": "https://job-boards.greenhouse.io/tastylive/jobs/6303684004",
+    "urls": [
+      "https://job-boards.greenhouse.io/tastylive/jobs/6303684004"
+    ]
+  },
+  "tastytrade::engineer junior software": {
+    "company": "tastytrade",
+    "notified_at": "2026-12-21T20:05:28.617703+00:00",
+    "sources": [
+      "SimplifyJobs/New-Grad-Positions"
+    ],
+    "title": "Junior Software Engineer",
+    "url": "https://job-boards.greenhouse.io/tastytrade/jobs/6303681004",
+    "urls": [
+      "https://job-boards.greenhouse.io/tastytrade/jobs/6303681004"
     ]
   },
   "teradyne::compute engineer software test": {
