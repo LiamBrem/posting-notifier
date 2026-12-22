@@ -280,15 +280,14 @@
   },
   "affirm::engineer software": {
     "company": "Affirm",
-    "notified_at": "2026-12-10T03:05:15.526767+00:00",
+    "notified_at": "2026-12-22T11:35:16.771517+00:00",
     "sources": [
       "SimplifyJobs/New-Grad-Positions"
     ],
-    "title": "Software Engineer 1 New Grad",
-    "url": "https://job-boards.greenhouse.io/affirm/jobs/8008649003",
+    "title": "Software Engineer 1",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8234910003",
     "urls": [
-      "https://job-boards.greenhouse.io/affirm/jobs/8008649003",
-      "https://job-boards.greenhouse.io/affirm/jobs/8010617003"
+      "https://job-boards.greenhouse.io/affirm/jobs/8234910003"
     ]
   },
   "agentdynamics::deployed engineer forward software": {
