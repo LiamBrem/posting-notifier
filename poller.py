@@ -1,6 +1,6 @@
 """
-Polls four community new-grad job repos and notifies on rows that were
-added since the last poll:
+Polls four community new-grad job repos and notifies on new rows for
+watchlisted companies:
 
 - SimplifyJobs/New-Grad-Positions (SWE section)
 - speedyapply/2027-SWE-College-Jobs (NEW_GRAD_USA.md)
@@ -27,6 +27,7 @@ import sys
 from datetime import datetime, timedelta, timezone
 
 import notify
+from companies import tokens, watched_company_key
 from sources import SOURCES
 from sources.common import get_file, latest_sha
 from state_io import load, save
@@ -51,15 +52,13 @@ TITLE_NOISE = {"new", "grad", "graduate", "grads", "early", "career", "careers",
 YEAR_RE = re.compile(r"^20\d\d$")
 
 
-def _tokens(text):
-    return re.sub(r"[^a-z0-9]+", " ", text.lower()).split()
-
-
 def role_key(job):
     """Company + title, normalized so cosmetic differences between repos
     (emoji markers, punctuation, word order, "Inc.") still collide."""
-    company = "".join(t for t in _tokens(job["company"]) if t not in COMPANY_SUFFIXES)
-    title = " ".join(sorted({t for t in _tokens(job["title"])
+    company = watched_company_key(job["company"])
+    if company is None:
+        company = "".join(t for t in tokens(job["company"]) if t not in COMPANY_SUFFIXES)
+    title = " ".join(sorted({t for t in tokens(job["title"])
                              if t not in TITLE_NOISE and not YEAR_RE.match(t)}))
     return f"{company}::{title}"
 
@@ -143,11 +142,18 @@ def main():
                 if now - datetime.fromisoformat(v["notified_at"]) < timedelta(days=RETENTION_DAYS)}
 
     new_jobs, current, errors = find_new_jobs(seen, heads)
+    watched_jobs = [job for job in new_jobs if watched_company_key(job["company"])]
     url_index = {url: key for key, record in notified.items() for url in record["urls"]}
+    # Recompute role keys from stored labels so old notifications still
+    # cover new rows whose company is now recognized under an alias.
+    role_index = {}
+    for key, record in notified.items():
+        if watched_company_key(record["company"]):
+            role_index.setdefault(role_key(record), []).append(key)
     failed_ids = set()
     sent = suppressed = 0
-    for key, jobs in group_by_role(new_jobs).items():
-        candidates = [key] + [url_index[j["url"]] for j in jobs if j["url"] in url_index]
+    for key, jobs in group_by_role(watched_jobs).items():
+        candidates = role_index.get(key, []) + [url_index[j["url"]] for j in jobs if j["url"] in url_index]
         record = next((notified[k] for k in candidates if k in notified and in_cooldown(notified[k], now)), None)
         if record:
             suppressed += 1
@@ -179,7 +185,8 @@ def main():
     if not failed_ids:
         save(HEADS_PATH, heads)
     save(NOTIFIED_PATH, notified)
-    print(f"Done. {len(new_jobs)} new row(s), {sent} sent, {suppressed} suppressed by cooldown.")
+    print(f"Done. {len(new_jobs)} new row(s), {len(watched_jobs)} matched the watchlist, "
+          f"{sent} sent, {suppressed} suppressed by cooldown.")
     if failed_ids or errors:
         raise SystemExit(1)
 

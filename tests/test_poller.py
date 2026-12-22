@@ -61,7 +61,7 @@ class Poll(unittest.TestCase):
             poller.main()
 
     def test_first_poll_seeds_without_notifying(self):
-        self.rows["a"] = [job("a", "Acme", "SWE", "u1")]
+        self.rows["a"] = [job("a", "Google", "SWE", "u1")]
         self.rows["b"] = [job("b", "Beta", "SWE", "u2")]
         self.run_poll()
         self.assertEqual(self.sent, [])
@@ -69,17 +69,17 @@ class Poll(unittest.TestCase):
     def test_same_role_across_repos_notifies_once(self):
         self.rows["a"] = self.rows["b"] = [job("x", "Old", "SWE", "u0")]
         self.run_poll()
-        self.rows["a"] = [job("a", "Acme", "Software Engineer", "u1")]
+        self.rows["a"] = [job("a", "SIG", "Software Engineer", "u1")]
         self.run_poll()
-        self.rows["b"] = [job("b", "Acme Inc.", "New Grad Software Engineer", "u2")]
+        self.rows["b"] = [job("b", "Susquehanna International Group (SIG)", "New Grad Software Engineer", "u2")]
         self.run_poll()
         self.assertEqual(len(self.sent), 1)
 
     def test_same_poll_duplicates_are_one_notification(self):
         self.rows["a"] = self.rows["b"] = [job("x", "Old", "SWE", "u0")]
         self.run_poll()
-        self.rows["a"] = [job("a", "Acme", "SWE", "u1", "NYC"), job("a", "Acme", "SWE", "u2", "SF")]
-        self.rows["b"] = [job("b", "Acme", "SWE", "u3")]
+        self.rows["a"] = [job("a", "🔥 OpenAI", "SWE", "u1", "NYC"), job("a", "OpenAI", "SWE", "u2", "SF")]
+        self.rows["b"] = [job("b", "open-ai, PBC", "SWE", "u3")]
         self.run_poll()
         self.assertEqual(len(self.sent), 1)
         self.assertEqual(self.sent[0]["location"], "NYC; SF")
@@ -88,19 +88,19 @@ class Poll(unittest.TestCase):
     def test_same_url_with_differently_worded_title_is_suppressed(self):
         self.rows["a"] = self.rows["b"] = [job("x", "Old", "SWE", "u0")]
         self.run_poll()
-        self.rows["a"] = [job("a", "RTX", "Software Engineer I", "https://rtx/1")]
+        self.rows["a"] = [job("a", "Perplexity", "Software Engineer I", "https://perplexity/1")]
         self.run_poll()
-        self.rows["b"] = [job("b", "Raytheon", "Software Engineer I - Tucson, AZ", "https://rtx/1")]
+        self.rows["b"] = [job("b", "Perplexity AI", "Software Engineer I - NYC", "https://perplexity/1")]
         self.run_poll()
         self.assertEqual(len(self.sent), 1)
 
     def test_role_notifies_again_after_cooldown(self):
         self.rows["a"] = self.rows["b"] = [job("x", "Old", "SWE", "u0")]
         self.run_poll()
-        self.rows["a"] = [job("a", "Acme", "SWE", "u1")]
+        self.rows["a"] = [job("a", "Apple", "SWE", "u1")]
         self.run_poll()
         later = datetime.now(timezone.utc) + timedelta(days=poller.COOLDOWN_DAYS + 1)
-        self.rows["b"] = [job("b", "Acme", "SWE", "u2")]
+        self.rows["b"] = [job("b", "Apple", "SWE", "u2")]
         with mock.patch.object(poller, "datetime", wraps=datetime) as fake:
             fake.now.return_value = later
             self.run_poll()
@@ -109,7 +109,7 @@ class Poll(unittest.TestCase):
     def test_failed_send_is_retried_next_poll(self):
         self.rows["a"] = self.rows["b"] = [job("x", "Old", "SWE", "u0")]
         self.run_poll()
-        self.rows["a"] = [job("a", "Acme", "SWE", "u1")]
+        self.rows["a"] = [job("a", "Apple", "SWE", "u1")]
         with mock.patch.object(poller.notify, "send", side_effect=RuntimeError):
             with self.assertRaises(SystemExit):
                 self.run_poll()
@@ -119,7 +119,7 @@ class Poll(unittest.TestCase):
     def test_unchanged_repos_are_not_downloaded(self):
         self.rows["a"] = self.rows["b"] = [job("x", "Old", "SWE", "u0")]
         self.run_poll()
-        self.rows["a"] = [job("a", "Acme", "SWE", "u1")]
+        self.rows["a"] = [job("a", "Apple", "SWE", "u1")]
         self.downloads.clear()
         self.run_poll()
         self.assertEqual(self.downloads, ["a"])
@@ -128,7 +128,39 @@ class Poll(unittest.TestCase):
     def test_mass_change_reseeds_instead_of_flooding(self):
         self.rows["a"] = self.rows["b"] = [job("x", "Old", "SWE", "u0")]
         self.run_poll()
-        self.rows["a"] = [job("a", f"Co{i}", "SWE", f"u{i}") for i in range(1, poller.MAX_NEW_PER_SOURCE + 2)]
+        self.rows["a"] = [job("a", "Apple", "SWE", "u1")]
+        self.rows["a"] += [job("a", f"Co{i}", "SWE", f"u{i}") for i in range(2, poller.MAX_NEW_PER_SOURCE + 2)]
+        self.run_poll()
+        self.assertEqual(self.sent, [])
+
+    def test_watchlist_matches_company_labels_and_records_skipped_rows(self):
+        self.rows["a"] = self.rows["b"] = [job("x", "Old", "SWE", "u0")]
+        self.run_poll()
+        self.rows["a"] = [
+            job("a", "Antrhopic", "SWE", "u1"),
+            job("a", "General Intuition", "SWE", "u2"),
+            job("a", "Applied Intuition", "SWE", "u3"),
+            job("a", "Design Factory", "SWE", "u4"),
+            job("a", "Pineapple", "SWE", "u5"),
+            job("a", "Linear Technologies", "SWE", "u6"),
+            job("a", "Mighty Company", "Google Cloud Engineer", "u7"),
+        ]
+        self.run_poll()
+        self.assertEqual([row["url"] for row in self.sent], ["u1", "u2", "u3"])
+        self.assertEqual(poller.load(poller.SEEN_PATH, {})["a"], [f"u{i}" for i in range(1, 8)])
+
+    def test_old_notification_key_still_suppresses_alias(self):
+        self.rows["a"] = self.rows["b"] = [job("x", "Old", "SWE", "u0")]
+        self.run_poll()
+        poller.save(poller.NOTIFIED_PATH, {
+            "susquehannainternational::swe": {
+                **job("b", "Susquehanna International Group", "SWE", "u1"),
+                "notified_at": datetime.now(timezone.utc).isoformat(),
+                "urls": ["u1"],
+                "sources": ["b"],
+            },
+        })
+        self.rows["a"] = [job("a", "SIG", "SWE", "u2")]
         self.run_poll()
         self.assertEqual(self.sent, [])
 
