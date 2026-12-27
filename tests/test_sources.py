@@ -1,6 +1,9 @@
 import unittest
+from unittest import mock
 
-from sources import applyguy, simplify, speedyapply, vansh
+import requests
+
+from sources import applyguy, common, simplify, speedyapply, vansh
 
 SIMPLIFY = """
 ## 💻 Software Engineering New Grad Roles
@@ -34,6 +37,34 @@ APPLYGUY = """
 | Etsy | Software Engineer I | Brooklyn, NY | Today | [![Apply with Apply Guy](a.svg)](https://applyguy.ai/jobs?job=1&utm_source=github) [![View original listing](v.svg)](https://etsy.wd5.myworkdayjobs.com/job/SE-I_JR1) |
 | Amazon | SDE I | Seattle, WA | Today | [![View original listing](v.svg)](https://www.amazon.jobs/en/jobs/1) |
 """
+
+
+class SourceFetching(unittest.TestCase):
+    def test_raw_outage_falls_back_to_contents_api_at_same_ref(self):
+        unavailable = mock.Mock(status_code=503)
+        content = mock.Mock(text=APPLYGUY)
+        with mock.patch.dict("os.environ", {"GITHUB_TOKEN": "test-token"}), \
+                mock.patch.object(common.requests, "get", side_effect=[unavailable, content]) as get:
+            text = common.get_file("owner/repo", "commit-sha", "README.md")
+
+        self.assertEqual(text, APPLYGUY)
+        self.assertEqual(get.call_args_list, [
+            mock.call("https://raw.githubusercontent.com/owner/repo/commit-sha/README.md",
+                      timeout=common.TIMEOUT),
+            mock.call("https://api.github.com/repos/owner/repo/contents/README.md",
+                      params={"ref": "commit-sha"},
+                      headers={"Accept": "application/vnd.github.raw+json",
+                               "Authorization": "Bearer test-token"},
+                      timeout=common.TIMEOUT),
+        ])
+
+    def test_missing_file_does_not_retry_through_api(self):
+        missing = mock.Mock(status_code=404)
+        missing.raise_for_status.side_effect = requests.HTTPError()
+        with mock.patch.object(common.requests, "get", return_value=missing) as get:
+            with self.assertRaises(requests.HTTPError):
+                common.get_file("owner/repo", "commit-sha", "README.md")
+        get.assert_called_once()
 
 
 class SourceParsing(unittest.TestCase):

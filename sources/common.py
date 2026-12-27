@@ -2,6 +2,7 @@
 import html as html_module
 import os
 import re
+import sys
 from urllib.parse import urlparse, urlunparse, parse_qsl, urlencode
 
 import requests
@@ -10,16 +11,21 @@ TIMEOUT = 20
 TRACKING_PARAMS = {"utm_source", "utm_medium", "utm_campaign", "utm_term", "utm_content", "ref", "source"}
 
 
+def _api_headers(accept: str) -> dict[str, str]:
+    headers = {"Accept": accept}
+    if token := os.environ.get("GITHUB_TOKEN"):
+        headers["Authorization"] = f"Bearer {token}"
+    return headers
+
+
 def latest_sha(repo: str, branch: str, etag: str | None = None) -> tuple[str | None, str | None]:
     """Head commit of repo@branch as (sha, etag); sha is None when unchanged
     since etag. A 304 doesn't count against GitHub's rate limit when the
     request is authenticated, so with GITHUB_TOKEN set this is cheap to
     call every minute (unauthenticated is limited to 60 calls/hour)."""
-    headers = {"Accept": "application/vnd.github.sha"}
+    headers = _api_headers("application/vnd.github.sha")
     if etag:
         headers["If-None-Match"] = etag
-    if os.environ.get("GITHUB_TOKEN"):
-        headers["Authorization"] = f"Bearer {os.environ['GITHUB_TOKEN']}"
     r = requests.get(f"https://api.github.com/repos/{repo}/commits/{branch}", headers=headers, timeout=TIMEOUT)
     if r.status_code == 304:
         return None, etag
@@ -30,7 +36,24 @@ def latest_sha(repo: str, branch: str, etag: str | None = None) -> tuple[str | N
 def get_file(repo: str, ref: str, path: str) -> str:
     # Pinning to a commit SHA sidesteps raw.githubusercontent.com's
     # 5-minute cache of branch URLs.
-    r = requests.get(f"https://raw.githubusercontent.com/{repo}/{ref}/{path}", timeout=TIMEOUT)
+    try:
+        r = requests.get(f"https://raw.githubusercontent.com/{repo}/{ref}/{path}", timeout=TIMEOUT)
+    except (requests.ConnectionError, requests.Timeout):
+        pass
+    else:
+        if r.status_code < 500 and r.status_code != 429:
+            r.raise_for_status()
+            return r.text
+
+    # The raw CDN can return 503 under load. Keep the same ref so any
+    # fetched rows still correspond to the head recorded by the poller.
+    print(f"[warn] {repo}: raw download unavailable; trying GitHub Contents API", file=sys.stderr)
+    r = requests.get(
+        f"https://api.github.com/repos/{repo}/contents/{path}",
+        params={"ref": ref},
+        headers=_api_headers("application/vnd.github.raw+json"),
+        timeout=TIMEOUT,
+    )
     r.raise_for_status()
     return r.text
 
