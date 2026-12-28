@@ -685,18 +685,6 @@
       "https://go.vansh.nyc/1PT?s=A"
     ]
   },
-  "appliedmaterials::2 engineer software": {
-    "company": "Applied Materials",
-    "notified_at": "2026-11-28T01:35:13.596620+00:00",
-    "sources": [
-      "SimplifyJobs/New-Grad-Positions"
-    ],
-    "title": "Software Engineer 2 New Grad \ud83c\udf93",
-    "url": "https://amat.wd1.myworkdayjobs.com/External/job/ChandlerAZ/Software-Engineer-II-New-College-Grad--Master-s--Chandler--AZ-_R2627909",
-    "urls": [
-      "https://amat.wd1.myworkdayjobs.com/External/job/ChandlerAZ/Software-Engineer-II-New-College-Grad--Master-s--Chandler--AZ-_R2627909"
-    ]
-  },
   "appliedmaterials::bs degree engineer ms software": {
     "company": "Applied Materials",
     "notified_at": "2026-12-05T00:04:28.263487+00:00",
@@ -854,20 +842,6 @@
     "url": "https://bakertilly.wd5.myworkdayjobs.com/btcareers/job/Madison-WI/Associate-Data-Engineer_JR108679",
     "urls": [
       "https://bakertilly.wd5.myworkdayjobs.com/btcareers/job/Madison-WI/Associate-Data-Engineer_JR108679"
-    ]
-  },
-  "bankofmontreal::developer software": {
-    "company": "Bank of Montreal",
-    "notified_at": "2026-11-28T01:35:13.596620+00:00",
-    "sources": [
-      "SimplifyJobs/New-Grad-Positions",
-      "vanshb03/New-Grad-2027"
-    ],
-    "title": "Software Developer New Grad",
-    "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Berkeley-Heights-NJ-USA/Software-Developer_R260023733",
-    "urls": [
-      "https://bmo.wd3.myworkdayjobs.com/External/job/Berkeley-Heights-NJ-USA/Software-Developer_R260023733",
-      "https://go.vansh.nyc/1LY?s=A"
     ]
   },
   "bask::backend engineer": {
@@ -1679,18 +1653,6 @@
     "url": "https://www.citadel.com/careers/details/software-engineer-university-graduate-us/",
     "urls": [
       "https://www.citadel.com/careers/details/software-engineer-university-graduate-us/"
-    ]
-  },
-  "citi::ai engineer generative junior platforms software": {
-    "company": "Citi",
-    "notified_at": "2026-11-28T01:35:13.596620+00:00",
-    "sources": [
-      "SimplifyJobs/New-Grad-Positions"
-    ],
-    "title": "Junior Software Engineer - Generative AI Platforms",
-    "url": "https://citi.wd5.myworkdayjobs.com/2/job/London--United-Kingdom/Junior-Software-Engineer---Generative-AI-Platforms_26989233",
-    "urls": [
-      "https://citi.wd5.myworkdayjobs.com/2/job/London--United-Kingdom/Junior-Software-Engineer---Generative-AI-Platforms_26989233"
     ]
   },
   "citjpl::embedded engineer software": {
