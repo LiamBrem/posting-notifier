@@ -1255,18 +1255,6 @@
       "https://go.vansh.nyc/1PD?s=A"
     ]
   },
-  "capitalone::card engineer expansion software": {
-    "company": "Capital One",
-    "notified_at": "2026-12-02T23:35:13.589892+00:00",
-    "sources": [
-      "SimplifyJobs/New-Grad-Positions"
-    ],
-    "title": "Software Engineer New Grad - Card Expansion",
-    "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Associate--Software-Engineer--New-Grad-Card-Expansion_R1006041",
-    "urls": [
-      "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Associate--Software-Engineer--New-Grad-Card-Expansion_R1006041"
-    ]
-  },
   "captechconsulting::associate consultant data engineering": {
     "company": "CapTech Consulting",
     "notified_at": "2026-12-21T23:55:16.809736+00:00",
@@ -2127,20 +2115,6 @@
     "url": "https://frostbank.wd5.myworkdayjobs.com/en-US/external/job/San-Antonio-TX---One-Frost/Engineer-I---DevOps_R262343",
     "urls": [
       "https://frostbank.wd5.myworkdayjobs.com/en-US/external/job/San-Antonio-TX---One-Frost/Engineer-I---DevOps_R262343"
-    ]
-  },
-  "garmin::engineer software": {
-    "company": "Garmin",
-    "notified_at": "2026-12-02T23:35:13.589892+00:00",
-    "sources": [
-      "SimplifyJobs/New-Grad-Positions",
-      "speedyapply/2027-SWE-College-Jobs"
-    ],
-    "title": "Software Engineer 1",
-    "url": "https://careers.garmin.com/jobs/23237?icims=1&lang=en-us",
-    "urls": [
-      "https://careers-garmin.icims.com/jobs/23237/job",
-      "https://careers.garmin.com/jobs/23237?icims=1&lang=en-us"
     ]
   },
   "gauntlet::engineer software": {
