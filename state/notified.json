@@ -2252,20 +2252,6 @@
       "https://job-boards.greenhouse.io/gelbergroup/jobs/4724799006"
     ]
   },
-  "generaldynamicsmission::engineer software": {
-    "company": "General Dynamics Mission Systems",
-    "notified_at": "2026-12-02T16:05:15.588796+00:00",
-    "sources": [
-      "SimplifyJobs/New-Grad-Positions",
-      "speedyapply/2027-SWE-College-Jobs"
-    ],
-    "title": "Software Engineer Entry Level",
-    "url": "https://careers-gdms.icims.com/jobs/84313/job?mobile=true&needsRedirect=false",
-    "urls": [
-      "https://careers-gdms.icims.com/jobs/84313/job?mobile=true&needsRedirect=false",
-      "https://careers-gdms.icims.com/jobs/84313/software-engineer-%e2%80%93-entry-level/job"
-    ]
-  },
   "generalmotors::and av engineer hil platform services software": {
     "company": "Generalmotors",
     "notified_at": "2026-12-18T03:05:41.412721+00:00",
